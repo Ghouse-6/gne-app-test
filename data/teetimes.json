@@ -1,6 +1,6 @@
 {
  "outdoor": {
-  "lastUpdated": "2026-09-08T14:00:00-04:00",
+  "lastUpdated": "2026-12-26T10:46:00-05:00",
   "days": [
    {
     "date": "2026-08-14",
@@ -26,13 +26,6 @@
           "players": "2-4",
           "price": 72.12,
           "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=308736&holes=18&numberOfPlayer=0"
-         },
-         {
-          "time": "4:50 PM",
-          "holes": 18,
-          "players": "2-4",
-          "price": 72.12,
-          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=308737&holes=18&numberOfPlayer=0"
          },
          {
           "time": "5:00 PM",
