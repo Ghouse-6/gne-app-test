@@ -1,0 +1,95 @@
+[
+  {
+    "id": "brooklyn-country-club-brooklyn-ct",
+    "region": "Windham County",
+    "name": "Brooklyn Country Club",
+    "town": "Brooklyn",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.787243,
+    "lng": -71.957401,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "connecticut-national-golf-club-putnam-ct",
+    "region": "Windham County",
+    "name": "Connecticut National Golf Club",
+    "town": "Putnam",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.908027,
+    "lng": -71.870452,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "harrisville-golf-course-woodstock-ct",
+    "region": "Windham County",
+    "name": "Harrisville Golf Course",
+    "town": "Woodstock",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.921001,
+    "lng": -71.940496,
+    "geoSource": "geocoded"
+  },
+  {
+    "id": "quinnatisset-country-club-thompson-ct",
+    "region": "Windham County",
+    "name": "Quinnatisset Country Club",
+    "town": "Thompson",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.939168,
+    "lng": -71.864143,
+    "geoSource": "geocoded"
+  },
+  {
+    "id": "raceway-golf-club-east-thompson-ct",
+    "region": "Windham County",
+    "name": "Raceway Golf Club",
+    "town": "East Thompson",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.98472,
+    "lng": -71.833627,
+    "geoSource": "geocoded"
+  },
+  {
+    "id": "roseland-park-golf-course-woodstock-ct",
+    "region": "Windham County",
+    "name": "Roseland Park Golf Course",
+    "town": "Woodstock",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.949773,
+    "lng": -71.962997,
+    "geoSource": "geocoded"
+  },
+  {
+    "id": "vineyard-valley-golf-club-pomfret-ct",
+    "region": "Windham County",
+    "name": "Vineyard Valley Golf Club",
+    "town": "Pomfret",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.9007,
+    "lng": -71.9662,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "windham-golf-course",
+    "region": "Windham County",
+    "name": "Windham Golf Course",
+    "town": "North Windham",
+    "holes": 18,
+    "type": "Public",
+    "notes": "Originally founded in 1922 as Willimantic Country Club",
+    "lat": 41.714475,
+    "lng": -72.168667,
+    "geoSource": "town-fallback",
+    "slug": "windham-golf-course",
+    "member": true,
+    "showActions": true,
+    "bookingUrl": "https://windham-golf-course.book.teeitup.com/"
+  }
+]

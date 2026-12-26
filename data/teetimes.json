@@ -1,0 +1,1904 @@
+{
+ "outdoor": {
+  "lastUpdated": "2026-09-08T14:00:00-04:00",
+  "days": [
+   {
+    "date": "2026-08-14",
+    "label": "Friday, August 14",
+    "facilities": [
+     {
+      "id": "red-tail-golf-club",
+      "name": "Red Tail Golf Club",
+      "periods": [
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "4:00 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 74.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=308732&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:40 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 72.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=308736&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 72.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=308737&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:00 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 66.41,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=308738&holes=18&numberOfPlayer=0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "shaker-hills-golf-club",
+      "name": "Shaker Hills Country Club",
+      "periods": [
+       {
+        "period": "Morning",
+        "times": [
+         {
+          "time": "6:30 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 136.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314773&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:50 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 136.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314775&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:00 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 136.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314776&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:30 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 136.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314779&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:50 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 136.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314781&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "8:20 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 139.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314784&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "9:50 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314793&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Mid Day",
+        "times": [
+         {
+          "time": "10:10 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 149.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314795&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:10 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 138.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314801&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:20 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 138.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314802&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:30 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 138.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314803&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:40 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 138.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314804&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:00 PM",
+          "holes": 18,
+          "players": "1",
+          "price": 130.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314806&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:40 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 130.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314810&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:50 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 130.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314811&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:10 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 134.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314813&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:20 PM",
+          "holes": 18,
+          "players": "1",
+          "price": 134.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314814&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:50 PM",
+          "holes": 18,
+          "players": "1",
+          "price": 134.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314817&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 122.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314818&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "2:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 122.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314821&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:40 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 122.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314822&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 122.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314823&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 98.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314824&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:10 PM",
+          "holes": 18,
+          "players": "1",
+          "price": 98.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314825&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 98.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314826&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 98.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314827&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 98.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314828&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 98.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314829&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:20 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 89.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314832&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:30 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 89.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314833&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 89.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314834&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 89.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314835&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:10 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 62.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314837&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 62.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314838&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 62.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314840&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 62.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314841&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 54.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314842&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 54.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314843&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 54.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314844&holes=18&numberOfPlayer=0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-08-15",
+    "label": "Saturday, August 15",
+    "facilities": [
+     {
+      "id": "red-tail-golf-club",
+      "name": "Red Tail Golf Club",
+      "periods": [
+       {
+        "period": "Morning",
+        "times": [
+         {
+          "time": "6:00 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315747&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:20 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315749&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:30 AM",
+          "holes": 18,
+          "players": "2",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315750&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:40 AM",
+          "holes": 18,
+          "players": "2",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315757&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Mid Day",
+        "times": [
+         {
+          "time": "11:20 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 154.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315779&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:00 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 127.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315783&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:10 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 127.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315784&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:30 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 127.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315786&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:40 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 127.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315787&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 127.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315788&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:00 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315789&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:30 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315792&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:00 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 101.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315795&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "2:40 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 101.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315799&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 101.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315800&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:10 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 93.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315802&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:20 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 93.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315803&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:30 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 91.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315804&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:40 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 91.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315805&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 91.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315806&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:10 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315808&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:20 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315809&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:30 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315810&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:40 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315811&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315812&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:00 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 64.59,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315813&holes=18&numberOfPlayer=0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "shaker-hills-golf-club",
+      "name": "Shaker Hills Country Club",
+      "periods": [
+       {
+        "period": "Morning",
+        "times": [
+         {
+          "time": "6:10 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 167.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314850&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:20 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 167.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314851&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:30 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 167.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314852&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:00 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 167.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314855&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "8:40 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314865&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "9:50 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 175.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314872&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Mid Day",
+        "times": [
+         {
+          "time": "10:20 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314875&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:00 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 171.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314879&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:20 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 171.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314881&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:30 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 171.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314882&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:50 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 171.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314884&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:00 PM",
+          "holes": 18,
+          "players": "1",
+          "price": 154.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314885&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:40 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 154.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314889&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 154.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314890&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:00 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314891&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314892&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314893&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314894&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314895&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "2:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 128.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314900&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 128.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314901&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 128.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314902&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:10 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 99.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314904&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 99.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314905&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 99.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314906&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 99.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314907&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 99.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314908&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 72.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314910&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 72.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314911&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 72.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314912&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 72.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314913&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 72.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314914&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 52.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314915&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 52.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314916&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 52.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314917&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 52.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314918&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 52.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314919&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 52.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314920&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 51.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314921&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 51.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314922&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 51.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314923&holes=18&numberOfPlayer=0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-08-16",
+    "label": "Sunday, August 16",
+    "facilities": [
+     {
+      "id": "red-tail-golf-club",
+      "name": "Red Tail Golf Club",
+      "periods": [
+       {
+        "period": "Morning",
+        "times": [
+         {
+          "time": "6:10 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315816&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:20 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315817&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:30 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315818&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:40 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315819&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:50 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315820&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:00 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315821&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:10 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315822&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:50 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315826&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "8:40 AM",
+          "holes": 18,
+          "players": "2",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315831&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "9:20 AM",
+          "holes": 18,
+          "players": "2",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315835&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "9:50 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315838&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "10:00 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 159.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315839&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Mid Day",
+        "times": [
+         {
+          "time": "11:10 AM",
+          "holes": 18,
+          "players": "2",
+          "price": 154.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315846&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:50 AM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 154.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315850&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:20 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 154.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315853&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:30 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 154.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315854&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:10 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315858&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "2:20 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315865&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:40 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 132.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315867&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 132.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315868&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:10 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315870&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:20 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 144.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315871&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:30 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 93.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315872&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:40 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 93.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315873&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 93.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315874&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:00 PM",
+          "holes": 18,
+          "players": "2",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315875&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:10 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315876&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:20 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315877&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:30 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315878&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:40 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315879&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:50 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 71.12,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315880&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:00 PM",
+          "holes": 18,
+          "players": "2-4",
+          "price": 67.41,
+          "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/teetime/pre-checkout?id=315881&holes=18&numberOfPlayer=0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "shaker-hills-golf-club",
+      "name": "Shaker Hills Country Club",
+      "periods": [
+       {
+        "period": "Morning",
+        "times": [
+         {
+          "time": "6:00 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314928&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:10 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314929&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:20 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314930&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:30 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314931&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:50 AM",
+          "holes": 18,
+          "players": "1-3",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314933&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:00 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314934&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:10 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314935&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:30 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314937&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "7:50 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 164.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314939&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "8:10 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 174.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314941&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "8:30 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 174.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314943&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "8:40 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 174.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314944&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "9:20 AM",
+          "holes": 18,
+          "players": "1",
+          "price": 175.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314948&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Mid Day",
+        "times": [
+         {
+          "time": "10:10 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 172.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314953&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "10:40 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 172.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314956&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "10:50 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 172.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314957&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:10 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 162.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314959&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:20 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 162.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314960&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:30 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 162.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314961&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:40 AM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 162.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314962&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "11:50 AM",
+          "holes": 18,
+          "players": "1-3",
+          "price": 162.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314963&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 137.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314964&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 137.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314966&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 137.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314967&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 137.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314968&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "12:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 137.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314969&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314970&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314972&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314973&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314974&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "1:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 142.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314975&holes=18&numberOfPlayer=0"
+         }
+        ]
+       },
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "2:00 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 123.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314976&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:10 PM",
+          "holes": 18,
+          "players": "1",
+          "price": 123.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314977&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 123.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314978&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:30 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 123.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314979&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 123.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314980&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "2:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 123.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314981&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:00 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 101.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314982&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 101.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314984&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 101.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314985&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 101.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314986&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "3:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 101.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314987&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:10 PM",
+          "holes": 18,
+          "players": "1-2",
+          "price": 76.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314989&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 76.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314990&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 76.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314991&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 76.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314992&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "4:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 76.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314993&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 55.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314994&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 55.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314995&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 55.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314996&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 55.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314997&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 55.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314998&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "5:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 55.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=314999&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 53.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=315000&holes=18&numberOfPlayer=0"
+         },
+         {
+          "time": "6:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 53.0,
+          "bookingUrl": "https://shakerhillscc.cps.golf/onlineresweb/teetime/pre-checkout?id=315001&holes=18&numberOfPlayer=0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-09-11",
+    "label": "Friday, September 11",
+    "facilities": [
+     {
+      "id": "windham-golf-course",
+      "name": "Windham Golf Course",
+      "periods": [
+       {
+        "period": "Morning",
+        "times": [
+         {
+          "time": "7:50 AM",
+          "holes": 18,
+          "players": "1-3",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "8:00 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "8:10 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "8:20 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "8:30 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "8:40 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "8:50 AM",
+          "holes": 18,
+          "players": "1 or 2",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "9:30 AM",
+          "holes": 18,
+          "players": "1 or 2",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "9:40 AM",
+          "holes": 18,
+          "players": "1 or 2",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "9:50 AM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         }
+        ]
+       },
+       {
+        "period": "Mid Day",
+        "times": [
+         {
+          "time": "12:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "12:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "12:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "12:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "12:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "1:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "1:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "1:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "1:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "1:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "1:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         }
+        ]
+       },
+       {
+        "period": "Late Day",
+        "times": [
+         {
+          "time": "2:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "2:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "2:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "2:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "2:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "2:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "3:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "3:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "3:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "3:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "3:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "3:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "4:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "4:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "4:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "4:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "5:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "5:10 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "5:20 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "5:30 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 77.51,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "5:40 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 54.0,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "5:50 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 54.0,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         },
+         {
+          "time": "6:00 PM",
+          "holes": 18,
+          "players": "1-4",
+          "price": 54.0,
+          "bookingUrl": "https://windham-golf-course.book.teeitup.com/?course=8541&date=2026-09-11&max=999999"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "indoor": {
+  "lastUpdated": "2026-12-16T15:45:00-05:00",
+  "facilities": [
+   {
+    "id": "the-back-nine-golf-maynard",
+    "name": "The Back Nine Golf — Maynard, MA",
+    "town": "Maynard, MA",
+    "sourceUrl": "https://thebackninegolf.com/local/maynardma/bookings/",
+    "bookingUrl": "https://thebackninegolf.com/local/maynardma/bookings/",
+    "totalBays": 3,
+    "hourlyRate": 55,
+    "rateNote": "$55/hour per bay · 3 guests included, $15/hour per extra guest",
+    "days": [
+     {
+      "date": "2026-12-17",
+      "label": "Thursday, December 17",
+      "windows": [
+       {
+        "start": "8:00 AM",
+        "end": "6:00 PM",
+        "baysOpen": 3
+       },
+       {
+        "start": "6:30 PM",
+        "end": "8:30 PM",
+        "baysOpen": 1
+       },
+       {
+        "start": "9:00 PM",
+        "end": "11:00 PM",
+        "baysOpen": 3
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "label": "Friday, December 18",
+      "windows": [
+       {
+        "start": "8:00 AM",
+        "end": "11:00 PM",
+        "baysOpen": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

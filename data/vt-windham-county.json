@@ -1,0 +1,46 @@
+[
+ {
+  "id": "bellows-falls-country-club-bellows-falls-vt",
+  "region": "Windham County",
+  "name": "Bellows Falls Country Club",
+  "town": "Bellows Falls",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 43.1992545,
+  "lng": -72.5021243,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "brattleboro-country-club-brattleboro-vt",
+  "region": "Windham County",
+  "name": "Brattleboro Country Club",
+  "town": "Brattleboro",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 42.8707106,
+  "lng": -72.5847187,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "haystack-golf-club-wilmington-vt",
+  "region": "Windham County",
+  "name": "Haystack Golf Club",
+  "town": "Wilmington",
+  "holes": 18,
+  "type": "Public",
+  "lat": 42.868519,
+  "lng": -72.871024,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "mount-snow-golf-club-west-dover-vt",
+  "region": "Windham County",
+  "name": "Mount Snow Golf Club",
+  "town": "West Dover",
+  "holes": 18,
+  "type": "Public",
+  "lat": 42.9329336,
+  "lng": -72.8722141,
+  "geoSource": "course-match"
+ }
+]

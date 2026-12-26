@@ -1,0 +1,56 @@
+[
+ {
+  "id": "golf-garage-burlington-vt",
+  "facility": "Golf Garage",
+  "town": "Burlington",
+  "address": "Burlington, VT"
+ },
+ {
+  "id": "chippers-golf-essex-jct-vt",
+  "facility": "Chipper's Golf",
+  "town": "Essex Jct",
+  "address": "19A Corporate Dr, Unit 1, Essex Jct, VT"
+ },
+ {
+  "id": "hickory-house-simulator-lounge-manchester-center-vt",
+  "facility": "Hickory House Simulator Lounge",
+  "town": "Manchester Center",
+  "address": "145 Elm St., Manchester Center, VT"
+ },
+ {
+  "id": "stonehedge-indoor-golf-rutland-vt",
+  "facility": "Stonehedge Indoor Golf",
+  "town": "Rutland",
+  "address": "172 South Main St, Rutland, VT"
+ },
+ {
+  "id": "whack-vermont-shelburne-vt",
+  "facility": "Whack Vermont",
+  "town": "Shelburne",
+  "address": "166 Athletic Drive, Shelburne, VT"
+ },
+ {
+  "id": "gonzos-hd-sports-south-burlington-vt",
+  "facility": "Gonzo's HD Sports",
+  "town": "South Burlington",
+  "address": "Williston Road, South Burlington, VT"
+ },
+ {
+  "id": "indoor-golf-at-alpine-shop-south-burlington-vt",
+  "facility": "Indoor Golf at Alpine Shop",
+  "town": "South Burlington",
+  "address": "South Burlington, VT"
+ },
+ {
+  "id": "the-nine-indoor-golf-lounge-south-burlington-vt",
+  "facility": "The Nine Indoor Golf Lounge",
+  "town": "South Burlington",
+  "address": "1205 Airport Pkwy, South Burlington, VT"
+ },
+ {
+  "id": "the-green-room-stowe-vt",
+  "facility": "The Green Room",
+  "town": "Stowe",
+  "address": "454 Mountain Road, Stowe, VT"
+ }
+]

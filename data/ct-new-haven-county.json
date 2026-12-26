@@ -1,0 +1,189 @@
+[
+  {
+    "id": "alling-memorial-golf-course-new-haven-ct",
+    "region": "New Haven County",
+    "name": "Alling Memorial Golf Course",
+    "town": "New Haven",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.310809,
+    "lng": -72.924953,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "east-mountain-golf-course-waterbury-ct",
+    "region": "New Haven County",
+    "name": "East Mountain Golf Course",
+    "town": "Waterbury",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.5585,
+    "lng": -73.036685,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "farmingbury-hills-golf-club-wolcott-ct",
+    "region": "New Haven County",
+    "name": "Farmingbury Hills Golf Club",
+    "town": "Wolcott",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.59503,
+    "lng": -72.968514,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "grassy-hill-country-club-orange-ct",
+    "region": "New Haven County",
+    "name": "Grassy Hill Country Club",
+    "town": "Orange",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.284951,
+    "lng": -73.024637,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "great-river-golf-club-milford-ct",
+    "region": "New Haven County",
+    "name": "Great River Golf Club",
+    "town": "Milford",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.225086,
+    "lng": -73.06111,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hop-brook-golf-course-naugatuck-ct",
+    "region": "New Haven County",
+    "name": "Hop Brook Golf Course",
+    "town": "Naugatuck",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.487785,
+    "lng": -73.051551,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "laurel-view-country-club-hamden-ct",
+    "region": "New Haven County",
+    "name": "Laurel View Country Club",
+    "town": "Hamden",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.397329,
+    "lng": -72.922226,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "orange-hills-country-club-orange-ct",
+    "region": "New Haven County",
+    "name": "Orange Hills Country Club",
+    "town": "Orange",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.284951,
+    "lng": -73.024637,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pine-valley-golf-club-wallingford-ct",
+    "region": "New Haven County",
+    "name": "Pine Valley Golf Club",
+    "town": "Wallingford",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.458657,
+    "lng": -72.804516,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "race-brook-country-club-orange-ct",
+    "region": "New Haven County",
+    "name": "Race Brook Country Club",
+    "town": "Orange",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.284951,
+    "lng": -73.024637,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sleeping-giant-golf-course-hamden-ct",
+    "region": "New Haven County",
+    "name": "Sleeping Giant Golf Course",
+    "town": "Hamden",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.397329,
+    "lng": -72.922226,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-course-at-yale-new-haven-ct",
+    "region": "New Haven County",
+    "name": "The Course at Yale",
+    "town": "New Haven",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.310809,
+    "lng": -72.924953,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-golf-club-at-oxford-greens-oxford-ct",
+    "region": "New Haven County",
+    "name": "The Golf Club at Oxford Greens",
+    "town": "Oxford",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.444033,
+    "lng": -73.148235,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "tradition-golf-club-at-oak-lane-north-haven-ct",
+    "region": "New Haven County",
+    "name": "Tradition Golf Club at Oak Lane",
+    "town": "North Haven",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.381465,
+    "lng": -72.856371,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "tradition-golf-club-at-wallingford-wallingford-ct",
+    "region": "New Haven County",
+    "name": "Tradition Golf Club at Wallingford",
+    "town": "Wallingford",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.458657,
+    "lng": -72.804516,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "western-hills-golf-course-waterbury-ct",
+    "region": "New Haven County",
+    "name": "Western Hills Golf Course",
+    "town": "Waterbury",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.5585,
+    "lng": -73.036685,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "woodhaven-country-club-bethany-ct",
+    "region": "New Haven County",
+    "name": "Woodhaven Country Club",
+    "town": "Bethany",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.422964,
+    "lng": -72.994187,
+    "geoSource": "town-fallback"
+  }
+]

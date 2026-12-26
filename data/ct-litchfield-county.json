@@ -1,0 +1,90 @@
+[
+  {
+    "id": "bulls-bridge-golf-club-south-kent-ct",
+    "region": "Litchfield County",
+    "name": "Bull's Bridge Golf Club",
+    "town": "South Kent",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.729782,
+    "lng": -73.45414,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "crestbrook-park-golf-course-watertown-ct",
+    "region": "Litchfield County",
+    "name": "Crestbrook Park Golf Course",
+    "town": "Watertown",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.617245,
+    "lng": -73.114362,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "fairview-farm-golf-course-harwinton-ct",
+    "region": "Litchfield County",
+    "name": "Fairview Farm Golf Course",
+    "town": "Harwinton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.761345,
+    "lng": -73.060443,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "green-woods-country-club-winsted-ct",
+    "region": "Litchfield County",
+    "name": "Green Woods Country Club",
+    "town": "Winsted",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.927213,
+    "lng": -73.109336,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lake-waramaug-country-club-new-preston-ct",
+    "region": "Litchfield County",
+    "name": "Lake Waramaug Country Club",
+    "town": "New Preston",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 41.656175,
+    "lng": -73.310175,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sharon-country-club-sharon-ct",
+    "region": "Litchfield County",
+    "name": "Sharon Country Club",
+    "town": "Sharon",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 41.860763,
+    "lng": -73.449215,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "torrington-country-club-torrington-ct",
+    "region": "Litchfield County",
+    "name": "Torrington Country Club",
+    "town": "Torrington",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.8342,
+    "lng": -73.13147,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "watertown-golf-club-watertown-ct",
+    "region": "Litchfield County",
+    "name": "Watertown Golf Club",
+    "town": "Watertown",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.617245,
+    "lng": -73.114362,
+    "geoSource": "town-fallback"
+  }
+]

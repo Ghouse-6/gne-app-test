@@ -1,0 +1,189 @@
+[
+  {
+    "id": "boothbay-harbor-country-club-boothbay-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Boothbay Harbor Country Club",
+    "town": "Boothbay",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.79663,
+    "lng": -69.599095,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "brunswick-golf-club-brunswick-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Brunswick Golf Club",
+    "town": "Brunswick",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.896431,
+    "lng": -69.969987,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "bucksport-golf-club-bucksport-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Bucksport Golf Club",
+    "town": "Bucksport",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.642021,
+    "lng": -68.759665,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "castine-golf-club-castine-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Castine Golf Club",
+    "town": "Castine",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.409006,
+    "lng": -68.815533,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "country-view-golf-course-brooks-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Country View Golf Course",
+    "town": "Brooks",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.537569,
+    "lng": -69.121759,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "goose-river-golf-club-rockport-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Goose River Golf Club",
+    "town": "Rockport",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.169677,
+    "lng": -69.089794,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "highland-green-golf-club-topsham-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Highland Green Golf Club",
+    "town": "Topsham",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.964977,
+    "lng": -69.955624,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "island-country-club-deer-isle-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Island Country Club",
+    "town": "Deer Isle",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 44.230534,
+    "lng": -68.791797,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "mere-creek-golf-club-brunswick-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Mere Creek Golf Club",
+    "town": "Brunswick",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.896431,
+    "lng": -69.976987,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "northport-golf-club-northport-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Northport Golf Club",
+    "town": "Northport",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.359115,
+    "lng": -68.990047,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rockland-golf-club-rockland-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Rockland Golf Club",
+    "town": "Rockland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.123883,
+    "lng": -69.130452,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "samoset-resort-golf-club-rockport-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Samoset Resort Golf Club",
+    "town": "Rockport",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.169677,
+    "lng": -69.096794,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "sebasco-harbor-resort-golf-course-phippsburg-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Sebasco Harbor Resort Golf Course",
+    "town": "Phippsburg",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.741099,
+    "lng": -69.826141,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sheepscot-links-golf-club-whitefield-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Sheepscot Links Golf Club",
+    "town": "Whitefield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.198014,
+    "lng": -69.619689,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-bath-golf-club-bath-me",
+    "region": "Mid-Coast & Islands",
+    "name": "The Bath Golf Club",
+    "town": "Bath",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.93253,
+    "lng": -69.847186,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "wawenock-golf-club-south-bristol-me",
+    "region": "Mid-Coast & Islands",
+    "name": "Wawenock Golf Club",
+    "town": "South Bristol",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.882169,
+    "lng": -69.54954,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "west-appleton-country-club-appleton-me",
+    "region": "Mid-Coast & Islands",
+    "name": "West Appleton Country Club",
+    "town": "Appleton",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.297856,
+    "lng": -69.270421,
+    "geoSource": "town-fallback"
+  }
+]

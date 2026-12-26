@@ -1,0 +1,24 @@
+[
+ {
+  "id": "alburg-country-club-alburg-vt",
+  "region": "Grand Isle County",
+  "name": "Alburg Country Club",
+  "town": "Alburg",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.9749903,
+  "lng": -73.3012598,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "wilcox-cove-golf-course-south-alburg-vt",
+  "region": "Grand Isle County",
+  "name": "Wilcox Cove Golf Course",
+  "town": "South Alburg",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.8875413,
+  "lng": -73.2784642,
+  "geoSource": "town-fallback"
+ }
+]

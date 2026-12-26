@@ -1,0 +1,145 @@
+[
+  {
+    "id": "alexa-re-rancourt-golf-learning-center-freeport-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Alexa Re Rancourt Golf Learning Center",
+    "town": "Freeport",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.844826,
+    "lng": -70.089953,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "dutch-elm-golf-club-arundel-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Dutch Elm Golf Club",
+    "town": "Arundel",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.439809,
+    "lng": -70.528032,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "frye-island-golf-course-frye-island-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Frye Island Golf Course",
+    "town": "Frye Island",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.835698,
+    "lng": -70.520206,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "great-chebeague-golf-club-chebeague-island-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Great Chebeague Golf Club",
+    "town": "Chebeague Island",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 43.73532,
+    "lng": -70.081008,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "nonesuch-river-golf-club-scarborough-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Nonesuch River Golf Club",
+    "town": "Scarborough",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.571203,
+    "lng": -70.33067,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "riverside-golf-course-portland-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Riverside Golf Course",
+    "town": "Portland",
+    "holes": 27,
+    "type": "Municipal",
+    "lat": 43.633157,
+    "lng": -70.185305,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "salmon-falls-golf-course-hollis-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Salmon Falls Golf Course",
+    "town": "Hollis",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.631019,
+    "lng": -70.614369,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "south-portland-municipal-golf-course-south-portland-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "South Portland Municipal Golf Course",
+    "town": "South Portland",
+    "holes": 9,
+    "type": "Municipal",
+    "lat": 43.631402,
+    "lng": -70.285989,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "spring-meadows-golf-club-gray-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Spring Meadows Golf Club",
+    "town": "Gray",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.90492,
+    "lng": -70.367727,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sunset-ridge-golf-links-westbrook-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Sunset Ridge Golf Links",
+    "town": "Westbrook",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.70792,
+    "lng": -70.352602,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "toddy-brook-golf-course-north-yarmouth-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Toddy Brook Golf Course",
+    "town": "North Yarmouth",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.845606,
+    "lng": -70.241251,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "val-halla-golf-course-cumberland-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Val Halla Golf Course",
+    "town": "Cumberland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.78712,
+    "lng": -70.251154,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "willowdale-golf-club-scarborough-me",
+    "region": "Greater Portland & Casco Bay",
+    "name": "Willowdale Golf Club",
+    "town": "Scarborough",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.571203,
+    "lng": -70.33767,
+    "geoSource": "town-fallback-jittered"
+  }
+]

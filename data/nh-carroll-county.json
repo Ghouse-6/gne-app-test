@@ -1,0 +1,79 @@
+[
+  {
+    "id": "eagle-mountain-golf-course-jackson-nh",
+    "region": "Carroll County",
+    "name": "Eagle Mountain Golf Course",
+    "town": "Jackson",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.18762,
+    "lng": -71.155763,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hales-location-country-club-north-conway-nh",
+    "region": "Carroll County",
+    "name": "Hales Location Country Club",
+    "town": "North Conway",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.005785,
+    "lng": -71.06517,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "indian-mound-golf-club-center-ossipee-nh",
+    "region": "Carroll County",
+    "name": "Indian Mound Golf Club",
+    "town": "Center Ossipee",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.737249,
+    "lng": -71.150349,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "kingswood-golf-club-wolfeboro-nh",
+    "region": "Carroll County",
+    "name": "Kingswood Golf Club",
+    "town": "Wolfeboro",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.614448,
+    "lng": -71.169156,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "north-conway-country-club-north-conway-nh",
+    "region": "Carroll County",
+    "name": "North Conway Country Club",
+    "town": "North Conway",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 44.005785,
+    "lng": -71.06517,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-white-mountain-hotel-and-resort-golf-course-north-conway-nh",
+    "region": "Carroll County",
+    "name": "The White Mountain Hotel & Resort Golf Course",
+    "town": "North Conway",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.005785,
+    "lng": -71.06517,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "wentworth-golf-club-jackson-nh",
+    "region": "Carroll County",
+    "name": "Wentworth Golf Club",
+    "town": "Jackson",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.18762,
+    "lng": -71.155763,
+    "geoSource": "town-fallback"
+  }
+]

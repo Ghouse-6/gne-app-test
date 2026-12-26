@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Features — Golfing New England</title>
+<meta name="description" content="In-depth feature stories on New England golf courses, driving ranges, and facilities, with downloadable PDF articles.">
+<link rel="canonical" href="https://golfingnewengland.com/features.html">
+<meta property="og:site_name" content="Golfing New England">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Features — Golfing New England">
+<meta property="og:description" content="In-depth feature stories on New England golf courses, driving ranges, and facilities, with downloadable PDF articles.">
+<meta property="og:url" content="https://golfingnewengland.com/features.html">
+<meta property="og:image" content="https://golfingnewengland.com/images/feature-windham-golf-course.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Features — Golfing New England">
+<meta name="twitter:description" content="In-depth feature stories on New England golf courses, driving ranges, and facilities, with downloadable PDF articles.">
+<meta name="twitter:image" content="https://golfingnewengland.com/images/feature-windham-golf-course.jpg">
+<link rel="stylesheet" href="css/styles.css?v=109">
+<style>
+  .features-intro{color:var(--ink-muted); max-width:60ch; margin:0.5rem 0 0;}
+  .features-lead{margin-top:1.75rem;}
+  .features-actions{display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;}
+  .features-meta{font-family:var(--font-condensed); font-size:0.78rem; letter-spacing:0.05em; text-transform:uppercase; color:rgba(244,248,249,0.7);}
+  .features-credit{font-size:0.78rem; color:var(--ink-muted); margin:0.6rem 0 0;}
+  .features-more-head{margin:2.75rem 0 1.1rem; font-size:1.35rem;}
+  .features-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+  .features-grid .featured-card-photo{height:200px;}
+  .features-card-deck{color:var(--ink-muted); font-size:0.88rem; line-height:1.55; margin:0.55rem 0 0.9rem;}
+  .features-card-meta{font-family:var(--font-condensed); font-size:0.74rem; letter-spacing:0.05em; text-transform:uppercase; color:var(--ink-muted); margin:0.85rem 0 0;}
+  .features-card-credit{font-size:0.72rem; color:var(--ink-muted); margin:0.4rem 0 0;}
+  .features-soon{color:var(--ink-muted); margin:2.5rem 0 0; padding-top:1.5rem; border-top:1px solid var(--border);}
+
+  .featured-card-actions.actions-3up{flex-wrap:wrap;}
+  .featured-card-actions.actions-3up .pdf-view-btn{flex:1 1 100%;}
+  .featured-card-actions.actions-3up a{flex:1 1 calc(50% - 0.25rem);}
+
+  .pdf-modal{position:fixed; inset:0; z-index:300; display:none;}
+  .pdf-modal.is-open{display:block;}
+  .pdf-modal-backdrop{position:absolute; inset:0; background:rgba(7,17,26,0.72);}
+  .pdf-modal-dialog{
+    position:relative; margin:3vh auto; width:min(920px,94vw); height:94vh;
+    background:var(--surface); border-radius:14px; overflow:hidden;
+    display:flex; flex-direction:column; box-shadow:0 20px 60px rgba(0,0,0,0.45);
+  }
+  .pdf-modal-head{
+    display:flex; align-items:center; justify-content:space-between; gap:1rem;
+    padding:0.8rem 1.1rem; border-bottom:1px solid var(--border); background:var(--surface-2);
+  }
+  .pdf-modal-head h2{margin:0; font-size:0.95rem; color:var(--ink);}
+  .pdf-modal-actions{display:flex; align-items:center; gap:0.6rem; flex:none;}
+  .pdf-modal-close{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:2rem; height:2rem; border-radius:50%; border:1px solid var(--border);
+    background:var(--surface); font-size:1.2rem; line-height:1; cursor:pointer; color:var(--ink);
+  }
+  .pdf-modal-close:hover{border-color:var(--brand); color:var(--brand);}
+  .pdf-modal-body{flex:1; background:#525659; overflow:auto; padding:1.5rem 0.5rem;}
+  .pdf-modal-pages{display:flex; flex-direction:column; align-items:center; gap:1.25rem;}
+  .pdf-modal-pages canvas{max-width:100%; height:auto; background:#fff; box-shadow:0 2px 14px rgba(0,0,0,0.4);}
+  .pdf-modal-status{color:#f4f8f9; font-family:var(--font-condensed); letter-spacing:0.03em; text-align:center; padding:3rem 1rem;}
+  body.pdf-modal-open{overflow:hidden;}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f4f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1a26" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Golfing NE">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav-row">
+    <nav class="primary" id="siteNav">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Golf Courses
+          <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="massachusetts.html">Massachusetts</a>
+          <a href="new-hampshire.html">New Hampshire</a>
+          <a href="maine.html">Maine</a>
+          <a href="connecticut.html">Connecticut</a>
+          <a href="vermont.html">Vermont</a>
+          <a href="rhode-island.html">Rhode Island</a>
+        </div>
+      </div>
+
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Indoor Golf
+          <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="indoor-massachusetts.html">Massachusetts</a>
+          <a href="indoor-connecticut.html">Connecticut</a>
+          <a href="indoor-new-hampshire.html">New Hampshire</a>
+          <a href="indoor-vermont.html">Vermont</a>
+          <a href="indoor-rhode-island.html">Rhode Island</a>
+          <a href="indoor-maine.html">Maine</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Par 3 Courses
+          <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="par3-massachusetts.html">Massachusetts</a>
+          <a href="par3-new-hampshire.html">New Hampshire</a>
+          <a href="par3-maine.html">Maine</a>
+          <a href="par3-connecticut.html">Connecticut</a>
+          <a href="par3-vermont.html">Vermont</a>
+          <a href="par3-rhode-island.html">Rhode Island</a>
+        </div>
+      </div>
+      <a href="featured-courses.html">Featured Courses</a>
+      <a href="featured-ranges.html">Featured Ranges</a>
+      <a href="about-us.html">About Us</a>
+      <a href="2027-schedules.html">2027 Schedules</a>
+    </nav>
+    <button type="button" class="nav-mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span>Main Menu</span>
+      <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-brand">
+      <img src="images/shield.png" alt="Golfing New England shield logo" class="hero-logo">
+      <div class="hero-wordmark">GOLFING<span class="we-new">NEWENGLAND</span><span class="dot-com">.COM</span></div>
+    </div>
+    <div class="eyebrow hero-eyebrow">Maine · New Hampshire · Vermont · Massachusetts · Rhode Island · Connecticut</div>
+    <p class="lede">A regional directory of golf courses, driving ranges, and indoor golf simulator facilities — built for the six-month season and the six months after it.</p>
+  </div>
+</section>
+
+<nav class="subnav" aria-label="Quick links">
+  <div class="wrap subnav-row">
+    <button type="button" class="subnav-mobile-toggle" aria-label="Quick links menu" aria-expanded="false">
+      <span>Quick Links</span>
+      <svg class="subnav-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="subnav-inner">
+    <a href="features.html">Features</a>
+    <a href="multi-facility-tee-times-test.html">Tee Times</a>
+    <a href="indoor-tee-times-test.html">Indoor Tee Times</a>
+    <a href="learning-center.html">The Learning Center</a>
+    <a href="instructors.html">Find an Instructor</a>
+    <a href="events.html">Events</a>
+    <a href="news-and-notes.html">News &amp; Notes</a>
+    <a href="why-every-amateur-golfer-should-get-an-official-handicap.html">Get a Handicap</a>
+    <a href="favorites.html">My Favorites</a>
+  </div>
+  </div>
+</nav>
+
+<section class="social-hub" aria-labelledby="socialHubTitle">
+  <div class="wrap">
+    <h2 id="socialHubTitle">Social Media Hub</h2>
+    <div class="social-links">
+      <a class="social-tile" href="https://www.instagram.com/golfingnewengland" target="_blank" rel="noopener">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hubIgGradient" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#hubIgGradient)"/><g fill="none" stroke="#fff" stroke-width="1.7"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.4"/></g><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></svg>
+        <div><strong>Instagram</strong><span>@golfingnewengland</span></div>
+      </a>
+      <a class="social-tile" href="https://www.facebook.com/golfingnewengland" target="_blank" rel="noopener">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0866ff"/><path fill="#fff" d="M13.3 23v-8.2h2.7l.5-3.3h-3.2V9.4c0-.9.4-1.7 1.8-1.7h1.5V4.9s-1.3-.2-2.5-.2c-2.6 0-4.2 1.5-4.2 4.3v2.5H7.1v3.3h2.8V23z"/></svg>
+        <div><strong>Facebook</strong><span>golfingnewengland</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <a class="back-link" href="index.html">&larr; Back to home</a>
+    <div class="section-head" style="margin-top:1.5rem;">
+      <h1>Features</h1>
+    </div>
+    <p class="features-intro">In-depth stories on the courses, ranges, and facilities across New England &mdash; each one a short read you can also download as a PDF.</p>
+
+    <article class="spotlight-banner features-lead">
+      <div class="spotlight-banner-photo" role="img" aria-label="A tree-lined fairway at Windham Golf Course" style="background-image:url('images/feature-windham-golf-course.jpg');"></div>
+      <div class="spotlight-banner-text">
+        <span class="eyebrow">Connecticut Golf &middot; North Windham, CT</span>
+        <h2>Windham: a 1922 classic, renewed</h2>
+        <p>A century-old parkland course in Connecticut's northeast corner, refreshed by a multi-million-dollar renewal &mdash; and a driving range that could be a destination on its own.</p>
+        <div class="features-actions">
+          <button type="button" class="btn btn-accent pdf-view-btn" data-pdf="features/windham-golf-course-article.pdf" data-title="Windham: a 1922 classic, renewed">Read the feature (PDF)</button>
+          <a class="btn btn-ghost" href="features/windham-golf-course-article.html">Read Online</a>
+          <a class="btn btn-ghost" href="courses/windham-golf-course.html">View the course page</a>
+        </div>
+        <span class="features-meta">4 pages &middot; PDF &middot; 2.1 MB</span>
+      </div>
+    </article>
+    <p class="features-credit">Photo: Windham Golf Course, windhamgc.com.</p>
+
+    <h2 class="features-more-head">More features</h2>
+    <div class="featured-grid features-grid">
+      <article class="featured-card">
+        <div class="featured-card-photo" role="img" aria-label="Fall color frames a green at Shaker Hills" style="background-image:url('images/feature-shaker-hills-golf-club.jpg');"></div>
+        <div class="featured-card-body">
+          <div class="featured-card-town">Massachusetts Golf &middot; Harvard, MA</div>
+          <h3>Shaker Hills: a classic, reimagined</h3>
+          <p class="features-card-deck">A highly rated public course in Harvard where a bold renovation turned the land in front of the clubhouse into a natural amphitheatre of golf.</p>
+          <div class="featured-card-actions actions-3up">
+            <button type="button" class="btn-mini btn-mini-accent pdf-view-btn" data-pdf="features/shaker-hills-golf-course-article.pdf" data-title="Shaker Hills: a classic, reimagined">Read the feature (PDF)</button>
+            <a class="btn-mini" href="features/shaker-hills-golf-course-article.html">Read Online</a>
+            <a class="btn-mini" href="courses/shaker-hills-golf-club.html">Course page</a>
+          </div>
+          <p class="features-card-meta">4 pages &middot; PDF &middot; 1.0 MB</p>
+        </div>
+      </article>
+      <article class="featured-card">
+        <div class="featured-card-photo" role="img" aria-label="Autumn color around a fairway at Red Tail Golf Club" style="background-image:url('images/feature-red-tail-golf-club.jpg');"></div>
+        <div class="featured-card-body">
+          <div class="featured-card-town">Massachusetts Golf &middot; Devens, MA</div>
+          <h3>Hawks over Fort Devens</h3>
+          <p class="features-card-deck">At Red Tail Golf Club, championship golf rolls through secluded New England woodland &mdash; on ground that once served soldiers, now watched over by the red-tailed hawks that gave the course its name.</p>
+          <div class="featured-card-actions actions-3up">
+            <button type="button" class="btn-mini btn-mini-accent pdf-view-btn" data-pdf="features/red-tail-golf-course-article.pdf" data-title="Hawks over Fort Devens">Read the feature (PDF)</button>
+            <a class="btn-mini" href="features/red-tail-golf-course-article.html">Read Online</a>
+            <a class="btn-mini" href="courses/red-tail-golf-club.html">Course page</a>
+          </div>
+          <p class="features-card-meta">4 pages &middot; PDF &middot; 1.8 MB</p>
+        </div>
+      </article>
+      <article class="featured-card">
+        <div class="featured-card-photo" role="img" aria-label="A group plays a golf simulator bay at The Back Nine Golf" style="background-image:url('images/feature-the-back-nine-golf-maynard.jpg');"></div>
+        <div class="featured-card-body">
+          <div class="featured-card-town">Massachusetts Golf &middot; Maynard, MA</div>
+          <h3>The Back Nine: golf on your schedule</h3>
+          <p class="features-card-deck">No daylight, no weather delay, no waiting on the group ahead. In Maynard, an indoor simulator club keeps the tee sheet open around the clock for members &mdash; and welcomes the public by the hour.</p>
+          <div class="featured-card-actions actions-3up">
+            <button type="button" class="btn-mini btn-mini-accent pdf-view-btn" data-pdf="features/back-nine-golf-maynard-article.pdf" data-title="The Back Nine: golf on your schedule">Read the feature (PDF)</button>
+            <a class="btn-mini" href="features/back-nine-golf-maynard-article.html">Read Online</a>
+            <a class="btn-mini" href="indoor-facilities/the-back-nine-golf-maynard.html">Facility page</a>
+          </div>
+          <p class="features-card-meta">4 pages &middot; PDF &middot; 0.6 MB</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="features-soon">More features coming soon.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Follow Us</h4>
+        <a class="footer-social" href="https://www.instagram.com/golfingnewengland" target="_blank" rel="noopener" aria-label="Instagram: @golfingnewengland (opens in a new tab)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
+          <span>@golfingnewengland</span>
+        </a>
+        <a class="footer-social" href="https://www.facebook.com/golfingnewengland" target="_blank" rel="noopener" aria-label="Facebook: golfingnewengland (opens in a new tab)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M15 7.6h-1.2a2.1 2.1 0 0 0-2.1 2.1V21M9 12.8h5.4"/></svg>
+          <span>golfingnewengland</span>
+        </a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+
+          <li><a href="indoor-massachusetts.html">Indoor Golf</a></li>
+          <li><a href="par3-massachusetts.html">Par 3 Courses</a></li>
+          <li><a href="featured-courses.html">Featured Courses</a></li>
+          <li><a href="featured-ranges.html">Featured Ranges</a></li>
+          <li><a href="events.html">Upcoming Events</a></li>
+          <li><a href="instructors.html">Golf Instructors</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>States</h4>
+        <ul>
+          <li><a href="massachusetts.html">Massachusetts</a></li>
+          <li><a href="connecticut.html">Connecticut</a></li>
+          <li><a href="new-hampshire.html">New Hampshire</a></li>
+          <li><a href="vermont.html">Vermont</a></li>
+          <li><a href="rhode-island.html">Rhode Island</a></li>
+          <li><a href="maine.html">Maine</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="index.html#">Contact</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine-print">
+      <span>&copy; 2026 Golfing New England.</span>
+      <span>golfingnewengland.com</span>
+    </div>
+  </div>
+</footer>
+
+<div class="pdf-modal" id="pdfModal" aria-hidden="true">
+  <div class="pdf-modal-backdrop" data-pdf-close></div>
+  <div class="pdf-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="pdf-modal-head">
+      <h2 id="pdfModalTitle">Feature Article</h2>
+      <div class="pdf-modal-actions">
+        <a id="pdfModalOpenNew" class="btn-mini" href="#" target="_blank" rel="noopener">Open in New Tab</a>
+        <button type="button" class="pdf-modal-close" data-pdf-close aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <div class="pdf-modal-body" id="pdfModalBody">
+      <div class="pdf-modal-pages" id="pdfModalPages"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/favorites-store.js?v=1" defer></script>
+<script src="js/main.js?v=33" defer></script>
+<script src="js/app.js?v=1" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script>
+(function(){
+  var modal = document.getElementById('pdfModal');
+  var body = document.getElementById('pdfModalBody');
+  var pagesEl = document.getElementById('pdfModalPages');
+  var titleEl = document.getElementById('pdfModalTitle');
+  var openNew = document.getElementById('pdfModalOpenNew');
+  var renderToken = 0;
+
+  if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';
+  }
+
+  function renderPdf(src, myToken){
+    pagesEl.innerHTML = '<p class="pdf-modal-status">Loading article&hellip;</p>';
+
+    if (!window.pdfjsLib) {
+      pagesEl.innerHTML = '<p class="pdf-modal-status">Could not load the PDF viewer. <a href="' + src + '" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">Open the PDF directly</a> instead.</p>';
+      return;
+    }
+
+    pdfjsLib.getDocument(src).promise.then(function(pdf){
+      if (myToken !== renderToken) return;
+      pagesEl.innerHTML = '';
+
+      var renderPage = function(pageNum){
+        if (myToken !== renderToken) return;
+        pdf.getPage(pageNum).then(function(page){
+          if (myToken !== renderToken) return;
+          var scale = Math.min(2, (body.clientWidth - 32) / page.getViewport({ scale: 1 }).width);
+          var viewport = page.getViewport({ scale: scale });
+          var canvas = document.createElement('canvas');
+          canvas.width = viewport.width;
+          canvas.height = viewport.height;
+          pagesEl.appendChild(canvas);
+          page.render({ canvasContext: canvas.getContext('2d'), viewport: viewport });
+
+          if (pageNum < pdf.numPages) renderPage(pageNum + 1);
+        });
+      };
+      renderPage(1);
+    }).catch(function(){
+      if (myToken !== renderToken) return;
+      pagesEl.innerHTML = '<p class="pdf-modal-status">Could not load this article. <a href="' + src + '" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">Open the PDF directly</a> instead.</p>';
+    });
+  }
+
+  function openModal(src, title){
+    renderToken++;
+    openNew.href = src;
+    titleEl.textContent = title || 'Feature Article';
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('pdf-modal-open');
+    renderPdf(src, renderToken);
+  }
+  function closeModal(){
+    renderToken++;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('pdf-modal-open');
+    pagesEl.innerHTML = '';
+  }
+
+  document.querySelectorAll('.pdf-view-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-pdf'), btn.getAttribute('data-title'));
+    });
+  });
+  modal.querySelectorAll('[data-pdf-close]').forEach(function(el){
+    el.addEventListener('click', closeModal);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+  });
+})();
+</script>
+</body>
+</html>

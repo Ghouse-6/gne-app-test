@@ -1,0 +1,46 @@
+[
+ {
+  "id": "copley-country-club-morrisville-vt",
+  "region": "Lamoille County",
+  "name": "Copley Country Club",
+  "town": "Morrisville",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.5587036,
+  "lng": -72.5896762,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "stowe-country-club-stowe-vt",
+  "region": "Lamoille County",
+  "name": "Stowe Country Club",
+  "town": "Stowe",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.4798128,
+  "lng": -72.7031795,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "the-mountain-course-at-spruce-peak-stowe-vt",
+  "region": "Lamoille County",
+  "name": "The Mountain Course at Spruce Peak",
+  "town": "Stowe",
+  "holes": 18,
+  "type": "Resort/Public",
+  "lat": 44.4643768,
+  "lng": -72.6856197,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "west-hills-golf-course-stowe-vt",
+  "region": "Lamoille County",
+  "name": "West Hills Golf Course",
+  "town": "Stowe",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.4956446,
+  "lng": -72.7059669,
+  "geoSource": "course-match"
+ }
+]

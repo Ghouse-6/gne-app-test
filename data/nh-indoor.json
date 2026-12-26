@@ -1,0 +1,146 @@
+[
+ {
+  "id": "golf360-bedford-nh",
+  "facility": "GOLF360",
+  "town": "Bedford",
+  "address": "Bedford, NH"
+ },
+ {
+  "id": "x-golf-bedford-bedford-nh",
+  "facility": "X-Golf Bedford",
+  "town": "Bedford",
+  "address": "Bedford, NH"
+ },
+ {
+  "id": "the-tee-box-belmont-nh",
+  "facility": "The Tee Box",
+  "town": "Belmont",
+  "address": "Belmont, NH"
+ },
+ {
+  "id": "back9-golf-concord-nh",
+  "facility": "Back9 Golf",
+  "town": "Concord",
+  "address": "Concord, NH"
+ },
+ {
+  "id": "mulligans-indoor-golf-derry-nh",
+  "facility": "Mulligans Indoor Golf",
+  "town": "Derry",
+  "address": "Derry, NH"
+ },
+ {
+  "id": "back-9-golf-dover-nh",
+  "facility": "Back 9 Golf",
+  "town": "Dover",
+  "address": "Dover, NH"
+ },
+ {
+  "id": "another-round-indoor-golf-grantham-nh",
+  "facility": "Another Round Indoor Golf",
+  "town": "Grantham",
+  "address": "151 Old New Hampshire 10, Grantham, NH"
+ },
+ {
+  "id": "seth-dichard-golf-center-hudson-nh",
+  "facility": "Seth Dichard Golf Center",
+  "town": "Hudson",
+  "address": "Hudson, NH"
+ },
+ {
+  "id": "white-mountain-indoor-golf-intervale-nh",
+  "facility": "White Mountain Indoor Golf",
+  "town": "Intervale",
+  "address": "Intervale, NH"
+ },
+ {
+  "id": "golfloft-keene-nh",
+  "facility": "GolfLoft",
+  "town": "Keene",
+  "address": "Keene, NH"
+ },
+ {
+  "id": "golf-garage-lebanon-nh",
+  "facility": "Golf Garage",
+  "town": "Lebanon",
+  "address": "Lebanon, NH"
+ },
+ {
+  "id": "littleton-indoor-golf-littleton-nh",
+  "facility": "Littleton Indoor Golf",
+  "town": "Littleton",
+  "address": "Littleton, NH"
+ },
+ {
+  "id": "the-indoor-golf-club-londonderry-nh",
+  "facility": "The Indoor Golf Club",
+  "town": "Londonderry",
+  "address": "Londonderry, NH"
+ },
+ {
+  "id": "derryfield-country-club-indoor-golf-manchester-nh",
+  "facility": "Derryfield Country Club - Indoor Golf",
+  "town": "Manchester",
+  "address": "625 Mammoth Road, Manchester, NH"
+ },
+ {
+  "id": "mikes-indoor-golf-and-learning-center-manchester-nh",
+  "facility": "Mike's Indoor Golf and Learning Center",
+  "town": "Manchester",
+  "address": "Manchester, NH"
+ },
+ {
+  "id": "the-line-golf-simulators-merrimack-nh",
+  "facility": "The Line Golf Simulators",
+  "town": "Merrimack",
+  "address": "Merrimack, NH"
+ },
+ {
+  "id": "coach-club-north-hampton-nh",
+  "facility": "Coach Club",
+  "town": "North Hampton",
+  "address": "North Hampton, NH"
+ },
+ {
+  "id": "tap-in-golf-lounge-north-haverhill-nh",
+  "facility": "Tap In Golf Lounge",
+  "town": "North Haverhill",
+  "address": "North Haverhill, NH"
+ },
+ {
+  "id": "tour-golf-and-grill-portsmouth-nh",
+  "facility": "Tour Golf & Grill",
+  "town": "Portsmouth",
+  "address": "Portsmouth, NH"
+ },
+ {
+  "id": "par-28-salem-nh",
+  "facility": "Par 28",
+  "town": "Salem",
+  "address": "Salem, NH"
+ },
+ {
+  "id": "virtual-golf-at-12-ocean-grill-seabrook-nh",
+  "facility": "Virtual Golf at 12 Ocean Grill",
+  "town": "Seabrook",
+  "address": "Seabrook, NH"
+ },
+ {
+  "id": "new-england-sports-hub-somersworth-nh",
+  "facility": "New England Sports Hub",
+  "town": "Somersworth",
+  "address": "Somersworth, NH"
+ },
+ {
+  "id": "club14-indoor-golf-windham-nh",
+  "facility": "Club14 Indoor Golf",
+  "town": "Windham",
+  "address": "Windham, NH"
+ },
+ {
+  "id": "studio18-indoor-golf-wolfeboro-nh",
+  "facility": "Studio18 Indoor Golf",
+  "town": "Wolfeboro",
+  "address": "Wolfeboro, NH"
+ }
+]

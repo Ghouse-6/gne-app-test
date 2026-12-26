@@ -1,0 +1,24 @@
+[
+ {
+  "id": "the-golf-club-at-basin-harbor-vergennes-vt",
+  "region": "Addison County",
+  "name": "The Golf Club at Basin Harbor",
+  "town": "Vergennes",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.1681052,
+  "lng": -73.2518037,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "the-ralph-myhre-golf-course-middlebury-vt",
+  "region": "Addison County",
+  "name": "The Ralph Myhre Golf Course",
+  "town": "Middlebury",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.014299,
+  "lng": -73.167229,
+  "geoSource": "town-fallback"
+ }
+]

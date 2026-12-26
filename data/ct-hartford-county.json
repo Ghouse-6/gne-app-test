@@ -1,0 +1,200 @@
+[
+  {
+    "id": "blue-fox-run-golf-club-avon-ct",
+    "region": "Hartford County",
+    "name": "Blue Fox Run Golf Club",
+    "town": "Avon",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.787159,
+    "lng": -72.852046,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "copper-hill-golf-course-east-granby-ct",
+    "region": "Hartford County",
+    "name": "Copper Hill Golf Course",
+    "town": "East Granby",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.929719,
+    "lng": -72.745378,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "east-hartford-golf-club-east-hartford-ct",
+    "region": "Hartford County",
+    "name": "East Hartford Golf Club",
+    "town": "East Hartford",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.760695,
+    "lng": -72.607646,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "gillette-ridge-golf-club-bloomfield-ct",
+    "region": "Hartford County",
+    "name": "Gillette Ridge Golf Club",
+    "town": "Bloomfield",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.843772,
+    "lng": -72.741002,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "keney-park-golf-course-hartford-ct",
+    "region": "Hartford County",
+    "name": "Keney Park Golf Course",
+    "town": "Hartford",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.765933,
+    "lng": -72.681579,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "manchester-country-club-manchester-ct",
+    "region": "Hartford County",
+    "name": "Manchester Country Club",
+    "town": "Manchester",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.77524,
+    "lng": -72.524434,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "minnechaug-golf-course-glastonbury-ct",
+    "region": "Hartford County",
+    "name": "Minnechaug Golf Course",
+    "town": "Glastonbury",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.691883,
+    "lng": -72.552173,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pequabuck-golf-club-bristol-ct",
+    "region": "Hartford County",
+    "name": "Pequabuck Golf Club",
+    "town": "Bristol",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.681578,
+    "lng": -72.940749,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rockledge-golf-club-west-hartford-ct",
+    "region": "Hartford County",
+    "name": "Rockledge Golf Club",
+    "town": "West Hartford",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.766568,
+    "lng": -72.754944,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rolling-green-golf-club-rocky-hill-ct",
+    "region": "Hartford County",
+    "name": "Rolling Green Golf Club",
+    "town": "Rocky Hill",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.656624,
+    "lng": -72.661779,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "simsbury-farms-golf-club-simsbury-ct",
+    "region": "Hartford County",
+    "name": "Simsbury Farms Golf Club",
+    "town": "Simsbury",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.87253,
+    "lng": -72.828438,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "southington-country-club-southington-ct",
+    "region": "Hartford County",
+    "name": "Southington Country Club",
+    "town": "Southington",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.60716,
+    "lng": -72.87876,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "stanley-golf-course-new-britain-ct",
+    "region": "Hartford County",
+    "name": "Stanley Golf Course",
+    "town": "New Britain",
+    "holes": 27,
+    "type": "Municipal",
+    "lat": 41.676555,
+    "lng": -72.786161,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "suffield-country-club-suffield-ct",
+    "region": "Hartford County",
+    "name": "Suffield Country Club",
+    "town": "Suffield",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.999915,
+    "lng": -72.678751,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-north-at-goodwin-golf-course-hartford-ct",
+    "region": "Hartford County",
+    "name": "The North at Goodwin Golf Course",
+    "town": "Hartford",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.765933,
+    "lng": -72.681579,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "timberlin-golf-club-berlin-ct",
+    "region": "Hartford County",
+    "name": "Timberlin Golf Club",
+    "town": "Berlin",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.605451,
+    "lng": -72.778497,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "tunxis-plantation-country-club-farmington-ct",
+    "region": "Hartford County",
+    "name": "Tunxis Plantation Country Club",
+    "town": "Farmington",
+    "holes": 27,
+    "type": "Public",
+    "lat": 41.729774,
+    "lng": -72.842031,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "wintonbury-hills-golf-course-bloomfield-ct",
+    "region": "Hartford County",
+    "name": "Wintonbury Hills Golf Course",
+    "town": "Bloomfield",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.843772,
+    "lng": -72.741002,
+    "geoSource": "town-fallback"
+  }
+]

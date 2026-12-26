@@ -1,0 +1,123 @@
+[
+  {
+    "id": "beaver-meadow-golf-club-concord-nh",
+    "region": "Merrimack County",
+    "name": "Beaver Meadow Golf Club",
+    "town": "Concord",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 43.232493,
+    "lng": -71.561252,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "concord-country-club-concord-nh",
+    "region": "Merrimack County",
+    "name": "Concord Country Club",
+    "town": "Concord",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.232493,
+    "lng": -71.561252,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "country-club-of-new-hampshire-north-sutton-nh",
+    "region": "Merrimack County",
+    "name": "Country Club of New Hampshire",
+    "town": "North Sutton",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.335017,
+    "lng": -71.918365,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "countryside-golf-club-dunbarton-nh",
+    "region": "Merrimack County",
+    "name": "Countryside Golf Club",
+    "town": "Dunbarton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.112473,
+    "lng": -71.607479,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "duston-country-club-hopkinton-nh",
+    "region": "Merrimack County",
+    "name": "Duston Country Club",
+    "town": "Hopkinton",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.202191,
+    "lng": -71.696789,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "highland-links-golf-club-franklin-nh",
+    "region": "Merrimack County",
+    "name": "Highland Links Golf Club",
+    "town": "Franklin",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.453915,
+    "lng": -71.669893,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lake-sunapee-country-club-new-london-nh",
+    "region": "Merrimack County",
+    "name": "Lake Sunapee Country Club",
+    "town": "New London",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.417721,
+    "lng": -71.990609,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "loudon-country-club-loudon-nh",
+    "region": "Merrimack County",
+    "name": "Loudon Country Club",
+    "town": "Loudon",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.308134,
+    "lng": -71.44913,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "mojalaki-golf-club-franklin-nh",
+    "region": "Merrimack County",
+    "name": "Mojalaki Golf Club",
+    "town": "Franklin",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.453915,
+    "lng": -71.669893,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pembroke-pines-country-club-pembroke-nh",
+    "region": "Merrimack County",
+    "name": "Pembroke Pines Country Club",
+    "town": "Pembroke",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.167722,
+    "lng": -71.438517,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "ragged-mountain-golf-club-danbury-nh",
+    "region": "Merrimack County",
+    "name": "Ragged Mountain Golf Club",
+    "town": "Danbury",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.528318,
+    "lng": -71.868472,
+    "geoSource": "town-fallback"
+  }
+]

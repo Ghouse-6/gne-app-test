@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Multi-Facility Tee Times (Test) | Golfing New England</title>
+<meta name="description" content="Tee times across multiple New England golf facilities, shown from a snapshot data file.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="css/styles.css?v=109">
+<style>
+  .facility-block{margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border);}
+  .facility-block:first-of-type{margin-top:1.5rem; padding-top:0; border-top:none;}
+  .facility-block-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.75rem; margin-bottom:1rem;}
+  .facility-block-head h2{margin:0;}
+  .facility-block-lowest{font-family:var(--font-condensed); font-size:0.82rem; color:var(--ink-muted);}
+  .facility-block-lowest b{color:var(--ink); font-family:var(--font-body);}
+  .facility-block-location{font-family:var(--font-condensed); font-size:0.8rem; color:var(--ink-muted); letter-spacing:0.02em;}
+
+  .collapse-toggle{
+    display:flex; align-items:center; gap:0.6rem; width:100%; background:none; border:none; padding:0;
+    font:inherit; text-align:left; cursor:pointer; color:inherit;
+  }
+  .collapse-caret{flex:none; transition:transform 0.15s ease;}
+  .facility-block.collapsed .collapse-caret{transform:rotate(-90deg);}
+  .facility-block.collapsed .facility-block-body{display:none;}
+
+  .teetimes-period-head{cursor:pointer; user-select:none;}
+  .teetimes-period.collapsed .teetimes-period-dot{opacity:0.5;}
+  .teetimes-period.collapsed .teetimes-list{display:none;}
+  .teetimes-period-head .collapse-caret{margin-left:auto;}
+
+  .view-tabs{margin-top:-0.5rem;}
+  .teetimes-row-course{
+    display:inline-block; margin-left:0.6rem; padding:0.15rem 0.55rem; border-radius:99px;
+    background:var(--bg-alt); border:1px solid var(--border); font-family:var(--font-condensed);
+    font-size:0.72rem; letter-spacing:0.03em; text-transform:uppercase; color:var(--ink-muted);
+  }
+  .teetimes-row.best .teetimes-row-course{background:rgba(244,239,224,0.18); border-color:rgba(244,239,224,0.4); color:var(--on-brand);}
+  #byTime .teetimes-list{margin-top:0.5rem;}
+
+  .tt-page-callout{max-width:24rem; margin-bottom:1.5rem;}
+  /* Wide screens: heading and snapshot tags on the left, callout card in the empty space on the right.
+     Below 820px nothing changes: heading, card, tags stack in the same order as before. */
+  @media (min-width:820px){
+    .tt-top{display:grid; grid-template-columns:minmax(0,1fr) 24rem; column-gap:2rem; align-items:start;}
+    .tt-top .section-head{grid-column:1; grid-row:1;}
+    .tt-top .teetimes-meta-row{grid-column:1; grid-row:2;}
+    .tt-top .tt-page-callout{grid-column:2; grid-row:1 / span 2; max-width:none; margin:1.5rem 0 1.5rem;}
+  }
+
+  /* ---------- tee time search ---------- */
+  .tt-search [hidden], #ttResults [hidden]{display:none !important;}
+  .tt-search{background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow); padding:1.1rem 1.25rem 1.25rem; margin-bottom:1.75rem;}
+  .tt-search-head{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:0.9rem; min-height:2rem;}
+  .tt-search-head h2{font-size:1.2rem; margin:0;}
+  .tt-fields{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:0.85rem 1rem;}
+  .tt-field label, .tt-courses-label{display:block; font-family:var(--font-condensed); font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-muted); margin-bottom:0.3rem;}
+  .tt-field .region-select, .tt-field select{width:100%;}
+  .tt-field select{box-shadow:none;}
+  .tt-courses{margin-top:1.1rem;}
+  .tt-courses-chips{display:flex; gap:0.5rem; flex-wrap:wrap;}
+  .tt-courses-chips .category-tab{margin:0;}
+  .tt-results-head{display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-bottom:0.9rem;}
+  .tt-results-head .ma-count{font-size:0.92rem;}
+  .tt-sort{display:flex; align-items:center; gap:0.6rem;}
+  .tt-sort label{font-family:var(--font-condensed); font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-muted);}
+  .tt-more{display:block; margin:1.25rem auto 0;}
+  .teetimes-row-day{font-weight:700; color:var(--ink); margin-right:0.55rem;}
+  .teetimes-row.best .teetimes-row-day{color:var(--on-brand);}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f4f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1a26" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Golfing NE">
+</head>
+<body class="tab-page">
+<div data-demo-banner hidden></div>
+<header class="site">
+  <div class="wrap nav-row">
+    <nav class="primary" id="siteNav">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Golf Courses
+          <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="massachusetts.html">Massachusetts</a>
+          <a href="new-hampshire.html">New Hampshire</a>
+          <a href="maine.html">Maine</a>
+          <a href="connecticut.html">Connecticut</a>
+          <a href="vermont.html">Vermont</a>
+          <a href="rhode-island.html">Rhode Island</a>
+        </div>
+      </div>
+
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Indoor Golf
+          <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="indoor-massachusetts.html">Massachusetts</a>
+          <a href="indoor-connecticut.html">Connecticut</a>
+          <a href="indoor-new-hampshire.html">New Hampshire</a>
+          <a href="indoor-vermont.html">Vermont</a>
+          <a href="indoor-rhode-island.html">Rhode Island</a>
+          <a href="indoor-maine.html">Maine</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Par 3 Courses
+          <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="par3-massachusetts.html">Massachusetts</a>
+          <a href="par3-new-hampshire.html">New Hampshire</a>
+          <a href="par3-maine.html">Maine</a>
+          <a href="par3-connecticut.html">Connecticut</a>
+          <a href="par3-vermont.html">Vermont</a>
+          <a href="par3-rhode-island.html">Rhode Island</a>
+        </div>
+      </div>
+      <a href="featured-courses.html">Featured Courses</a>
+      <a href="featured-ranges.html">Featured Ranges</a>
+      <a href="about-us.html">About Us</a>
+      <a href="2027-schedules.html">2027 Schedules</a>
+    </nav>
+    <button type="button" class="nav-mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span>Main Menu</span>
+      <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-brand">
+      <img src="images/shield.png" alt="Golfing New England shield logo" class="hero-logo">
+      <div class="hero-wordmark">GOLFING<span class="we-new">NEWENGLAND</span><span class="dot-com">.COM</span></div>
+    </div>
+    <div class="eyebrow hero-eyebrow">Maine · New Hampshire · Vermont · Massachusetts · Rhode Island · Connecticut</div>
+    <p class="lede">A regional directory of golf courses, driving ranges, and indoor golf simulator facilities — built for the six-month season and the six months after it.</p>
+  </div>
+</section>
+
+<nav class="subnav" aria-label="Quick links">
+  <div class="wrap subnav-row">
+    <button type="button" class="subnav-mobile-toggle" aria-label="Quick links menu" aria-expanded="false">
+      <span>Quick Links</span>
+      <svg class="subnav-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="subnav-inner">
+    <a href="features.html">Features</a>
+    <a href="multi-facility-tee-times-test.html">Tee Times</a>
+    <a href="indoor-tee-times-test.html">Indoor Tee Times</a>
+    <a href="learning-center.html">The Learning Center</a>
+    <a href="instructors.html">Find an Instructor</a>
+    <a href="events.html">Events</a>
+    <a href="news-and-notes.html">News &amp; Notes</a>
+    <a href="why-every-amateur-golfer-should-get-an-official-handicap.html">Get a Handicap</a>
+    <a href="favorites.html">My Favorites</a>
+  </div>
+  </div>
+</nav>
+
+<section class="social-hub" aria-labelledby="socialHubTitle">
+  <div class="wrap">
+    <h2 id="socialHubTitle">Social Media Hub</h2>
+    <div class="social-links">
+      <a class="social-tile" href="https://www.instagram.com/golfingnewengland" target="_blank" rel="noopener">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hubIgGradient" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#hubIgGradient)"/><g fill="none" stroke="#fff" stroke-width="1.7"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.4"/></g><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></svg>
+        <div><strong>Instagram</strong><span>@golfingnewengland</span></div>
+      </a>
+      <a class="social-tile" href="https://www.facebook.com/golfingnewengland" target="_blank" rel="noopener">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0866ff"/><path fill="#fff" d="M13.3 23v-8.2h2.7l.5-3.3h-3.2V9.4c0-.9.4-1.7 1.8-1.7h1.5V4.9s-1.3-.2-2.5-.2c-2.6 0-4.2 1.5-4.2 4.3v2.5H7.1v3.3h2.8V23z"/></svg>
+        <div><strong>Facebook</strong><span>golfingnewengland</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <a class="back-link" href="index.html">&larr; Back to home</a>
+    <nav class="tee-switch" aria-label="Tee time type">
+      <a href="multi-facility-tee-times-test.html" aria-current="page">Golf courses</a>
+      <a href="indoor-tee-times-test.html">Indoor</a>
+    </nav>
+    <div class="tt-top">
+    <div class="section-head" style="margin-top:1.5rem;">
+      <h1>Tee Times — Multiple Facilities <span data-demo-badge hidden></span></h1>
+    </div>
+
+    <div class="teetimes-callout tt-page-callout">
+      <div class="tt-row">
+        <div class="tt-body">
+          <h3>Tee Times <span data-demo-badge hidden></span></h3>
+          <div class="tt-count" id="ttAggregateCount">&hellip;</div>
+          <div class="tt-count-label"><span id="ttFacilityCount">&hellip;</span></div>
+        </div>
+        <img class="tt-photo" src="images/tee_times.JPG" alt="">
+      </div>
+      <a class="btn btn-accent" href="#ttSearch">Search Tee Times</a>
+    </div>
+
+    <div class="teetimes-meta-row">
+      <span class="tag" id="teetimesUpdated">&hellip;</span>
+    </div>
+    </div>
+
+    <form class="tt-search" id="ttSearch" aria-label="Find a tee time" onsubmit="return false;">
+      <div class="tt-search-head">
+        <h2>Find a tee time</h2>
+        <button type="button" class="btn-mini" id="ttReset" hidden>Reset filters</button>
+      </div>
+      <div class="tt-fields">
+        <div class="tt-field"><label for="ttDay">Day</label><span class="region-select"><select id="ttDay"></select></span></div>
+        <div class="tt-field"><label for="ttFrom">Earliest</label><span class="region-select"><select id="ttFrom"></select></span></div>
+        <div class="tt-field"><label for="ttTo">Latest</label><span class="region-select"><select id="ttTo"></select></span></div>
+        <div class="tt-field"><label for="ttPlayers">Golfers</label><span class="region-select"><select id="ttPlayers"></select></span></div>
+        <div class="tt-field" id="ttHolesField" hidden><label for="ttHoles">Holes</label><span class="region-select"><select id="ttHoles"></select></span></div>
+        <div class="tt-field"><label for="ttPrice">Max price</label><span class="region-select"><select id="ttPrice"></select></span></div>
+      </div>
+      <div class="tt-courses" id="ttCoursesWrap" hidden>
+        <span class="tt-courses-label" id="ttCoursesLabel">Courses</span>
+        <div class="tt-courses-chips" id="ttCourses" role="group" aria-labelledby="ttCoursesLabel"></div>
+      </div>
+    </form>
+
+    <div id="ttResults" aria-live="polite" hidden>
+      <div class="tt-results-head">
+        <span class="ma-count"><b id="ttCount">0</b> <span id="ttCountLabel">tee times match</span></span>
+        <span class="tt-sort"><label for="ttSort">Sort by</label><span class="region-select"><select id="ttSort"><option value="time">Earliest first</option><option value="price">Lowest price</option></select></span></span>
+      </div>
+      <div class="teetimes-list" id="ttList"></div>
+      <button type="button" class="btn-mini tt-more" id="ttMore" hidden>Show more</button>
+    </div>
+
+    <div id="browseArea">
+      <div class="category-tabs" id="dayTabs" role="tablist" aria-label="Choose a day"></div>
+
+      <div class="category-tabs view-tabs" id="viewTabs" role="tablist" aria-label="Choose a view">
+        <button type="button" class="category-tab active" data-view="facility">By Facility</button>
+        <button type="button" class="category-tab" data-view="time">By Time</button>
+      </div>
+
+      <div id="facilities"></div>
+      <div id="byTime" style="display:none;"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Follow Us</h4>
+        <a class="footer-social" href="https://www.instagram.com/golfingnewengland" target="_blank" rel="noopener" aria-label="Instagram: @golfingnewengland (opens in a new tab)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
+          <span>@golfingnewengland</span>
+        </a>
+        <a class="footer-social" href="https://www.facebook.com/golfingnewengland" target="_blank" rel="noopener" aria-label="Facebook: golfingnewengland (opens in a new tab)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M15 7.6h-1.2a2.1 2.1 0 0 0-2.1 2.1V21M9 12.8h5.4"/></svg>
+          <span>golfingnewengland</span>
+        </a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+
+          <li><a href="indoor-massachusetts.html">Indoor Golf</a></li>
+          <li><a href="par3-massachusetts.html">Par 3 Courses</a></li>
+          <li><a href="featured-courses.html">Featured Courses</a></li>
+          <li><a href="featured-ranges.html">Featured Ranges</a></li>
+          <li><a href="events.html">Upcoming Events</a></li>
+          <li><a href="instructors.html">Golf Instructors</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>States</h4>
+        <ul>
+          <li><a href="massachusetts.html">Massachusetts</a></li>
+          <li><a href="connecticut.html">Connecticut</a></li>
+          <li><a href="new-hampshire.html">New Hampshire</a></li>
+          <li><a href="vermont.html">Vermont</a></li>
+          <li><a href="rhode-island.html">Rhode Island</a></li>
+          <li><a href="maine.html">Maine</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="index.html#">Contact</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine-print">
+      <span>&copy; 2026 Golfing New England.</span>
+      <span>golfingnewengland.com</span>
+    </div>
+  </div>
+</footer>
+<script src="js/favorites-store.js?v=1" defer></script>
+<script src="js/main.js?v=33" defer></script>
+<script src="js/app.js?v=1" defer></script>
+<script src="js/config.js?v=1"></script>
+<script src="js/teetimes.js?v=2"></script>
+<script>
+(function(){
+  var dayTabs = document.getElementById('dayTabs');
+  var viewTabs = document.getElementById('viewTabs');
+  var facilitiesEl = document.getElementById('facilities');
+  var byTimeEl = document.getElementById('byTime');
+  var updatedEl = document.getElementById('teetimesUpdated');
+  var data = null;
+  var currentView = 'facility';
+
+  var PERIOD_DOT = { 'Morning':'morning', 'Mid Day':'midday', 'Late Day':'late' };
+
+  var FACILITY_LOCATIONS = {
+    'Red Tail Golf Club': 'Devens, MA · Central Massachusetts / Worcester County',
+    'Shaker Hills Country Club': 'Harvard, MA · Central Massachusetts / Worcester County',
+    'Windham Golf Course': 'North Windham, CT · Windham County'
+  };
+
+  var FACILITY_TOWNS = {
+    'Red Tail Golf Club': 'Devens, MA',
+    'Shaker Hills Country Club': 'Harvard, MA',
+    'Windham Golf Course': 'North Windham, CT'
+  };
+
+  var FACILITY_COLORS = ['#1a4f6e', '#dd5b3f', '#5c93a8', '#b5842a', '#8a5fa8'];
+  var facilityColors = {};
+  function facilityColor(name){
+    if (!(name in facilityColors)){
+      facilityColors[name] = FACILITY_COLORS[Object.keys(facilityColors).length % FACILITY_COLORS.length];
+    }
+    return facilityColors[name];
+  }
+  function assignFacilityColors(days){
+    days.forEach(function(day){
+      day.facilities.forEach(function(facility){ facilityColor(facility.name); });
+    });
+  }
+
+  function allTimes(facility){
+    return facility.periods.reduce(function(acc, p){ return acc.concat(p.times); }, []);
+  }
+
+  function cheapestTime(facility){
+    var times = allTimes(facility);
+    return times.reduce(function(a,b){ return b.price < a.price ? b : a; }, times[0]);
+  }
+
+  function timeToMinutes(t){
+    var m = /^(\d+):(\d+)\s*(AM|PM)$/i.exec(t.trim());
+    if (!m) return 0;
+    var h = parseInt(m[1], 10) % 12;
+    if (/pm/i.test(m[3])) h += 12;
+    return h * 60 + parseInt(m[2], 10);
+  }
+
+  var CARET_SVG = '<svg class="collapse-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function renderFacility(facility){
+    var cheapest = cheapestTime(facility);
+
+    var block = document.createElement('div');
+    block.className = 'facility-block collapsed';
+
+    var head = document.createElement('button');
+    head.type = 'button';
+    head.className = 'collapse-toggle facility-block-head';
+    var location = FACILITY_LOCATIONS[facility.name];
+    head.innerHTML =
+      '<span style="display:flex; align-items:baseline; gap:0.6rem; flex-wrap:wrap;">' + CARET_SVG + '<h2 style="color:' + facilityColor(facility.name) + ';">' + facility.name + '</h2>' +
+      (location ? '<span class="facility-block-location">' + location + '</span>' : '') + '</span>' +
+      '<span class="facility-block-lowest">Lowest rate this day: <b>$' + cheapest.price.toFixed(2) + '</b></span>';
+    head.addEventListener('click', function(){ block.classList.toggle('collapsed'); });
+    block.appendChild(head);
+
+    var body = document.createElement('div');
+    body.className = 'facility-block-body';
+
+    facility.periods.forEach(function(period){
+      var dotClass = PERIOD_DOT[period.period] || 'midday';
+
+      var section = document.createElement('div');
+      section.className = 'teetimes-period collapsed';
+
+      var periodHead = document.createElement('div');
+      periodHead.className = 'teetimes-period-head';
+      periodHead.innerHTML =
+        '<span class="teetimes-period-dot ' + dotClass + '"></span>' +
+        '<h2>' + period.period + '</h2>' +
+        '<span>' + period.times.length + ' time' + (period.times.length > 1 ? 's' : '') + '</span>' +
+        CARET_SVG;
+      periodHead.addEventListener('click', function(){ section.classList.toggle('collapsed'); });
+      section.appendChild(periodHead);
+
+      var list = document.createElement('div');
+      list.className = 'teetimes-list';
+      list.innerHTML = period.times.map(function(t){
+        var isBest = t.time === cheapest.time;
+        return '<div class="teetimes-row' + (isBest ? ' best' : '') + '">' +
+          '<span class="teetimes-row-time">' + t.time + '</span>' +
+          '<span class="teetimes-row-meta">' + t.holes + ' holes &middot; ' + t.players + ' golfers' +
+            (isBest ? '<span class="badge best-rate teetimes-row-badge">Best Rate</span>' : '') +
+          '</span>' +
+          '<span class="teetimes-row-price">$' + t.price.toFixed(2) + '</span>' +
+          '<a class="btn-mini btn-mini-accent teetimes-row-book" href="' + t.bookingUrl + '" target="_blank" rel="noopener">Book &rarr;</a>' +
+        '</div>';
+      }).join('');
+      section.appendChild(list);
+
+      body.appendChild(section);
+    });
+
+    block.appendChild(body);
+
+    return block;
+  }
+
+  var PERIOD_ORDER = ['Morning', 'Mid Day', 'Late Day'];
+
+  function combinedByPeriod(day){
+    var byPeriod = {};
+    day.facilities.forEach(function(facility){
+      facility.periods.forEach(function(period){
+        if (!byPeriod[period.period]) byPeriod[period.period] = [];
+        period.times.forEach(function(t){
+          byPeriod[period.period].push({
+            time: t.time, holes: t.holes, players: t.players, price: t.price,
+            bookingUrl: t.bookingUrl, course: facility.name, minutes: timeToMinutes(t.time)
+          });
+        });
+      });
+    });
+    return PERIOD_ORDER
+      .filter(function(p){ return byPeriod[p] && byPeriod[p].length; })
+      .map(function(p){
+        var times = byPeriod[p].slice().sort(function(a,b){ return a.minutes - b.minutes; });
+        return { period: p, times: times };
+      });
+  }
+
+  function renderByTime(day){
+    var periods = combinedByPeriod(day);
+    byTimeEl.innerHTML = '';
+    if (!periods.length){
+      byTimeEl.innerHTML = '<p class="teetimes-empty">No tee times for this day.</p>';
+      return;
+    }
+
+    var allRows = periods.reduce(function(acc,p){ return acc.concat(p.times); }, []);
+    var cheapest = allRows.reduce(function(a,b){ return b.price < a.price ? b : a; }, allRows[0]);
+
+    var head = document.createElement('div');
+    head.className = 'facility-block-head';
+    head.style.marginBottom = '1rem';
+    head.innerHTML =
+      '<h2>All Facilities, Sorted by Time</h2>' +
+      '<span class="facility-block-lowest">Lowest rate this day: <b>$' + cheapest.price.toFixed(2) + '</b></span>';
+    byTimeEl.appendChild(head);
+
+    periods.forEach(function(period){
+      var dotClass = PERIOD_DOT[period.period] || 'midday';
+
+      var section = document.createElement('div');
+      section.className = 'teetimes-period collapsed';
+
+      var periodHead = document.createElement('div');
+      periodHead.className = 'teetimes-period-head';
+      periodHead.innerHTML =
+        '<span class="teetimes-period-dot ' + dotClass + '"></span>' +
+        '<h2>' + period.period + '</h2>' +
+        '<span>' + period.times.length + ' time' + (period.times.length > 1 ? 's' : '') + '</span>' +
+        CARET_SVG;
+      periodHead.addEventListener('click', function(){ section.classList.toggle('collapsed'); });
+      section.appendChild(periodHead);
+
+      var list = document.createElement('div');
+      list.className = 'teetimes-list';
+      list.innerHTML = period.times.map(function(t){
+        var isBest = t === cheapest;
+        var courseStyle = isBest ? '' : ' style="color:' + facilityColor(t.course) + '; border-color:' + facilityColor(t.course) + ';"';
+        return '<div class="teetimes-row' + (isBest ? ' best' : '') + '">' +
+          '<span class="teetimes-row-time">' + t.time + '</span>' +
+          '<span class="teetimes-row-meta">' + t.holes + ' holes &middot; ' + t.players + ' golfers' +
+            '<span class="teetimes-row-course"' + courseStyle + '>' + t.course + (FACILITY_TOWNS[t.course] ? ' &middot; ' + FACILITY_TOWNS[t.course] : '') + '</span>' +
+            (isBest ? '<span class="badge best-rate teetimes-row-badge">Best Rate</span>' : '') +
+          '</span>' +
+          '<span class="teetimes-row-price">$' + t.price.toFixed(2) + '</span>' +
+          '<a class="btn-mini btn-mini-accent teetimes-row-book" href="' + t.bookingUrl + '" target="_blank" rel="noopener">Book &rarr;</a>' +
+        '</div>';
+      }).join('');
+      section.appendChild(list);
+
+      byTimeEl.appendChild(section);
+    });
+  }
+
+  function renderDay(index){
+    var day = data.days[index];
+
+    facilitiesEl.innerHTML = '';
+    day.facilities.forEach(function(facility){
+      facilitiesEl.appendChild(renderFacility(facility));
+    });
+
+    renderByTime(day);
+  }
+
+  function applyView(){
+    facilitiesEl.style.display = currentView === 'facility' ? '' : 'none';
+    byTimeEl.style.display = currentView === 'time' ? '' : 'none';
+  }
+
+  function selectDay(index){
+    dayTabs.querySelectorAll('.category-tab').forEach(function(btn){
+      btn.classList.toggle('active', Number(btn.dataset.i) === index);
+    });
+    renderDay(index);
+    applyView();
+  }
+
+  viewTabs.querySelectorAll('.category-tab').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentView = btn.dataset.view;
+      viewTabs.querySelectorAll('.category-tab').forEach(function(b){
+        b.classList.toggle('active', b === btn);
+      });
+      applyView();
+    });
+  });
+
+  /* ---------- search: filters run in the browser over the loaded JSON, no server involved ---------- */
+  var PAGE_SIZE = 40;
+  var slots = [];
+  var shown = PAGE_SIZE;
+  var chosenCourses = {};
+  var search = {};
+
+  function esc(s){
+    return String(s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; });
+  }
+
+  function formatMinutes(mins){
+    var h = Math.floor(mins / 60), m = mins % 60;
+    return (h % 12 || 12) + ':' + (m < 10 ? '0' : '') + m + ' ' + (h < 12 ? 'AM' : 'PM');
+  }
+
+  // "players" in the data is the group sizes a time can take: "1-4", "2-4", "1 or 2", or a single number.
+  function parseGroupSizes(raw){
+    var s = String(raw).trim(), m, out = [], i;
+    if ((m = /^(\d+)\s*-\s*(\d+)$/.exec(s))){
+      for (i = +m[1]; i <= +m[2]; i++) out.push(i);
+      return out;
+    }
+    if ((m = /^(\d+)\s+or\s+(\d+)$/i.exec(s))) return [+m[1], +m[2]];
+    if (/^\d+$/.test(s)) return [+s];
+    return null;
+  }
+
+  function dayShort(dateStr){
+    return new Date(dateStr + 'T12:00:00').toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' });
+  }
+
+  function buildSlots(){
+    slots = [];
+    data.days.forEach(function(day, di){
+      day.facilities.forEach(function(facility){
+        facility.periods.forEach(function(period){
+          period.times.forEach(function(t){
+            slots.push({
+              dayIndex: di, date: day.date, course: facility.name, time: t.time, minutes: timeToMinutes(t.time),
+              holes: t.holes, players: t.players, sizes: parseGroupSizes(t.players), price: t.price, bookingUrl: t.bookingUrl
+            });
+          });
+        });
+      });
+    });
+  }
+
+  function fillSelect(el, options){
+    el.innerHTML = options.map(function(o){ return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join('');
+  }
+
+  function initSearch(){
+    buildSlots();
+    search = {
+      day: document.getElementById('ttDay'), from: document.getElementById('ttFrom'), to: document.getElementById('ttTo'),
+      players: document.getElementById('ttPlayers'), holes: document.getElementById('ttHoles'), price: document.getElementById('ttPrice'),
+      sort: document.getElementById('ttSort'), results: document.getElementById('ttResults'), list: document.getElementById('ttList'),
+      more: document.getElementById('ttMore'), reset: document.getElementById('ttReset'), browse: document.getElementById('browseArea'),
+      count: document.getElementById('ttCount'), countLabel: document.getElementById('ttCountLabel')
+    };
+
+    fillSelect(search.day, [['', 'Any day']].concat(data.days.map(function(d, i){ return [String(i), d.label]; })));
+
+    var minM = Math.min.apply(null, slots.map(function(s){ return s.minutes; }));
+    var maxM = Math.max.apply(null, slots.map(function(s){ return s.minutes; }));
+    var hours = [];
+    for (var h = Math.floor(minM / 60); h <= Math.min(23, Math.ceil(maxM / 60)); h++) hours.push([String(h * 60), formatMinutes(h * 60)]);
+    fillSelect(search.from, [['', 'Any time']].concat(hours));
+    fillSelect(search.to, [['', 'Any time']].concat(hours));
+
+    fillSelect(search.players, [['', 'Any'], ['1', '1 golfer'], ['2', '2 golfers'], ['3', '3 golfers'], ['4', '4 golfers']]);
+
+    var holeValues = [];
+    slots.forEach(function(s){ if (holeValues.indexOf(s.holes) < 0) holeValues.push(s.holes); });
+    holeValues.sort(function(a, b){ return a - b; });
+    if (holeValues.length > 1){
+      fillSelect(search.holes, [['', 'Any']].concat(holeValues.map(function(v){ return [String(v), v + ' holes']; })));
+      document.getElementById('ttHolesField').hidden = false;
+    }
+
+    var prices = slots.map(function(s){ return s.price; });
+    var lo = Math.ceil(Math.min.apply(null, prices) / 25) * 25, hi = Math.ceil(Math.max.apply(null, prices) / 25) * 25;
+    var priceOpts = [['', 'Any price']];
+    for (var p = Math.max(lo, 25); p <= hi; p += 25) priceOpts.push([String(p), 'Up to $' + p]);
+    fillSelect(search.price, priceOpts);
+
+    var courseNames = [];
+    slots.forEach(function(s){ if (courseNames.indexOf(s.course) < 0) courseNames.push(s.course); });
+    if (courseNames.length > 1){
+      var chips = document.getElementById('ttCourses');
+      chips.innerHTML = courseNames.map(function(n){
+        return '<button type="button" class="category-tab" aria-pressed="false" data-course="' + esc(n) + '">' + esc(n) + '</button>';
+      }).join('');
+      chips.querySelectorAll('.category-tab').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var name = btn.getAttribute('data-course');
+          if (chosenCourses[name]) delete chosenCourses[name]; else chosenCourses[name] = true;
+          btn.classList.toggle('active', !!chosenCourses[name]);
+          btn.setAttribute('aria-pressed', chosenCourses[name] ? 'true' : 'false');
+          runSearch(true);
+        });
+      });
+      document.getElementById('ttCoursesWrap').hidden = false;
+    }
+
+    [search.day, search.from, search.to, search.players, search.holes, search.price, search.sort].forEach(function(el){
+      el.addEventListener('change', function(){ runSearch(true); });
+    });
+    search.more.addEventListener('click', function(){ shown += PAGE_SIZE; runSearch(false); });
+    search.reset.addEventListener('click', resetSearch);
+  }
+
+  function searchIsActive(){
+    return !!(search.day.value || search.from.value || search.to.value || search.players.value || search.holes.value ||
+      search.price.value || Object.keys(chosenCourses).length);
+  }
+
+  function resetSearch(){
+    [search.day, search.from, search.to, search.players, search.holes, search.price].forEach(function(el){ el.value = ''; });
+    search.sort.value = 'time';
+    chosenCourses = {};
+    document.querySelectorAll('#ttCourses .category-tab').forEach(function(btn){
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
+    runSearch(true);
+  }
+
+  function matches(s){
+    if (search.day.value !== '' && s.dayIndex !== Number(search.day.value)) return false;
+    if (search.from.value !== '' && s.minutes < Number(search.from.value)) return false;
+    if (search.to.value !== '' && s.minutes > Number(search.to.value)) return false;
+    if (search.players.value !== '' && s.sizes && s.sizes.indexOf(Number(search.players.value)) < 0) return false;
+    if (search.holes.value !== '' && s.holes !== Number(search.holes.value)) return false;
+    if (search.price.value !== '' && s.price > Number(search.price.value)) return false;
+    var picked = Object.keys(chosenCourses);
+    if (picked.length && !chosenCourses[s.course]) return false;
+    return true;
+  }
+
+  function runSearch(resetPaging){
+    if (resetPaging) shown = PAGE_SIZE;
+    var active = searchIsActive();
+    search.reset.hidden = !active;
+    search.browse.style.display = active ? 'none' : '';
+    search.results.hidden = !active;
+    if (!active) return;
+
+    var found = slots.filter(matches);
+    if (search.sort.value === 'price'){
+      found.sort(function(a, b){ return a.price - b.price || a.dayIndex - b.dayIndex || a.minutes - b.minutes; });
+    } else {
+      found.sort(function(a, b){ return a.dayIndex - b.dayIndex || a.minutes - b.minutes || a.price - b.price; });
+    }
+
+    search.count.textContent = found.length;
+    search.countLabel.textContent = found.length === 1 ? 'tee time matches' : 'tee times match';
+
+    if (!found.length){
+      search.list.innerHTML = '<p class="teetimes-empty">No tee times match those filters. Try a wider time window, a different day, or fewer golfers.</p>';
+      search.more.hidden = true;
+      return;
+    }
+
+    var cheapest = found.reduce(function(a, b){ return b.price < a.price ? b : a; }, found[0]);
+    var showDay = search.day.value === '';
+    search.list.innerHTML = found.slice(0, shown).map(function(t){
+      var isBest = found.length > 1 && t === cheapest;
+      var courseStyle = isBest ? '' : ' style="color:' + facilityColor(t.course) + '; border-color:' + facilityColor(t.course) + ';"';
+      return '<div class="teetimes-row' + (isBest ? ' best' : '') + '">' +
+        '<span class="teetimes-row-time">' + t.time + '</span>' +
+        '<span class="teetimes-row-meta">' + (showDay ? '<span class="teetimes-row-day">' + dayShort(t.date) + '</span>' : '') +
+          t.holes + ' holes &middot; ' + esc(t.players) + ' golfers' +
+          '<span class="teetimes-row-course"' + courseStyle + '>' + esc(t.course) + (FACILITY_TOWNS[t.course] ? ' &middot; ' + FACILITY_TOWNS[t.course] : '') + '</span>' +
+          (isBest ? '<span class="badge best-rate teetimes-row-badge">Best Rate</span>' : '') +
+        '</span>' +
+        '<span class="teetimes-row-price">$' + t.price.toFixed(2) + '</span>' +
+        '<a class="btn-mini btn-mini-accent teetimes-row-book" href="' + esc(t.bookingUrl) + '" target="_blank" rel="noopener">Book &rarr;</a>' +
+      '</div>';
+    }).join('');
+
+    var remaining = found.length - shown;
+    search.more.hidden = remaining <= 0;
+    if (remaining > 0) search.more.textContent = 'Show ' + Math.min(PAGE_SIZE, remaining) + ' more (' + remaining + ' not shown)';
+  }
+
+  // Same headline numbers as the homepage callout: every time in the file, and how many facilities they span.
+  function updateCallout(){
+    var facilities = {};
+    slots.forEach(function(s){ facilities[s.course] = true; });
+    var n = Object.keys(facilities).length;
+    document.getElementById('ttAggregateCount').textContent = slots.length.toLocaleString('en-US');
+    document.getElementById('ttFacilityCount').textContent = !n ? 'upcoming tee times' : 'tee times across ' + n + ' facilit' + (n === 1 ? 'y' : 'ies');
+  }
+
+  GNETeeTimes.outdoor()
+    .then(function(json){
+      data = json;
+      assignFacilityColors(data.days);
+
+      updatedEl.textContent = GNETeeTimes.updatedLabel(data.lastUpdated);
+
+      dayTabs.innerHTML = data.days.map(function(day, i){
+        return '<button type="button" class="category-tab' + (i === 0 ? ' active' : '') + '" data-i="' + i + '">' + day.label + '</button>';
+      }).join('');
+
+      dayTabs.querySelectorAll('.category-tab').forEach(function(btn){
+        btn.addEventListener('click', function(){ selectDay(Number(btn.dataset.i)); });
+      });
+
+      if (!data.days.length){
+        document.getElementById('ttSearch').hidden = true;
+        document.getElementById('browseArea').innerHTML = GNETeeTimes.emptyHtml;
+        updateCallout();
+        return;
+      }
+
+      selectDay(0);
+      initSearch();
+      updateCallout();
+    })
+    .catch(function(){
+      facilitiesEl.innerHTML = '<p class="teetimes-empty">Could not load tee time data.</p>';
+    });
+})();
+</script>
+</body>
+</html>

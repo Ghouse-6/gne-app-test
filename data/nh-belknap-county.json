@@ -1,0 +1,68 @@
+[
+  {
+    "id": "den-brae-golf-club-sanbornton-nh",
+    "region": "Belknap County",
+    "name": "Den Brae Golf Club",
+    "town": "Sanbornton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.524186,
+    "lng": -71.601607,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lake-winnipesaukee-golf-club-meredith-nh",
+    "region": "Belknap County",
+    "name": "Lake Winnipesaukee Golf Club",
+    "town": "Meredith",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.631211,
+    "lng": -71.498585,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lakeview-golf-club-belmont-nh",
+    "region": "Belknap County",
+    "name": "Lakeview Golf Club",
+    "town": "Belmont",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.474455,
+    "lng": -71.482208,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lochmere-golf-and-country-club-tilton-nh",
+    "region": "Belknap County",
+    "name": "Lochmere Golf & Country Club",
+    "town": "Tilton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.471211,
+    "lng": -71.576458,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "oak-hill-golf-course-meredith-nh",
+    "region": "Belknap County",
+    "name": "Oak Hill Golf Course",
+    "town": "Meredith",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.631211,
+    "lng": -71.498585,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "waukewan-golf-club-center-harbor-nh",
+    "region": "Belknap County",
+    "name": "Waukewan Golf Club",
+    "town": "Center Harbor",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.702775,
+    "lng": -71.510443,
+    "geoSource": "town-fallback"
+  }
+]

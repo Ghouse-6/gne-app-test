@@ -1,0 +1,200 @@
+[
+  {
+    "id": "aspetuck-valley-country-club-weston-ct",
+    "region": "Fairfield County",
+    "name": "Aspetuck Valley Country Club",
+    "town": "Weston",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.227413,
+    "lng": -73.367061,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "candlewood-valley-country-club-new-milford-ct",
+    "region": "Fairfield County",
+    "name": "Candlewood Valley Country Club",
+    "town": "New Milford",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.601267,
+    "lng": -73.422807,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "d-fairchild-wheeler-golf-course-fairfield-ct",
+    "region": "Fairfield County",
+    "name": "D. Fairchild Wheeler Golf Course",
+    "town": "Fairfield",
+    "holes": 36,
+    "type": "Municipal",
+    "lat": 41.17594,
+    "lng": -73.272046,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "e-gaynor-brennan-golf-course-stamford-ct",
+    "region": "Fairfield County",
+    "name": "E. Gaynor Brennan Golf Course",
+    "town": "Stamford",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.079611,
+    "lng": -73.54608,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "griffith-e-harris-golf-course-greenwich-ct",
+    "region": "Fairfield County",
+    "name": "Griffith E. Harris Golf Course",
+    "town": "Greenwich",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.045366,
+    "lng": -73.634018,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "h-smith-richardson-golf-course-fairfield-ct",
+    "region": "Fairfield County",
+    "name": "H. Smith Richardson Golf Course",
+    "town": "Fairfield",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.17594,
+    "lng": -73.272046,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "longshore-golf-club-westport-ct",
+    "region": "Fairfield County",
+    "name": "Longshore Golf Club",
+    "town": "Westport",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.120831,
+    "lng": -73.343464,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "newtown-country-club-newtown-ct",
+    "region": "Fairfield County",
+    "name": "Newtown Country Club",
+    "town": "Newtown",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 41.399503,
+    "lng": -73.293982,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "oak-hills-park-golf-course-norwalk-ct",
+    "region": "Fairfield County",
+    "name": "Oak Hills Park Golf Course",
+    "town": "Norwalk",
+    "holes": 27,
+    "type": "Municipal",
+    "lat": 41.092739,
+    "lng": -73.419796,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "oronoque-country-club-stratford-ct",
+    "region": "Fairfield County",
+    "name": "Oronoque Country Club",
+    "town": "Stratford",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.205688,
+    "lng": -73.127986,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "redding-country-club-redding-ct",
+    "region": "Fairfield County",
+    "name": "Redding Country Club",
+    "town": "Redding",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.305415,
+    "lng": -73.392584,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "richter-park-golf-course-danbury-ct",
+    "region": "Fairfield County",
+    "name": "Richter Park Golf Course",
+    "town": "Danbury",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.398741,
+    "lng": -73.478103,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "ridgefield-golf-course-ridgefield-ct",
+    "region": "Fairfield County",
+    "name": "Ridgefield Golf Course",
+    "town": "Ridgefield",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.317675,
+    "lng": -73.499837,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rock-ridge-country-club-newtown-ct",
+    "region": "Fairfield County",
+    "name": "Rock Ridge Country Club",
+    "town": "Newtown",
+    "holes": 27,
+    "type": "Semi-Private",
+    "lat": 41.399503,
+    "lng": -73.293982,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sterling-farms-golf-course-stamford-ct",
+    "region": "Fairfield County",
+    "name": "Sterling Farms Golf Course",
+    "town": "Stamford",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.079611,
+    "lng": -73.54608,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "tashua-knolls-golf-club-trumbull-ct",
+    "region": "Fairfield County",
+    "name": "Tashua Knolls Golf Club",
+    "town": "Trumbull",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.272891,
+    "lng": -73.211899,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-connecticut-golf-club-easton-ct",
+    "region": "Fairfield County",
+    "name": "The Connecticut Golf Club",
+    "town": "Easton",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.264945,
+    "lng": -73.300479,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "whitney-farms-golf-club-monroe-ct",
+    "region": "Fairfield County",
+    "name": "Whitney Farms Golf Club",
+    "town": "Monroe",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.339236,
+    "lng": -73.222828,
+    "geoSource": "town-fallback"
+  }
+]

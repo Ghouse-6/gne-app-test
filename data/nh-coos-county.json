@@ -1,0 +1,79 @@
+[
+  {
+    "id": "androscoggin-valley-country-club-gorham-nh",
+    "region": "Coos County",
+    "name": "Androscoggin Valley Country Club",
+    "town": "Gorham",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.393423,
+    "lng": -71.19849,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "colebrook-country-club-colebrook-nh",
+    "region": "Coos County",
+    "name": "Colebrook Country Club",
+    "town": "Colebrook",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.895204,
+    "lng": -71.409528,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "maplewood-golf-club-berlin-nh",
+    "region": "Coos County",
+    "name": "Maplewood Golf Club",
+    "town": "Berlin",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.484328,
+    "lng": -71.277123,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "mountain-view-golf-course-whitefield-nh",
+    "region": "Coos County",
+    "name": "Mountain View Golf Course",
+    "town": "Whitefield",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.375513,
+    "lng": -71.589598,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "omni-mount-washington-resort-mount-pleasant-course-bretton-woods-nh",
+    "region": "Coos County",
+    "name": "Omni Mount Washington Resort — Mount Pleasant Course",
+    "town": "Bretton Woods",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.305266,
+    "lng": -71.497376,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "omni-mount-washington-resort-mount-washington-course-bretton-woods-nh",
+    "region": "Coos County",
+    "name": "Omni Mount Washington Resort — Mount Washington Course",
+    "town": "Bretton Woods",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.305266,
+    "lng": -71.497376,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "waumbek-golf-club-jefferson-nh",
+    "region": "Coos County",
+    "name": "Waumbek Golf Club",
+    "town": "Jefferson",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.396741,
+    "lng": -71.464694,
+    "geoSource": "town-fallback"
+  }
+]

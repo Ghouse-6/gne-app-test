@@ -1,0 +1,68 @@
+[
+ {
+  "id": "bakersfield-country-club-bakersfield-vt",
+  "region": "Franklin County",
+  "name": "Bakersfield Country Club",
+  "town": "Bakersfield",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.782149,
+  "lng": -72.801583,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "champlain-country-club-swanton-vt",
+  "region": "Franklin County",
+  "name": "Champlain Country Club",
+  "town": "Swanton",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 44.8551881,
+  "lng": -73.0877017,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "enosburg-falls-country-club-enosburg-falls-vt",
+  "region": "Franklin County",
+  "name": "Enosburg Falls Country Club",
+  "town": "Enosburg Falls",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.9184038,
+  "lng": -72.8014112,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "prospect-bay-golf-course-georgia-vt",
+  "region": "Franklin County",
+  "name": "Prospect Bay Golf Course",
+  "town": "Georgia",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.7275466,
+  "lng": -73.117637,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "richford-country-club-richford-vt",
+  "region": "Franklin County",
+  "name": "Richford Country Club",
+  "town": "Richford",
+  "holes": 9,
+  "type": "Public",
+  "lat": 45.0067138,
+  "lng": -72.6431092,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "rocky-ridge-golf-club-highgate-vt",
+  "region": "Franklin County",
+  "name": "Rocky Ridge Golf Club",
+  "town": "Highgate",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.9387324,
+  "lng": -73.0447397,
+  "geoSource": "town-fallback"
+ }
+]

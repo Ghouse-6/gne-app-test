@@ -1,0 +1,79 @@
+[
+  {
+    "id": "barren-view-golf-course-jonesboro-me",
+    "region": "Downeast & Acadia",
+    "name": "Barren View Golf Course",
+    "town": "Jonesboro",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.665504,
+    "lng": -67.59497,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "blink-bonnie-golf-links-sorrento-me",
+    "region": "Downeast & Acadia",
+    "name": "Blink Bonnie Golf Links",
+    "town": "Sorrento",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.476327,
+    "lng": -68.179987,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "causeway-club-southwest-harbor-me",
+    "region": "Downeast & Acadia",
+    "name": "Causeway Club",
+    "town": "Southwest Harbor",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.257451,
+    "lng": -68.312819,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "grindstone-neck-golf-course-winter-harbor-me",
+    "region": "Downeast & Acadia",
+    "name": "Grindstone Neck Golf Course",
+    "town": "Winter Harbor",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 44.353843,
+    "lng": -68.138455,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "kebo-valley-club-bar-harbor-me",
+    "region": "Downeast & Acadia",
+    "name": "Kebo Valley Club",
+    "town": "Bar Harbor",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.39747,
+    "lng": -68.263808,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "northeast-harbor-golf-club-mount-desert-me",
+    "region": "Downeast & Acadia",
+    "name": "Northeast Harbor Golf Club",
+    "town": "Mount Desert",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 44.333639,
+    "lng": -68.330405,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "st-croix-country-club-calais-me",
+    "region": "Downeast & Acadia",
+    "name": "St. Croix Country Club",
+    "town": "Calais",
+    "holes": 9,
+    "type": "Public",
+    "lat": 45.142952,
+    "lng": -67.217529,
+    "geoSource": "town-fallback"
+  }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "green-mountain-national-golf-course-killington-vt",
+  "region": "Rutland County",
+  "name": "Green Mountain National Golf Course",
+  "town": "Killington",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.6984264,
+  "lng": -72.8298292,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "honey-pond-farm-golf-course-middletown-springs-vt",
+  "region": "Rutland County",
+  "name": "Honey Pond Farm Golf Course",
+  "town": "Middletown Springs",
+  "holes": 9,
+  "type": "Public",
+  "lat": 43.4502324,
+  "lng": -73.1130378,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "lake-st-catherine-country-club-poultney-vt",
+  "region": "Rutland County",
+  "name": "Lake St. Catherine Country Club",
+  "town": "Poultney",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 43.4895488,
+  "lng": -73.19886,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "neshobe-golf-club-brandon-vt",
+  "region": "Rutland County",
+  "name": "Neshobe Golf Club",
+  "town": "Brandon",
+  "holes": 18,
+  "type": "Public",
+  "lat": 43.8155908,
+  "lng": -73.0767244,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "proctor-pittsford-country-club-pittsford-vt",
+  "region": "Rutland County",
+  "name": "Proctor-Pittsford Country Club",
+  "town": "Pittsford",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.6857689,
+  "lng": -73.0051898,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "rutland-country-club-rutland-vt",
+  "region": "Rutland County",
+  "name": "Rutland Country Club",
+  "town": "Rutland",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.6252006,
+  "lng": -72.9890308,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "ryder-brook-golf-club-benson-vt",
+  "region": "Rutland County",
+  "name": "Ryder Brook Golf Club",
+  "town": "Benson",
+  "holes": 9,
+  "type": "Public",
+  "lat": 43.7067307,
+  "lng": -73.3106978,
+  "geoSource": "town-fallback"
+ }
+]

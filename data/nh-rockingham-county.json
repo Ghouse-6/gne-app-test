@@ -1,0 +1,134 @@
+[
+  {
+    "id": "apple-hill-golf-club-east-kingston-nh",
+    "region": "Rockingham County",
+    "name": "Apple Hill Golf Club",
+    "town": "East Kingston",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.925865,
+    "lng": -71.002633,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "applewood-golf-links-windham-nh",
+    "region": "Rockingham County",
+    "name": "Applewood Golf Links",
+    "town": "Windham",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.811092,
+    "lng": -71.302688,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "atkinson-resort-country-club-atkinson-nh",
+    "region": "Rockingham County",
+    "name": "Atkinson Resort Country Club",
+    "town": "Atkinson",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 42.839113,
+    "lng": -71.167192,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "bill-flynns-windham-country-club-windham-nh",
+    "region": "Rockingham County",
+    "name": "Bill Flynn's Windham Country Club",
+    "town": "Windham",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.811092,
+    "lng": -71.302688,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "breakfast-hill-golf-club-greenland-nh",
+    "region": "Rockingham County",
+    "name": "Breakfast Hill Golf Club",
+    "town": "Greenland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.039732,
+    "lng": -70.845622,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "candia-woods-golf-links-candia-nh",
+    "region": "Rockingham County",
+    "name": "Candia Woods Golf Links",
+    "town": "Candia",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.056895,
+    "lng": -71.340635,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "exeter-country-club-exeter-nh",
+    "region": "Rockingham County",
+    "name": "Exeter Country Club",
+    "town": "Exeter",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 42.988453,
+    "lng": -70.961542,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "kingston-fairways-golf-club-kingston-nh",
+    "region": "Rockingham County",
+    "name": "Kingston Fairways Golf Club",
+    "town": "Kingston",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.913731,
+    "lng": -71.073595,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pease-golf-course-portsmouth-nh",
+    "region": "Rockingham County",
+    "name": "Pease Golf Course",
+    "town": "Portsmouth",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.060594,
+    "lng": -70.780349,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rockingham-country-club-newmarket-nh",
+    "region": "Rockingham County",
+    "name": "Rockingham Country Club",
+    "town": "Newmarket",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.070913,
+    "lng": -70.946939,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sagamore-hampton-golf-club-north-hampton-nh",
+    "region": "Rockingham County",
+    "name": "Sagamore-Hampton Golf Club",
+    "town": "North Hampton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.979934,
+    "lng": -70.829441,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "wentworth-by-the-sea-country-club-new-castle-nh",
+    "region": "Rockingham County",
+    "name": "Wentworth by the Sea Country Club",
+    "town": "New Castle",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.062147,
+    "lng": -70.717071,
+    "geoSource": "town-fallback"
+  }
+]

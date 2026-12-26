@@ -1,0 +1,68 @@
+[
+ {
+  "id": "dorset-field-club-dorset-vt",
+  "region": "Bennington County",
+  "name": "Dorset Field Club",
+  "town": "Dorset",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.2539368,
+  "lng": -73.1012363,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "manchester-country-club-manchester-vt",
+  "region": "Bennington County",
+  "name": "Manchester Country Club",
+  "town": "Manchester",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.2046577,
+  "lng": -73.014556,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "mt-anthony-country-club-bennington-vt",
+  "region": "Bennington County",
+  "name": "Mt Anthony Country Club",
+  "town": "Bennington",
+  "holes": 18,
+  "type": "Public",
+  "lat": 42.8924673,
+  "lng": -73.2110501,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "stamford-valley-golf-course-stamford-vt",
+  "region": "Bennington County",
+  "name": "Stamford Valley Golf Course",
+  "town": "Stamford",
+  "holes": 9,
+  "type": "Public",
+  "lat": 42.7524489,
+  "lng": -73.0686888,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "stratton-mountain-resort-golf-club-stratton-mountain-vt",
+  "region": "Bennington County",
+  "name": "Stratton Mountain Resort Golf Club",
+  "town": "Stratton Mountain",
+  "holes": 27,
+  "type": "Resort/Public",
+  "lat": 43.0862628,
+  "lng": -72.9248879,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "the-golf-club-at-equinox-manchester-vt",
+  "region": "Bennington County",
+  "name": "The Golf Club at Equinox",
+  "town": "Manchester",
+  "holes": 18,
+  "type": "Resort/Public",
+  "lat": 43.176909,
+  "lng": -73.0568716,
+  "geoSource": "town-fallback"
+ }
+]

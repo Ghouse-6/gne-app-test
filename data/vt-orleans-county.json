@@ -1,0 +1,57 @@
+[
+ {
+  "id": "barton-golf-club-barton-vt",
+  "region": "Orleans County",
+  "name": "Barton Golf Club",
+  "town": "Barton",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.7653466,
+  "lng": -72.166234,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "jay-peak-championship-golf-course-jay-vt",
+  "region": "Orleans County",
+  "name": "Jay Peak Championship Golf Course",
+  "town": "Jay",
+  "holes": 18,
+  "type": "Resort/Public",
+  "lat": 44.9481252,
+  "lng": -72.4381452,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "mountain-view-country-club-greensboro-vt",
+  "region": "Orleans County",
+  "name": "Mountain View Country Club",
+  "town": "Greensboro",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 44.5648406,
+  "lng": -72.3024948,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "newport-country-club-newport-vt",
+  "region": "Orleans County",
+  "name": "Newport Country Club",
+  "town": "Newport",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 44.9274205,
+  "lng": -72.1914029,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "orleans-country-club-orleans-vt",
+  "region": "Orleans County",
+  "name": "Orleans Country Club",
+  "town": "Orleans",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.7980652,
+  "lng": -72.1783279,
+  "geoSource": "course-match"
+ }
+]

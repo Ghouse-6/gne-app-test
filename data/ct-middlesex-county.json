@@ -1,0 +1,57 @@
+[
+  {
+    "id": "banner-lodge-country-club-moodus-ct",
+    "region": "Middlesex County",
+    "name": "Banner Lodge Country Club",
+    "town": "Moodus",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.476661,
+    "lng": -72.39212,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "fox-hopyard-golf-club-east-haddam-ct",
+    "region": "Middlesex County",
+    "name": "Fox Hopyard Golf Club",
+    "town": "East Haddam",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.476661,
+    "lng": -72.39212,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "indian-springs-golf-club-middlefield-ct",
+    "region": "Middlesex County",
+    "name": "Indian Springs Golf Club",
+    "town": "Middlefield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.514163,
+    "lng": -72.717844,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lyman-orchards-golf-club-middlefield-ct",
+    "region": "Middlesex County",
+    "name": "Lyman Orchards Golf Club",
+    "town": "Middlefield",
+    "holes": 36,
+    "type": "Public",
+    "lat": 41.514163,
+    "lng": -72.717844,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "portland-golf-club-portland-ct",
+    "region": "Middlesex County",
+    "name": "Portland Golf Club",
+    "town": "Portland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.598834,
+    "lng": -72.589071,
+    "geoSource": "town-fallback"
+  }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "crown-point-country-club-springfield-vt",
+  "region": "Windsor County",
+  "name": "Crown Point Country Club",
+  "town": "Springfield",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.3410464,
+  "lng": -72.4736494,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "fox-run-golf-club-ludlow-vt",
+  "region": "Windsor County",
+  "name": "Fox Run Golf Club",
+  "town": "Ludlow",
+  "holes": 18,
+  "type": "Public",
+  "lat": 43.4176906,
+  "lng": -72.6982226,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "john-p-larkin-country-club-windsor-vt",
+  "region": "Windsor County",
+  "name": "John P. Larkin Country Club",
+  "town": "Windsor",
+  "holes": 9,
+  "type": "Public",
+  "lat": 43.5038598,
+  "lng": -72.3940472,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "okemo-valley-golf-club-ludlow-vt",
+  "region": "Windsor County",
+  "name": "Okemo Valley Golf Club",
+  "town": "Ludlow",
+  "holes": 18,
+  "type": "Public",
+  "lat": 43.3961459,
+  "lng": -72.7011648,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "white-river-golf-club-rochester-vt",
+  "region": "Windsor County",
+  "name": "White River Golf Club",
+  "town": "Rochester",
+  "holes": 9,
+  "type": "Public",
+  "lat": 43.8271533,
+  "lng": -72.7940647,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "woodstock-country-club-woodstock-vt",
+  "region": "Windsor County",
+  "name": "Woodstock Country Club",
+  "town": "Woodstock",
+  "holes": 18,
+  "type": "Public",
+  "lat": 43.6114798,
+  "lng": -72.5157184,
+  "geoSource": "course-match"
+ }
+]

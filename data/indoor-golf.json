@@ -1,0 +1,800 @@
+[
+ {
+  "state": "Massachusetts",
+  "facility": "X-Golf Acton",
+  "town": "Acton",
+  "address": "145 Great Road, Acton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Matchplay Golf and Sports Lounge - Andover",
+  "town": "Andover",
+  "address": "209 N Main St, Suite 60, Andover, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Dr. Green's Golf and Entertainment",
+  "town": "Ashland",
+  "address": "83 Union St, Ashland, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "New England Indoor Golf",
+  "town": "Auburn",
+  "address": "440 Washington St, Auburn, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Birdie Barn",
+  "town": "Bellingham",
+  "address": "15 N Main Street, Bellingham, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "X-Golf Hudson",
+  "town": "Berlin",
+  "address": "48 Highland Common E, Berlin, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Champions Indoor Golf - Billerica",
+  "town": "Billerica",
+  "address": "446 Boston Rd, Unit 8, Billerica, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "CityGolf Boston",
+  "town": "Boston",
+  "address": "167 Milk St, Boston, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Five Iron Golf - Boston",
+  "town": "Boston",
+  "address": "1 Washington St, Boston, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Golf Lounge 18 - Braintree",
+  "town": "Braintree",
+  "address": "250 Granite St, Braintree, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Champions Indoor Golf - Bridgewater",
+  "town": "Bridgewater",
+  "address": "925 Bedford St, Unit 3, Bridgewater, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Big Sticks Indoor Golf",
+  "town": "Burlington",
+  "address": "26 Ray Ave, Burlington, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "MIT Recreation - Indoor Golf Range",
+  "town": "Cambridge",
+  "address": "120 Vassar St #4311, Cambridge, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Golf Tavern",
+  "town": "Cohasset",
+  "address": "390 Chief Justice Cushing Hwy, Cohasset, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Downswing's Indoor Golf Center",
+  "town": "Dalton",
+  "address": "813 Dalton Division Rd, Dalton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Golf Club",
+  "town": "Deerfield",
+  "address": "6 Railroad Yard Rd, Deerfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "4Ever Golf - Dudley",
+  "town": "Dudley",
+  "address": "184 W Main St, Dudley, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "X-Golf Walpole",
+  "town": "East Walpole",
+  "address": "50 Providence Highway, East Walpole, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Cottage Street Golf",
+  "town": "Easthampton",
+  "address": "40 Maine Ave, Easthampton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Pastimes Golf - Indoor Golf Simulator",
+  "town": "Falmouth",
+  "address": "310 Dillingham Ave, Unit A, Falmouth, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Mully's Indoor Golf Lounge",
+  "town": "Fitchburg",
+  "address": "44 Old Princeton Rd, Fitchburg, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "GolfX",
+  "town": "Franklin",
+  "address": "842 Upper Union St, Franklin, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Golf Rx - Indoor Golf",
+  "town": "Gardner",
+  "address": "109 Main St, Gardner, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Tee Box",
+  "town": "Halifax",
+  "address": "Shelby Plaza, 284 Monponsett Street, Halifax, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "X Golf Hanover",
+  "town": "Hanover",
+  "address": "1207 Washington Street, Hanover, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "4Ever Golf - Holden",
+  "town": "Holden",
+  "address": "1676 Main St, Holden, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Players' Retreat Sports Bar",
+  "town": "Jefferson",
+  "address": "1800 Main St, Jefferson, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Broken Tee Virtual Golf Club",
+  "town": "Lakeville",
+  "address": "166 County St, Lakeville, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "4-JAXE",
+  "town": "Littleton",
+  "address": "806 Constitution Ave, Littleton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Rod's Golf Improvement Center",
+  "town": "Littleton",
+  "address": "320 Great Road, Littleton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Back Nine Golf",
+  "town": "Maynard",
+  "address": "11 Digital Way, Ste A08, Maynard, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Birdie Bay",
+  "town": "Medfield",
+  "address": "93 West St, Unit C, Medfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "X-Golf Methuen",
+  "town": "Methuen",
+  "address": "90 Pleasant Valley Street, Methuen, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Clubhouse Golf & Entertainment",
+  "town": "Middleton",
+  "address": "220 South Main Street, Middleton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "MulHiggins Indoor Golf",
+  "town": "Natick",
+  "address": "7 Erie Dr, Natick, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Ae Game Golf",
+  "town": "Needham",
+  "address": "322 Reservoir St, Needham, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Pappas Golf",
+  "town": "North Chelmsford",
+  "address": "70 Princeton St, North Chelmsford, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Golf VX North Dartmouth",
+  "town": "North Dartmouth",
+  "address": "127 Faunce Corner Rd, North Dartmouth, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Bogey's Indoor Golf",
+  "town": "Norton",
+  "address": "175 Mansfield Ave #3, Norton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Birdie Train Golf Lounge",
+  "town": "Orange",
+  "address": "245 Tully Rd, Orange, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Indoor Golf Sims",
+  "town": "Orleans",
+  "address": "9 West Rd, Orleans, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Golf Lounge 18 - Peabody",
+  "town": "Peabody",
+  "address": "210 Andover St, Peabody, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "iGolf Pembroke",
+  "town": "Pembroke",
+  "address": "296 Old Oak St, Pembroke, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Off Course",
+  "town": "Pittsfield",
+  "address": "10 Lyman St, Suite 7, Pittsfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Champions Indoor Golf at The Pinehills",
+  "town": "Plymouth",
+  "address": "33 Summerhouse Drive, Plymouth, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Coombes Champion Golf",
+  "town": "Quincy",
+  "address": "111 Willard St, Suite 1D, Quincy, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Flogolf Lounge",
+  "town": "Saugus",
+  "address": "880 Broadway, Saugus, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Broadway Golf Club",
+  "town": "South Boston",
+  "address": "129 F St, South Boston, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Links and Drinks",
+  "town": "South Easton",
+  "address": "7 Lois Lane, South Easton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "iGolf Easton",
+  "town": "South Easton",
+  "address": "502 Foundry St, South Easton, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Golf at Drunken Rabbit",
+  "town": "South Hadley",
+  "address": "749A New Ludlow Rd, South Hadley, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Max's Swing Lounge",
+  "town": "Springfield",
+  "address": "1000 Hall of Fame Ave, Springfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Topgolf Swing Suite at MGM Springfield",
+  "town": "Springfield",
+  "address": "1 MGM Way, Springfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Club 72 Golf Simulators",
+  "town": "Tyngsborough",
+  "address": "161 Westford Rd, Tyngsborough, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Birdie Bar",
+  "town": "Waltham",
+  "address": "411 Waverley Oaks Rd #131, Waltham, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "X Golf Wayland",
+  "town": "Wayland",
+  "address": "60 Andrew Ave, Wayland, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Swing 365 Indoor Golf Lounge",
+  "town": "West Boylston",
+  "address": "187 Prospect St, West Boylston, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Donnellan Golf",
+  "town": "West Yarmouth",
+  "address": "585 Main Street, West Yarmouth, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "FORE! Golf Entertainment",
+  "town": "Westborough",
+  "address": "153 Turnpike Rd, Westborough, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Par 4 The Course",
+  "town": "Westfield",
+  "address": "99 Springfield Rd, Westfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Tee Times Indoor Golf",
+  "town": "Westfield",
+  "address": "181 Root Rd, Westfield, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Gopher's Indoor Golf Simulators",
+  "town": "Westford",
+  "address": "22 Town Farm Rd, Westford, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Bay State Golf Club",
+  "town": "Wilmington",
+  "address": "2 Lowell St #6A, Wilmington, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Pure Drive Golf",
+  "town": "Woburn",
+  "address": "224 W Cummings Park, Woburn, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "Tee Up Taproom Golf Simulators and Bar",
+  "town": "Worcester",
+  "address": "70 James Street, Suite 235, Worcester, MA"
+ },
+ {
+  "state": "Massachusetts",
+  "facility": "The Links at Stakes",
+  "town": "Worcester",
+  "address": "1285 Pleasant St, Worcester, MA"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Cloud 9 Virtual Golf",
+  "town": "Avon",
+  "address": "177 W Main St, Avon, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Full Circle Golf",
+  "town": "Berlin",
+  "address": "170 Deming Rd, Berlin, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Lounge 18 - Canton",
+  "town": "Canton",
+  "address": "110 Albany Turnpike, Suite 909, Canton, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Lounge 18 - Danbury",
+  "town": "Danbury",
+  "address": "7 Backus Ave, Space C101, Danbury, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Bear's Virtual Golf",
+  "town": "Danielson",
+  "address": "31 Commerce Ave, Danielson, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Essex Indoor Golf Center",
+  "town": "Essex",
+  "address": "23 Saybrook Rd, Essex, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Lab CT",
+  "town": "Fairfield",
+  "address": "2317 Black Rock Tpke, Fairfield, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Lounge 18 - Fairfield",
+  "town": "Fairfield",
+  "address": "85 Mill Plain Rd, Suite H, Fairfield, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Oakwood Virtual Golf",
+  "town": "Glastonbury",
+  "address": "293 Oakwood Dr, Glastonbury, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Rock Pile Golf Club",
+  "town": "Greenwich",
+  "address": "600 West Putnam Avenue, Greenwich, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Shoreline Golf House",
+  "town": "Madison",
+  "address": "170 Fort Path Rd, Madison, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "The Simulators at MCC",
+  "town": "Manchester",
+  "address": "305 S Main St, Manchester, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "One Golf Haven",
+  "town": "Milford",
+  "address": "461 Bridgeport Ave, Milford, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Oasis CT",
+  "town": "Monroe",
+  "address": "695 Main St, Monroe, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "The Players Club at Whitney Farms Golf Club",
+  "town": "Monroe",
+  "address": "175 Shelton Rd, Monroe, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Stingers Indoor Golf",
+  "town": "New Britain",
+  "address": "679 Farmington Ave, New Britain, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "The Office Golf CT",
+  "town": "New Fairfield",
+  "address": "4 Dunham Dr, New Fairfield, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Arena Golf",
+  "town": "Newington",
+  "address": "300 Alumni Rd, Newington, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Cove",
+  "town": "North Haven",
+  "address": "336 State St, North Haven, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Bushwood Indoor Golf",
+  "town": "Norwich",
+  "address": "188 W Town St, Norwich, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Lounge 18 - Orange",
+  "town": "Orange",
+  "address": "220 Indian River Rd, Orange, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Indoor Golf at Chris Cote's Golf Shop",
+  "town": "Portland",
+  "address": "750B Portland-Cobalt Rd, Portland, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Patty B's Golf Shack",
+  "town": "Putnam",
+  "address": "26 Buck St, Putnam, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Golf Lounge 18 - South Windsor",
+  "town": "South Windsor",
+  "address": "401 Evergreen Way, Unit 401, South Windsor, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Happy's Indoor Golf",
+  "town": "Southington",
+  "address": "22 Center St, Southington, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "JL Golf Academy",
+  "town": "Stamford",
+  "address": "75 High Ridge Rd, Stamford, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "ZSTRICT at Chelsea Piers",
+  "town": "Stamford",
+  "address": "1 Blachley Rd, Suite 102, Stamford, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "X-Golf Stratford",
+  "town": "Stratford",
+  "address": "345 Hawley Ln, Stratford, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "Back 9 Social",
+  "town": "Wallingford",
+  "address": "805 N Colony Rd, Wallingford, CT"
+ },
+ {
+  "state": "Connecticut",
+  "facility": "CT Virtual Golf",
+  "town": "Waterbury",
+  "address": "108 Captain Neville Dr, Waterbury, CT"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "GOLFTEC Rhode Island",
+  "town": "Cranston",
+  "address": "10 Worthington Rd, Unit B, Cranston, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Golfers' Warehouse",
+  "town": "Cranston",
+  "address": "60 Freeway Dr, Cranston, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Topgolf Swing Suite - Cranston",
+  "town": "Cranston",
+  "address": "120 Sockanosset Cross Rd, Cranston, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Inside Links",
+  "town": "Cumberland",
+  "address": "132 Mendon Rd, Unit 4, Cumberland, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Grip it and Rip it Golf Sims",
+  "town": "East Greenwich",
+  "address": "3377 S County Trl, East Greenwich, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Shanks Clubhouse",
+  "town": "East Greenwich",
+  "address": "5700 Post Rd, East Greenwich, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "V Golf - East Providence",
+  "town": "East Providence",
+  "address": "860A Waterman Ave, Unit 4, East Providence, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Newport Indoor Golf",
+  "town": "Portsmouth",
+  "address": "1947 W Main Rd, Portsmouth, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "The Dusty Planet",
+  "town": "Providence",
+  "address": "39 Troy St, Providence, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "V Golf Indoor Golf Simulator Suites",
+  "town": "Providence",
+  "address": "1533 Chalkstone Ave, Providence, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Airport Golf Simulator",
+  "town": "Warwick",
+  "address": "30 Coronado Rd, Warwick, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Golf 365 RI",
+  "town": "Warwick",
+  "address": "85 Byfield St, Warwick, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Rhode Island Indoor Golf Simulator",
+  "town": "Warwick",
+  "address": "30 Coronado Rd, Warwick, RI"
+ },
+ {
+  "state": "Rhode Island",
+  "facility": "Westerly Virtual Golf",
+  "town": "Westerly",
+  "address": "114 Granite St, Westerly, RI"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "GOLF360 (KGOLF360)",
+  "town": "Bedford",
+  "address": "893 Hanover Street, Bedford, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "X-Golf Bedford",
+  "town": "Bedford",
+  "address": "5 Colby Ct, Unit 110, Bedford, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Mulligans Indoor Golf",
+  "town": "Hudson",
+  "address": "5E Crane Way, Hudson, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "White Mountain Indoor Golf",
+  "town": "Intervale",
+  "address": "Intervale, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Golf Garage (Lebanon)",
+  "town": "Lebanon",
+  "address": "85 Mechanic St h1 1, Lebanon, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "The Indoor Golf Club",
+  "town": "Londonderry",
+  "address": "Londonderry, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Derryfield Country Club - Indoor Golf",
+  "town": "Manchester",
+  "address": "625 Mammoth Road, Manchester, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Mike's Indoor Golf and Learning Center",
+  "town": "Manchester",
+  "address": "Manchester, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Coach Club",
+  "town": "North Hampton",
+  "address": "North Hampton, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Tour Portsmouth",
+  "town": "Portsmouth",
+  "address": "Portsmouth, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Virtual Golf at 12 Ocean Grill",
+  "town": "Seabrook",
+  "address": "Seabrook, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Club14 Indoor Golf",
+  "town": "Windham",
+  "address": "Windham, NH"
+ },
+ {
+  "state": "New Hampshire",
+  "facility": "Studio18 Indoor Golf",
+  "town": "Wolfeboro",
+  "address": "Wolfeboro, NH"
+ },
+ {
+  "state": "Vermont",
+  "facility": "Golf Garage (Burlington)",
+  "town": "Burlington",
+  "address": "1185 Shelburne RD, Suite #1, Burlington, VT"
+ },
+ {
+  "state": "Vermont",
+  "facility": "Stonehedge Indoor Golf",
+  "town": "Rutland",
+  "address": "172 South Main St, Rutland, VT"
+ },
+ {
+  "state": "Vermont",
+  "facility": "Gonzo's HD Sports",
+  "town": "South Burlington",
+  "address": "Williston Road, South Burlington, VT"
+ },
+ {
+  "state": "Vermont",
+  "facility": "Indoor Golf at Alpine Shop",
+  "town": "South Burlington",
+  "address": "South Burlington, VT"
+ },
+ {
+  "state": "Vermont",
+  "facility": "The Nine Indoor Golf Lounge",
+  "town": "South Burlington",
+  "address": "1205 Airport Pkwy, South Burlington, VT"
+ },
+ {
+  "state": "Maine",
+  "facility": "KV Indoor Golf (Kennebec Valley Indoor Golf)",
+  "town": "Augusta",
+  "address": "23 Leighton Rd, Augusta, ME"
+ },
+ {
+  "state": "Maine",
+  "facility": "Apex Golf",
+  "town": "Portland",
+  "address": "2445 Congress Street, Portland, ME"
+ },
+ {
+  "state": "Maine",
+  "facility": "Sim City Indoor Golf",
+  "town": "Westbrook",
+  "address": "100 Larrabee Rd Ste 250, Portland, ME"
+ },
+ {
+  "state": "Maine",
+  "facility": "X-Golf Portland",
+  "town": "Portland",
+  "address": "Portland, ME"
+ },
+ {
+  "state": "Maine",
+  "facility": "Champions Fitness Club - Indoor Golf Simulator",
+  "town": "Waterville",
+  "address": "30 Elm Plaza, Waterville, ME"
+ }
+]

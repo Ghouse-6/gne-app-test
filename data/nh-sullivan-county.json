@@ -1,0 +1,35 @@
+[
+  {
+    "id": "claremont-country-club-claremont-nh",
+    "region": "Sullivan County",
+    "name": "Claremont Country Club",
+    "town": "Claremont",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 43.38647,
+    "lng": -72.334496,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "eastman-golf-links-grantham-nh",
+    "region": "Sullivan County",
+    "name": "Eastman Golf Links",
+    "town": "Grantham",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.51659,
+    "lng": -72.149093,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "newport-golf-club-newport-nh",
+    "region": "Sullivan County",
+    "name": "Newport Golf Club",
+    "town": "Newport",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.371345,
+    "lng": -72.202789,
+    "geoSource": "town-fallback"
+  }
+]

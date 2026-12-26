@@ -1,0 +1,30 @@
+[
+ {
+  "id": "arrowhead-golf-course-milton-vt",
+  "region": "Chittenden",
+  "name": "Arrowhead Golf Course",
+  "town": "Milton",
+  "holes": 9
+ },
+ {
+  "id": "bradford-golf-club-bradford-vt",
+  "region": "Orange",
+  "name": "Bradford Golf Club",
+  "town": "Bradford",
+  "holes": 9
+ },
+ {
+  "id": "stonehedge-golf-course-north-clarendon-vt",
+  "region": "Rutland",
+  "name": "Stonehedge Golf Course",
+  "town": "North Clarendon",
+  "holes": 9
+ },
+ {
+  "id": "sitzmark-lodge-golf-club-wilmington-vt",
+  "region": "Windham",
+  "name": "Sitzmark Lodge Golf Club",
+  "town": "Wilmington",
+  "holes": 18
+ }
+]

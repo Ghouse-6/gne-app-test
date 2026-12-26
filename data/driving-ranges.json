@@ -1,0 +1,24 @@
+[
+  {
+    "id": "sun-n-air-golf-center",
+    "name": "Sun 'N Air Golf Center",
+    "town": "Danvers",
+    "state": "MA",
+    "address": "210 Conant Street, Danvers, MA 01923",
+    "phone": "(978) 774-8180",
+    "website": "https://sunairgolf.com",
+    "slug": "sun-n-air-golf-center",
+    "member": true
+  },
+  {
+    "id": "windham-driving-range",
+    "name": "Windham Driving Range",
+    "town": "North Windham",
+    "state": "CT",
+    "address": "184 Club Road, North Windham, CT 06256",
+    "phone": "(860) 456-1971",
+    "website": "https://www.windhamgc.com/toptracer-driving-range/",
+    "slug": "windham-driving-range",
+    "member": true
+  }
+]

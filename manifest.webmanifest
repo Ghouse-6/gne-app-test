@@ -1,0 +1,21 @@
+{
+  "id": "explore.html",
+  "name": "Golfing New England",
+  "short_name": "Golfing NE",
+  "description": "Golf courses, driving ranges and indoor golf across New England, with tee times and favorites.",
+  "lang": "en-US",
+  "start_url": "explore.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f9",
+  "theme_color": "#f4f7f9",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Tee Times", "url": "multi-facility-tee-times-test.html"},
+    {"name": "Favorites", "url": "favorites.html"}
+  ]
+}

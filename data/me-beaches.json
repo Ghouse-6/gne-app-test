@@ -1,0 +1,114 @@
+[
+  {
+    "id": "atlantic-pines-golf-club-wells-me",
+    "region": "Beaches",
+    "name": "Atlantic Pines Golf Club",
+    "town": "Wells",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.311219,
+    "lng": -70.632614,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "biddeford-saco-country-club-saco-me",
+    "region": "Beaches",
+    "name": "Biddeford-Saco Country Club",
+    "town": "Saco",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.527959,
+    "lng": -70.416071,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "cape-arundel-golf-club-kennebunkport-me",
+    "region": "Beaches",
+    "name": "Cape Arundel Golf Club",
+    "town": "Kennebunkport",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.366714,
+    "lng": -70.430941,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "cape-neddick-country-club-york-me",
+    "region": "Beaches",
+    "name": "Cape Neddick Country Club",
+    "town": "York",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.223312,
+    "lng": -70.590896,
+    "geoSource": "address",
+    "address": "650 Shore Rd, Cape Neddick, ME"
+  },
+  {
+    "id": "deep-brook-golf-course-saco-me",
+    "region": "Beaches",
+    "name": "Deep Brook Golf Course",
+    "town": "Saco",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.527959,
+    "lng": -70.423071,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "dunegrass-golf-club-old-orchard-beach-me",
+    "region": "Beaches",
+    "name": "Dunegrass Golf Club",
+    "town": "Old Orchard Beach",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.533771,
+    "lng": -70.356845,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "links-at-outlook-golf-club-south-berwick-me",
+    "region": "Beaches",
+    "name": "Links at Outlook Golf Club",
+    "town": "South Berwick",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.230612,
+    "lng": -70.752424,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sanford-country-club-sanford-me",
+    "region": "Beaches",
+    "name": "Sanford Country Club",
+    "town": "Sanford",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.424142,
+    "lng": -70.757859,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-ledges-golf-club-york-me",
+    "region": "Beaches",
+    "name": "The Ledges Golf Club",
+    "town": "York",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.195286,
+    "lng": -70.741517,
+    "geoSource": "address",
+    "address": "1 Ledges Dr, York, ME"
+  },
+  {
+    "id": "webhannet-golf-club-kennebunk-me",
+    "region": "Beaches",
+    "name": "Webhannet Golf Club",
+    "town": "Kennebunk",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.380427,
+    "lng": -70.553958,
+    "geoSource": "town-fallback"
+  }
+]

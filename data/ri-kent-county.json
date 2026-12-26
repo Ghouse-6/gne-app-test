@@ -1,0 +1,68 @@
+[
+ {
+  "id": "coventry-pines-golf-course-coventry-ri",
+  "region": "Kent County",
+  "name": "Coventry Pines Golf Course",
+  "town": "Coventry",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.6700001,
+  "lng": -71.6304709,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "east-greenwich-golf-club-east-greenwich-ri",
+  "region": "Kent County",
+  "name": "East Greenwich Golf Club",
+  "town": "East Greenwich",
+  "holes": 9,
+  "type": "Municipal",
+  "lat": 41.6574189,
+  "lng": -71.5090328,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "goddard-memorial-golf-course-warwick-ri",
+  "region": "Kent County",
+  "name": "Goddard Memorial Golf Course",
+  "town": "Warwick",
+  "holes": 9,
+  "type": "Municipal",
+  "lat": 41.6570014,
+  "lng": -71.4348469,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "harbor-lights-golf-and-country-club-warwick-ri",
+  "region": "Kent County",
+  "name": "Harbor Lights Golf & Country Club",
+  "town": "Warwick",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.6992717,
+  "lng": -71.4586114,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "valley-country-club-warwick-ri",
+  "region": "Kent County",
+  "name": "Valley Country Club",
+  "town": "Warwick",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 41.7028464,
+  "lng": -71.5083233,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "west-warwick-country-club-west-warwick-ri",
+  "region": "Kent County",
+  "name": "West Warwick Country Club",
+  "town": "West Warwick",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 41.7249777,
+  "lng": -71.5141908,
+  "geoSource": "course-match"
+ }
+]

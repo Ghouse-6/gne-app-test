@@ -1,0 +1,35 @@
+[
+ {
+  "id": "bradford-golf-club-bradford-vt",
+  "region": "Orange County",
+  "name": "Bradford Golf Club",
+  "town": "Bradford",
+  "holes": 9,
+  "type": "Public",
+  "lat": 43.9945571,
+  "lng": -72.1251967,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "lake-morey-resort-country-club-fairlee-vt",
+  "region": "Orange County",
+  "name": "Lake Morey Resort Country Club",
+  "town": "Fairlee",
+  "holes": 18,
+  "type": "Resort/Public",
+  "lat": 43.906303,
+  "lng": -72.147903,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "montague-golf-club-randolph-vt",
+  "region": "Orange County",
+  "name": "Montague Golf Club",
+  "town": "Randolph",
+  "holes": 9,
+  "type": "Public",
+  "lat": 43.9230758,
+  "lng": -72.6552587,
+  "geoSource": "course-match"
+ }
+]

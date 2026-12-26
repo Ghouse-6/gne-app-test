@@ -1,0 +1,101 @@
+[
+ {
+  "id": "arrowhead-golf-course-milton-vt",
+  "region": "Chittenden County",
+  "name": "Arrowhead Golf Course",
+  "town": "Milton",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.6838121,
+  "lng": -73.1592514,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "catamount-golf-club-st-george-vt",
+  "region": "Chittenden County",
+  "name": "Catamount Golf Club",
+  "town": "St. George",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.3840353,
+  "lng": -73.121329,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "cedar-knoll-country-club-hinesburg-vt",
+  "region": "Chittenden County",
+  "name": "Cedar Knoll Country Club",
+  "town": "Hinesburg",
+  "holes": 27,
+  "type": "Semi-Private",
+  "lat": 44.3035588,
+  "lng": -73.0791761,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "essex-country-club-essex-junction-vt",
+  "region": "Chittenden County",
+  "name": "Essex Country Club",
+  "town": "Essex Junction",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.4906817,
+  "lng": -73.11136,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "kwiniaska-golf-club-shelburne-vt",
+  "region": "Chittenden County",
+  "name": "Kwiniaska Golf Club",
+  "town": "Shelburne",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 44.3941503,
+  "lng": -73.1988226,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "the-links-at-lang-farm-essex-junction-vt",
+  "region": "Chittenden County",
+  "name": "The Links at Lang Farm",
+  "town": "Essex Junction",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.4906817,
+  "lng": -73.11136,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "vermont-national-country-club-south-burlington-vt",
+  "region": "Chittenden County",
+  "name": "Vermont National Country Club",
+  "town": "South Burlington",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.4364298,
+  "lng": -73.1808756,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "west-bolton-golf-club-jericho-vt",
+  "region": "Chittenden County",
+  "name": "West Bolton Golf Club",
+  "town": "Jericho",
+  "holes": 18,
+  "type": "Public",
+  "lat": 44.4424258,
+  "lng": -72.9035645,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "williston-golf-club-williston-vt",
+  "region": "Chittenden County",
+  "name": "Williston Golf Club",
+  "town": "Williston",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 44.4385339,
+  "lng": -73.0727666,
+  "geoSource": "town-fallback"
+ }
+]

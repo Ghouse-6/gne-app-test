@@ -1,0 +1,107 @@
+[
+ {
+  "id": "candlewood-lake-club-brookfield-ct",
+  "region": "Fairfield",
+  "name": "Candlewood Lake Club",
+  "town": "Brookfield",
+  "holes": 18
+ },
+ {
+  "id": "carl-dickman-par-3-golf-course-fairfield-ct",
+  "region": "Fairfield",
+  "name": "Carl Dickman Par 3 Golf Course",
+  "town": "Fairfield",
+  "holes": 9
+ },
+ {
+  "id": "short-beach-golf-course-stratford-ct",
+  "region": "Fairfield",
+  "name": "Short Beach Golf Course",
+  "town": "Stratford",
+  "holes": 9
+ },
+ {
+  "id": "silvermine-golf-club-executive-course-norwalk-ct",
+  "region": "Fairfield",
+  "name": "Silvermine Golf Club (Executive Course)",
+  "town": "Norwalk",
+  "holes": 9
+ },
+ {
+  "id": "buena-vista-golf-course-west-hartford-ct",
+  "region": "Hartford",
+  "name": "Buena Vista Golf Course",
+  "town": "West Hartford",
+  "holes": 9
+ },
+ {
+  "id": "westwoods-golf-course-farmington-ct",
+  "region": "Hartford",
+  "name": "Westwoods Golf Course",
+  "town": "Farmington",
+  "holes": 18
+ },
+ {
+  "id": "quarry-view-golf-course-east-canaan-ct",
+  "region": "Litchfield",
+  "name": "Quarry View Golf Course",
+  "town": "East Canaan",
+  "holes": 9
+ },
+ {
+  "id": "miner-hills-golf-course-middletown-ct",
+  "region": "Middlesex",
+  "name": "Miner Hills Golf Course",
+  "town": "Middletown",
+  "holes": 9
+ },
+ {
+  "id": "apple-nine-par-3-middlefield-ct",
+  "region": "Middlesex",
+  "name": "Apple Nine Par 3",
+  "town": "Middlefield",
+  "holes": 9
+ },
+ {
+  "id": "portland-golf-course-west-portland-ct",
+  "region": "Middlesex",
+  "name": "Portland Golf Course West",
+  "town": "Portland",
+  "holes": 18
+ },
+ {
+  "id": "gainfield-farms-golf-course-southbury-ct",
+  "region": "New Haven",
+  "name": "Gainfield Farms Golf Course",
+  "town": "Southbury",
+  "holes": 9
+ },
+ {
+  "id": "highland-greens-golf-course-prospect-ct",
+  "region": "New Haven",
+  "name": "Highland Greens Golf Course",
+  "town": "Prospect",
+  "holes": 9
+ },
+ {
+  "id": "the-orchards-golf-course-milford-ct",
+  "region": "New Haven",
+  "name": "The Orchards Golf Course",
+  "town": "Milford",
+  "holes": 9
+ },
+ {
+  "id": "twin-lakes-golf-course-north-branford-ct",
+  "region": "New Haven",
+  "name": "Twin Lakes Golf Course",
+  "town": "North Branford",
+  "holes": 9
+ },
+ {
+  "id": "cedar-ridge-golf-course-east-lyme-ct",
+  "region": "New London",
+  "name": "Cedar Ridge Golf Course",
+  "town": "East Lyme",
+  "holes": 18
+ }
+]

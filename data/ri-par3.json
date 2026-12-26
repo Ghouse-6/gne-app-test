@@ -1,0 +1,37 @@
+[
+ {
+  "id": "windmill-hill-golf-course-warren-ri",
+  "region": "Bristol",
+  "name": "Windmill Hill Golf Course",
+  "town": "Warren",
+  "holes": 9
+ },
+ {
+  "id": "button-hole-short-course-providence-ri",
+  "region": "Providence",
+  "name": "Button Hole Short Course",
+  "town": "Providence",
+  "holes": 9
+ },
+ {
+  "id": "fairlawn-golf-course-lincoln-ri",
+  "region": "Providence",
+  "name": "Fairlawn Golf Course",
+  "town": "Lincoln",
+  "holes": 9
+ },
+ {
+  "id": "silver-spring-golf-course-east-providence-ri",
+  "region": "Providence",
+  "name": "Silver Spring Golf Course",
+  "town": "East Providence",
+  "holes": 6
+ },
+ {
+  "id": "shelter-harbor-golf-club-par-3-course-charlestown-ri",
+  "region": "Washington",
+  "name": "Shelter Harbor Golf Club (Par 3 Course)",
+  "town": "Charlestown",
+  "holes": 9
+ }
+]

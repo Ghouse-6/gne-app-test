@@ -1,0 +1,156 @@
+[
+ {
+  "id": "beaver-river-golf-club-richmond-ri",
+  "region": "Washington County",
+  "name": "Beaver River Golf Club",
+  "town": "Richmond",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.4946521,
+  "lng": -71.6374398,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "exeter-country-club-exeter-ri",
+  "region": "Washington County",
+  "name": "Exeter Country Club",
+  "town": "Exeter",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.5725169,
+  "lng": -71.5456125,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "fenner-hill-golf-club-hope-valley-ri",
+  "region": "Washington County",
+  "name": "Fenner Hill Golf Club",
+  "town": "Hope Valley",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.5098682,
+  "lng": -71.7196508,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "kings-crossing-golf-club-north-kingstown-ri",
+  "region": "Washington County",
+  "name": "Kings Crossing Golf Club",
+  "town": "North Kingstown",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.600997,
+  "lng": -71.4879737,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "laurel-lane-country-club-west-kingston-ri",
+  "region": "Washington County",
+  "name": "Laurel Lane Country Club",
+  "town": "West Kingston",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.4896787,
+  "lng": -71.6019542,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "meadow-brook-golf-club-richmond-ri",
+  "region": "Washington County",
+  "name": "Meadow Brook Golf Club",
+  "town": "Richmond",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.4998322,
+  "lng": -71.660263,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "north-kingstown-golf-course-north-kingstown-ri",
+  "region": "Washington County",
+  "name": "North Kingstown Golf Course",
+  "town": "North Kingstown",
+  "holes": 9,
+  "type": "Municipal",
+  "lat": 41.598965,
+  "lng": -71.4289665,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "pinecrest-golf-club-carolina-ri",
+  "region": "Washington County",
+  "name": "Pinecrest Golf Club",
+  "town": "Carolina",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.467052,
+  "lng": -71.6567385,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "rolling-greens-golf-course-north-kingstown-ri",
+  "region": "Washington County",
+  "name": "Rolling Greens Golf Course",
+  "town": "North Kingstown",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.5806207,
+  "lng": -71.5128255,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "winnapaug-country-club-westerly-ri",
+  "region": "Washington County",
+  "name": "Winnapaug Country Club",
+  "town": "Westerly",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.3426624,
+  "lng": -71.7976286,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "richmond-country-club-richmond-ri",
+  "region": "Washington County",
+  "name": "Richmond Country Club",
+  "town": "Richmond",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.4711097,
+  "lng": -71.7108676,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "rose-hill-golf-club-south-kingstown-ri",
+  "region": "Washington County",
+  "name": "Rose Hill Golf Club",
+  "town": "South Kingstown",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.454944,
+  "lng": -71.5394738,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "south-shore-village-golf-club-south-kingstown-ri",
+  "region": "Washington County",
+  "name": "South Shore Village Golf Club",
+  "town": "South Kingstown",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.454944,
+  "lng": -71.5394738,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "wood-river-golf-course-hopkinton-ri",
+  "region": "Washington County",
+  "name": "Wood River Golf Course",
+  "town": "Hopkinton",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.4491939,
+  "lng": -71.7209189,
+  "geoSource": "course-match"
+ }
+]

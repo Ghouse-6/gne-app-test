@@ -1,0 +1,101 @@
+[
+  {
+    "id": "bethlehem-country-club-bethlehem-nh",
+    "region": "Grafton County",
+    "name": "Bethlehem Country Club",
+    "town": "Bethlehem",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.260435,
+    "lng": -71.609203,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "carter-country-club-lebanon-nh",
+    "region": "Grafton County",
+    "name": "Carter Country Club",
+    "town": "Lebanon",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.635428,
+    "lng": -72.253837,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hanover-country-club-hanover-nh",
+    "region": "Grafton County",
+    "name": "Hanover Country Club",
+    "town": "Hanover",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.721023,
+    "lng": -72.185207,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "jack-olantern-golf-resort-woodstock-nh",
+    "region": "Grafton County",
+    "name": "Jack O'Lantern Golf Resort",
+    "town": "Woodstock",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.999889,
+    "lng": -71.714447,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lisbon-village-country-club-lisbon-nh",
+    "region": "Grafton County",
+    "name": "Lisbon Village Country Club",
+    "town": "Lisbon",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.242257,
+    "lng": -71.848617,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "montcalm-golf-club-enfield-nh",
+    "region": "Grafton County",
+    "name": "Montcalm Golf Club",
+    "town": "Enfield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.603314,
+    "lng": -72.118598,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "owls-nest-golf-club-campton-nh",
+    "region": "Grafton County",
+    "name": "Owls Nest Golf Club",
+    "town": "Campton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.830862,
+    "lng": -71.64607,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sunset-hill-golf-course-sugar-hill-nh",
+    "region": "Grafton County",
+    "name": "Sunset Hill Golf Course",
+    "town": "Sugar Hill",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.21841,
+    "lng": -71.80024,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "waterville-valley-golf-club-waterville-valley-nh",
+    "region": "Grafton County",
+    "name": "Waterville Valley Golf Club",
+    "town": "Waterville Valley",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.942831,
+    "lng": -71.448052,
+    "geoSource": "town-fallback"
+  }
+]

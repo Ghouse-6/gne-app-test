@@ -1,0 +1,460 @@
+[
+ {
+  "id": "the-practice-grounds-acton-ma",
+  "facility": "The Practice Grounds",
+  "town": "Acton",
+  "address": "20 Main Street, Acton, MA"
+ },
+ {
+  "id": "x-golf-acton-acton-ma",
+  "facility": "X-Golf Acton",
+  "town": "Acton",
+  "address": "145 Great Road, Acton, MA"
+ },
+ {
+  "id": "matchplay-golf-and-sports-lounge-andover-andover-ma",
+  "facility": "Matchplay Golf and Sports Lounge - Andover",
+  "town": "Andover",
+  "address": "209 N Main St, Suite 60, Andover, MA"
+ },
+ {
+  "id": "dr-greens-golf-and-entertainment-ashland-ma",
+  "facility": "Dr. Green's Golf and Entertainment",
+  "town": "Ashland",
+  "address": "83 Union St, Ashland, MA"
+ },
+ {
+  "id": "new-england-indoor-golf-auburn-ma",
+  "facility": "New England Indoor Golf",
+  "town": "Auburn",
+  "address": "440 Washington St, Auburn, MA"
+ },
+ {
+  "id": "the-birdie-barn-bellingham-ma",
+  "facility": "The Birdie Barn",
+  "town": "Bellingham",
+  "address": "15 N Main Street, Bellingham, MA"
+ },
+ {
+  "id": "x-golf-hudson-berlin-ma",
+  "facility": "X-Golf Hudson",
+  "town": "Berlin",
+  "address": "48 Highland Common E, Berlin, MA"
+ },
+ {
+  "id": "champions-indoor-golf-billerica-billerica-ma",
+  "facility": "Champions Indoor Golf - Billerica",
+  "town": "Billerica",
+  "address": "446 Boston Rd, Unit 8, Billerica, MA"
+ },
+ {
+  "id": "citygolf-boston-boston-ma",
+  "facility": "CityGolf Boston",
+  "town": "Boston",
+  "address": "167 Milk St, Boston, MA"
+ },
+ {
+  "id": "five-iron-golf-boston-boston-ma",
+  "facility": "Five Iron Golf - Boston",
+  "town": "Boston",
+  "address": "1 Washington St, Boston, MA"
+ },
+ {
+  "id": "golf-lounge-18-braintree-braintree-ma",
+  "facility": "Golf Lounge 18 - Braintree",
+  "town": "Braintree",
+  "address": "250 Granite St, Braintree, MA"
+ },
+ {
+  "id": "champions-indoor-golf-bridgewater-bridgewater-ma",
+  "facility": "Champions Indoor Golf - Bridgewater",
+  "town": "Bridgewater",
+  "address": "925 Bedford St, Unit 3, Bridgewater, MA"
+ },
+ {
+  "id": "big-sticks-indoor-golf-burlington-ma",
+  "facility": "Big Sticks Indoor Golf",
+  "town": "Burlington",
+  "address": "26 Ray Ave, Burlington, MA"
+ },
+ {
+  "id": "birdie-bar-burlington-ma",
+  "facility": "Birdie Bar",
+  "town": "Burlington",
+  "address": "154 Cambridge St, Burlington, MA"
+ },
+ {
+  "id": "mit-recreation-indoor-golf-range-cambridge-ma",
+  "facility": "MIT Recreation - Indoor Golf Range",
+  "town": "Cambridge",
+  "address": "120 Vassar St #4311, Cambridge, MA"
+ },
+ {
+  "id": "golf-tavern-cohasset-ma",
+  "facility": "Golf Tavern",
+  "town": "Cohasset",
+  "address": "390 Chief Justice Cushing Hwy, Cohasset, MA"
+ },
+ {
+  "id": "downswings-indoor-golf-center-dalton-ma",
+  "facility": "Downswing's Indoor Golf Center",
+  "town": "Dalton",
+  "address": "813 Dalton Division Rd, Dalton, MA"
+ },
+ {
+  "id": "the-golf-club-deerfield-ma",
+  "facility": "The Golf Club",
+  "town": "Deerfield",
+  "address": "6 Railroad Yard Rd, Deerfield, MA"
+ },
+ {
+  "id": "golf-rx-dracut-ma",
+  "facility": "Golf Rx",
+  "town": "Dracut",
+  "address": "Dracut, MA"
+ },
+ {
+  "id": "4ever-golf-dudley-dudley-ma",
+  "facility": "4Ever Golf - Dudley",
+  "town": "Dudley",
+  "address": "184 W Main St, Dudley, MA"
+ },
+ {
+  "id": "x-golf-walpole-east-walpole-ma",
+  "facility": "X-Golf Walpole",
+  "town": "East Walpole",
+  "address": "50 Providence Highway, East Walpole, MA"
+ },
+ {
+  "id": "cottage-street-golf-easthampton-ma",
+  "facility": "Cottage Street Golf",
+  "town": "Easthampton",
+  "address": "40 Maine Ave, Easthampton, MA"
+ },
+ {
+  "id": "pastimes-golf-indoor-golf-simulator-falmouth-ma",
+  "facility": "Pastimes Golf - Indoor Golf Simulator",
+  "town": "Falmouth",
+  "address": "310 Dillingham Ave, Unit A, Falmouth, MA"
+ },
+ {
+  "id": "mullys-indoor-golf-lounge-fitchburg-ma",
+  "facility": "Mully's Indoor Golf Lounge",
+  "town": "Fitchburg",
+  "address": "44 Old Princeton Rd, Fitchburg, MA"
+ },
+ {
+  "id": "golfx-franklin-ma",
+  "facility": "GolfX",
+  "town": "Franklin",
+  "address": "842 Upper Union St, Franklin, MA"
+ },
+ {
+  "id": "golf-rx-indoor-golf-gardner-ma",
+  "facility": "Golf Rx - Indoor Golf",
+  "town": "Gardner",
+  "address": "109 Main St, Gardner, MA"
+ },
+ {
+  "id": "the-tee-box-halifax-ma",
+  "facility": "The Tee Box",
+  "town": "Halifax",
+  "address": "284 Monponsett Street, Halifax, MA"
+ },
+ {
+  "id": "x-golf-hanover-hanover-ma",
+  "facility": "X Golf Hanover",
+  "town": "Hanover",
+  "address": "1207 Washington Street, Hanover, MA"
+ },
+ {
+  "id": "4ever-golf-holden-holden-ma",
+  "facility": "4Ever Golf - Holden",
+  "town": "Holden",
+  "address": "1676 Main St, Holden, MA"
+ },
+ {
+  "id": "players-retreat-sports-bar-jefferson-ma",
+  "facility": "Players' Retreat Sports Bar",
+  "town": "Jefferson",
+  "address": "1800 Main St, Jefferson, MA"
+ },
+ {
+  "id": "the-broken-tee-virtual-golf-club-lakeville-ma",
+  "facility": "The Broken Tee Virtual Golf Club",
+  "town": "Lakeville",
+  "address": "166 County St, Lakeville, MA"
+ },
+ {
+  "id": "golf-rx-leominster-ma",
+  "facility": "Golf Rx",
+  "town": "Leominster",
+  "address": "Leominster, MA"
+ },
+ {
+  "id": "4-jaxe-littleton-ma",
+  "facility": "4-JAXE",
+  "town": "Littleton",
+  "address": "806 Constitution Ave, Littleton, MA"
+ },
+ {
+  "id": "rods-golf-improvement-center-littleton-ma",
+  "facility": "Rod's Golf Improvement Center",
+  "town": "Littleton",
+  "address": "320 Great Road, Littleton, MA"
+ },
+ {
+  "id": "blue-sky-golf-lunenburg-ma",
+  "facility": "Blue Sky Golf",
+  "town": "Lunenburg",
+  "address": "Lunenburg, MA"
+ },
+ {
+  "id": "the-back-nine-golf-maynard",
+  "facility": "The Back Nine Golf",
+  "town": "Maynard",
+  "address": "13-22 Digital Way, Maynard, MA",
+  "member": true,
+  "slug": "the-back-nine-golf-maynard",
+  "access247": true,
+  "tech": "Full Swing"
+ },
+ {
+  "id": "the-birdie-bay-medfield-ma",
+  "facility": "The Birdie Bay",
+  "town": "Medfield",
+  "address": "93 West St, Unit C, Medfield, MA"
+ },
+ {
+  "id": "x-golf-methuen-methuen-ma",
+  "facility": "X-Golf Methuen",
+  "town": "Methuen",
+  "address": "90 Pleasant Valley Street, Methuen, MA"
+ },
+ {
+  "id": "the-clubhouse-golf-and-entertainment-middleton-ma",
+  "facility": "The Clubhouse Golf & Entertainment",
+  "town": "Middleton",
+  "address": "220 South Main Street, Middleton, MA"
+ },
+ {
+  "id": "mulhiggins-indoor-golf-natick-ma",
+  "facility": "MulHiggins Indoor Golf",
+  "town": "Natick",
+  "address": "7 Erie Dr, Natick, MA"
+ },
+ {
+  "id": "ae-game-golf-needham-ma",
+  "facility": "Ae Game Golf",
+  "town": "Needham",
+  "address": "322 Reservoir St, Needham, MA"
+ },
+ {
+  "id": "fairways-on-high-north-andover-ma",
+  "facility": "Fairways on High",
+  "town": "North Andover",
+  "address": "North Andover, MA"
+ },
+ {
+  "id": "pappas-golf-north-chelmsford-ma",
+  "facility": "Pappas Golf",
+  "town": "North Chelmsford",
+  "address": "70 Princeton St, North Chelmsford, MA"
+ },
+ {
+  "id": "golf-vx-north-dartmouth-north-dartmouth-ma",
+  "facility": "Golf VX North Dartmouth",
+  "town": "North Dartmouth",
+  "address": "127 Faunce Corner Rd, North Dartmouth, MA"
+ },
+ {
+  "id": "bogeys-indoor-golf-norton-ma",
+  "facility": "Bogey's Indoor Golf",
+  "town": "Norton",
+  "address": "175 Mansfield Ave #3, Norton, MA"
+ },
+ {
+  "id": "birdie-train-golf-lounge-orange-ma",
+  "facility": "Birdie Train Golf Lounge",
+  "town": "Orange",
+  "address": "245 Tully Rd, Orange, MA"
+ },
+ {
+  "id": "indoor-golf-sims-orleans-ma",
+  "facility": "Indoor Golf Sims",
+  "town": "Orleans",
+  "address": "9 West Rd, Orleans, MA"
+ },
+ {
+  "id": "golf-lounge-18-peabody-peabody-ma",
+  "facility": "Golf Lounge 18 - Peabody",
+  "town": "Peabody",
+  "address": "210 Andover St, Peabody, MA"
+ },
+ {
+  "id": "igolf-pembroke-pembroke-ma",
+  "facility": "iGolf Pembroke",
+  "town": "Pembroke",
+  "address": "296 Old Oak St, Pembroke, MA"
+ },
+ {
+  "id": "off-course-pittsfield-ma",
+  "facility": "Off Course",
+  "town": "Pittsfield",
+  "address": "10 Lyman St, Suite 7, Pittsfield, MA"
+ },
+ {
+  "id": "champions-indoor-golf-at-the-pinehills-plymouth-ma",
+  "facility": "Champions Indoor Golf at The Pinehills",
+  "town": "Plymouth",
+  "address": "33 Summerhouse Drive, Plymouth, MA"
+ },
+ {
+  "id": "the-back-nine-golf-plymouth-ma",
+  "facility": "The Back Nine Golf",
+  "town": "Plymouth",
+  "address": "18 Home Depot Drive, Plymouth, MA"
+ },
+ {
+  "id": "flogolf-lounge-saugus-ma",
+  "facility": "Flogolf Lounge",
+  "town": "Saugus",
+  "address": "880 Broadway, Saugus, MA"
+ },
+ {
+  "id": "broadway-golf-club-south-boston-ma",
+  "facility": "Broadway Golf Club",
+  "town": "South Boston",
+  "address": "129 F St, South Boston, MA"
+ },
+ {
+  "id": "links-and-drinks-south-easton-ma",
+  "facility": "Links and Drinks",
+  "town": "South Easton",
+  "address": "7 Lois Lane, South Easton, MA"
+ },
+ {
+  "id": "igolf-easton-south-easton-ma",
+  "facility": "iGolf Easton",
+  "town": "South Easton",
+  "address": "502 Foundry St, South Easton, MA"
+ },
+ {
+  "id": "golf-at-drunken-rabbit-south-hadley-ma",
+  "facility": "Golf at Drunken Rabbit",
+  "town": "South Hadley",
+  "address": "749A New Ludlow Rd, South Hadley, MA"
+ },
+ {
+  "id": "the-back-nine-golf-southborough-ma",
+  "facility": "The Back Nine Golf",
+  "town": "Southborough",
+  "address": "118 Turnpike Rd #104, Southborough, MA"
+ },
+ {
+  "id": "maxs-swing-lounge-springfield-ma",
+  "facility": "Max's Swing Lounge",
+  "town": "Springfield",
+  "address": "1000 Hall of Fame Ave, Springfield, MA"
+ },
+ {
+  "id": "topgolf-swing-suite-at-mgm-springfield-springfield-ma",
+  "facility": "Topgolf Swing Suite at MGM Springfield",
+  "town": "Springfield",
+  "address": "1 MGM Way, Springfield, MA"
+ },
+ {
+  "id": "club-72-golf-simulators",
+  "facility": "Club 72 Golf Simulators",
+  "town": "Tyngsborough",
+  "address": "161 Westford Rd, Tyngsborough, MA",
+  "member": true,
+  "slug": "club-72-golf-simulators",
+  "access247": true,
+  "tech": "TrackMan"
+ },
+ {
+  "id": "gophers-indoor-golf-simulators-tyngsborough-ma",
+  "facility": "Gopher's Indoor Golf Simulators",
+  "town": "Tyngsborough",
+  "address": "500 Potash Hill Rd, Tyngsborough, MA"
+ },
+ {
+  "id": "birdie-bar-waltham-ma",
+  "facility": "Birdie Bar",
+  "town": "Waltham",
+  "address": "411 Waverley Oaks Rd #131, Waltham, MA"
+ },
+ {
+  "id": "x-golf-wayland-wayland-ma",
+  "facility": "X Golf Wayland",
+  "town": "Wayland",
+  "address": "60 Andrew Ave, Wayland, MA"
+ },
+ {
+  "id": "swing-365-indoor-golf-lounge-west-boylston-ma",
+  "facility": "Swing 365 Indoor Golf Lounge",
+  "town": "West Boylston",
+  "address": "187 Prospect St, West Boylston, MA"
+ },
+ {
+  "id": "donnellan-golf-west-yarmouth-ma",
+  "facility": "Donnellan Golf",
+  "town": "West Yarmouth",
+  "address": "585 Main Street, West Yarmouth, MA"
+ },
+ {
+  "id": "dr-greens-indoor-golf-westborough-ma",
+  "facility": "Dr. Green's Indoor Golf",
+  "town": "Westborough",
+  "address": "153 Turnpike Rd, Westborough, MA"
+ },
+ {
+  "id": "par-4-the-course-westfield-ma",
+  "facility": "Par 4 The Course",
+  "town": "Westfield",
+  "address": "99 Springfield Rd, Westfield, MA"
+ },
+ {
+  "id": "tee-times-indoor-golf-westfield-ma",
+  "facility": "Tee Times Indoor Golf",
+  "town": "Westfield",
+  "address": "181 Root Rd, Westfield, MA"
+ },
+ {
+  "id": "cj-links-indoor-golf-westford-ma",
+  "facility": "CJ Links Indoor Golf",
+  "town": "Westford",
+  "address": "103 Main St Ste 5, Westford, MA"
+ },
+ {
+  "id": "gophers-indoor-golf-simulators-westford-ma",
+  "facility": "Gopher's Indoor Golf Simulators",
+  "town": "Westford",
+  "address": "22 Town Farm Rd, Westford, MA"
+ },
+ {
+  "id": "bay-state-golf-club-wilmington-ma",
+  "facility": "Bay State Golf Club",
+  "town": "Wilmington",
+  "address": "2 Lowell St #6A, Wilmington, MA"
+ },
+ {
+  "id": "pure-drive-golf-woburn-ma",
+  "facility": "Pure Drive Golf",
+  "town": "Woburn",
+  "address": "224 W Cummings Park, Woburn, MA"
+ },
+ {
+  "id": "tee-up-taproom-golf-simulators-and-bar-worcester-ma",
+  "facility": "Tee Up Taproom Golf Simulators and Bar",
+  "town": "Worcester",
+  "address": "70 James Street, Suite 235, Worcester, MA"
+ },
+ {
+  "id": "the-links-at-stakes-worcester-ma",
+  "facility": "The Links at Stakes",
+  "town": "Worcester",
+  "address": "1285 Pleasant St, Worcester, MA"
+ }
+]

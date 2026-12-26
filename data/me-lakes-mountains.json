@@ -1,0 +1,222 @@
+[
+  {
+    "id": "apple-valley-golf-course-lewiston-me",
+    "region": "Lakes & Mountains",
+    "name": "Apple Valley Golf Course",
+    "town": "Lewiston",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.089513,
+    "lng": -70.172095,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "bethel-inn-and-country-club-gilead-me",
+    "region": "Lakes & Mountains",
+    "name": "Bethel Inn & Country Club",
+    "town": "Gilead",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.402512,
+    "lng": -70.943219,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "bridgton-highlands-country-club-bridgton-me",
+    "region": "Lakes & Mountains",
+    "name": "Bridgton Highlands Country Club",
+    "town": "Bridgton",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.047513,
+    "lng": -70.743319,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "evergreen-inn-and-golf-club-rangeley-me",
+    "region": "Lakes & Mountains",
+    "name": "Evergreen Inn & Golf Club",
+    "town": "Rangeley",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.867552,
+    "lng": -70.680533,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "fairlawn-golf-course-poland-me",
+    "region": "Lakes & Mountains",
+    "name": "Fairlawn Golf Course",
+    "town": "Poland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.048106,
+    "lng": -70.390063,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "fox-ridge-golf-club-auburn-me",
+    "region": "Lakes & Mountains",
+    "name": "Fox Ridge Golf Club",
+    "town": "Auburn",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.084537,
+    "lng": -70.246149,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "lake-kezar-country-club-lovell-me",
+    "region": "Lakes & Mountains",
+    "name": "Lake Kezar Country Club",
+    "town": "Lovell",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.192471,
+    "lng": -70.885803,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "martindale-country-club-auburn-me",
+    "region": "Lakes & Mountains",
+    "name": "Martindale Country Club",
+    "town": "Auburn",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 44.084537,
+    "lng": -70.253149,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "mingo-springs-golf-course-rangeley-me",
+    "region": "Lakes & Mountains",
+    "name": "Mingo Springs Golf Course",
+    "town": "Rangeley",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.867552,
+    "lng": -70.687533,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "norway-country-club-norway-me",
+    "region": "Lakes & Mountains",
+    "name": "Norway Country Club",
+    "town": "Norway",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.225867,
+    "lng": -70.610021,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "oakdale-country-club-mexico-me",
+    "region": "Lakes & Mountains",
+    "name": "Oakdale Country Club",
+    "town": "Mexico",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.55316,
+    "lng": -70.495015,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "paris-hill-country-club-paris-me",
+    "region": "Lakes & Mountains",
+    "name": "Paris Hill Country Club",
+    "town": "Paris",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.248001,
+    "lng": -70.490816,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "point-sebago-golf-course-casco-me",
+    "region": "Lakes & Mountains",
+    "name": "Point Sebago Golf Course",
+    "town": "Casco",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.951979,
+    "lng": -70.513228,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "poland-spring-golf-course-poland-me",
+    "region": "Lakes & Mountains",
+    "name": "Poland Spring Golf Course",
+    "town": "Poland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.051137,
+    "lng": -70.395313,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "sugarloaf-golf-club-carrabassett-valley-me",
+    "region": "Lakes & Mountains",
+    "name": "Sugarloaf Golf Club",
+    "town": "Carrabassett Valley",
+    "holes": 18,
+    "type": "Public",
+    "lat": 45.064344,
+    "lng": -70.272749,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "summit-spring-golf-course-poland-me",
+    "region": "Lakes & Mountains",
+    "name": "Summit Spring Golf Course",
+    "town": "Poland",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.045075,
+    "lng": -70.395313,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "sunday-river-golf-club-newry-me",
+    "region": "Lakes & Mountains",
+    "name": "Sunday River Golf Club",
+    "town": "Newry",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.520279,
+    "lng": -70.856349,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "turner-highlands-golf-course-turner-me",
+    "region": "Lakes & Mountains",
+    "name": "Turner Highlands Golf Course",
+    "town": "Turner",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.267103,
+    "lng": -70.246528,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "wilson-lake-country-club-wilton-me",
+    "region": "Lakes & Mountains",
+    "name": "Wilson Lake Country Club",
+    "town": "Wilton",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.627562,
+    "lng": -70.248845,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "province-lake-golf-course-parsonsfield-me",
+    "region": "Lakes & Mountains",
+    "name": "Province Lake Golf Course",
+    "town": "Parsonsfield",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.733357,
+    "lng": -70.894042,
+    "geoSource": "town-fallback"
+  }
+]

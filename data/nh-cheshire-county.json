@@ -1,0 +1,57 @@
+[
+  {
+    "id": "bretwood-golf-course-keene-nh",
+    "region": "Cheshire County",
+    "name": "Bretwood Golf Course",
+    "town": "Keene",
+    "holes": 36,
+    "type": "Public",
+    "lat": 42.953842,
+    "lng": -72.306875,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hooper-golf-club-walpole-nh",
+    "region": "Cheshire County",
+    "name": "Hooper Golf Club",
+    "town": "Walpole",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.081102,
+    "lng": -72.403127,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "keene-country-club-keene-nh",
+    "region": "Cheshire County",
+    "name": "Keene Country Club",
+    "town": "Keene",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 42.953842,
+    "lng": -72.306875,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pine-grove-springs-country-club-spofford-nh",
+    "region": "Cheshire County",
+    "name": "Pine Grove Springs Country Club",
+    "town": "Spofford",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.888002,
+    "lng": -72.443472,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-shattuck-golf-club-jaffrey-nh",
+    "region": "Cheshire County",
+    "name": "The Shattuck Golf Club",
+    "town": "Jaffrey",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.829254,
+    "lng": -72.059901,
+    "geoSource": "town-fallback"
+  }
+]

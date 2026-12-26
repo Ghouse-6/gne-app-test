@@ -1,0 +1,182 @@
+[
+ {
+  "id": "cloud-9-virtual-golf-avon-ct",
+  "facility": "Cloud 9 Virtual Golf",
+  "town": "Avon",
+  "address": "177 W Main St, Avon, CT"
+ },
+ {
+  "id": "full-circle-golf-berlin-ct",
+  "facility": "Full Circle Golf",
+  "town": "Berlin",
+  "address": "170 Deming Rd, Berlin, CT"
+ },
+ {
+  "id": "golf-lounge-18-canton-canton-ct",
+  "facility": "Golf Lounge 18 - Canton",
+  "town": "Canton",
+  "address": "110 Albany Turnpike, Suite 909, Canton, CT"
+ },
+ {
+  "id": "golf-lounge-18-danbury-danbury-ct",
+  "facility": "Golf Lounge 18 - Danbury",
+  "town": "Danbury",
+  "address": "7 Backus Ave, Space C101, Danbury, CT"
+ },
+ {
+  "id": "bears-virtual-golf-danielson-ct",
+  "facility": "Bear's Virtual Golf",
+  "town": "Danielson",
+  "address": "31 Commerce Ave, Danielson, CT"
+ },
+ {
+  "id": "essex-indoor-golf-center-essex-ct",
+  "facility": "Essex Indoor Golf Center",
+  "town": "Essex",
+  "address": "23 Saybrook Rd, Essex, CT"
+ },
+ {
+  "id": "golf-lab-ct-fairfield-ct",
+  "facility": "Golf Lab CT",
+  "town": "Fairfield",
+  "address": "2317 Black Rock Tpke, Fairfield, CT"
+ },
+ {
+  "id": "golf-lounge-18-fairfield-fairfield-ct",
+  "facility": "Golf Lounge 18 - Fairfield",
+  "town": "Fairfield",
+  "address": "85 Mill Plain Rd, Suite H, Fairfield, CT"
+ },
+ {
+  "id": "oakwood-virtual-golf-glastonbury-ct",
+  "facility": "Oakwood Virtual Golf",
+  "town": "Glastonbury",
+  "address": "293 Oakwood Dr, Glastonbury, CT"
+ },
+ {
+  "id": "rock-pile-golf-club-greenwich-ct",
+  "facility": "Rock Pile Golf Club",
+  "town": "Greenwich",
+  "address": "600 West Putnam Avenue, Greenwich, CT"
+ },
+ {
+  "id": "shoreline-golf-house-madison-ct",
+  "facility": "Shoreline Golf House",
+  "town": "Madison",
+  "address": "170 Fort Path Rd, Madison, CT"
+ },
+ {
+  "id": "the-simulators-at-mcc-manchester-ct",
+  "facility": "The Simulators at MCC",
+  "town": "Manchester",
+  "address": "305 S Main St, Manchester, CT"
+ },
+ {
+  "id": "one-golf-haven-milford-ct",
+  "facility": "One Golf Haven",
+  "town": "Milford",
+  "address": "461 Bridgeport Ave, Milford, CT"
+ },
+ {
+  "id": "golf-oasis-ct-monroe-ct",
+  "facility": "Golf Oasis CT",
+  "town": "Monroe",
+  "address": "695 Main St, Monroe, CT"
+ },
+ {
+  "id": "the-players-club-at-whitney-farms-golf-club-monroe-ct",
+  "facility": "The Players Club at Whitney Farms Golf Club",
+  "town": "Monroe",
+  "address": "175 Shelton Rd, Monroe, CT"
+ },
+ {
+  "id": "stingers-indoor-golf-new-britain-ct",
+  "facility": "Stingers Indoor Golf",
+  "town": "New Britain",
+  "address": "679 Farmington Ave, New Britain, CT"
+ },
+ {
+  "id": "the-office-golf-ct-new-fairfield-ct",
+  "facility": "The Office Golf CT",
+  "town": "New Fairfield",
+  "address": "4 Dunham Dr, New Fairfield, CT"
+ },
+ {
+  "id": "arena-golf-newington-ct",
+  "facility": "Arena Golf",
+  "town": "Newington",
+  "address": "300 Alumni Rd, Newington, CT"
+ },
+ {
+  "id": "golf-cove-north-haven-ct",
+  "facility": "Golf Cove",
+  "town": "North Haven",
+  "address": "336 State St, North Haven, CT"
+ },
+ {
+  "id": "bushwood-indoor-golf-norwich-ct",
+  "facility": "Bushwood Indoor Golf",
+  "town": "Norwich",
+  "address": "188 W Town St, Norwich, CT"
+ },
+ {
+  "id": "golf-lounge-18-orange-orange-ct",
+  "facility": "Golf Lounge 18 - Orange",
+  "town": "Orange",
+  "address": "220 Indian River Rd, Orange, CT"
+ },
+ {
+  "id": "indoor-golf-at-chris-cotes-golf-shop-portland-ct",
+  "facility": "Indoor Golf at Chris Cote's Golf Shop",
+  "town": "Portland",
+  "address": "750B Portland-Cobalt Rd, Portland, CT"
+ },
+ {
+  "id": "patty-bs-golf-shack-putnam-ct",
+  "facility": "Patty B's Golf Shack",
+  "town": "Putnam",
+  "address": "26 Buck St, Putnam, CT"
+ },
+ {
+  "id": "golf-lounge-18-south-windsor-south-windsor-ct",
+  "facility": "Golf Lounge 18 - South Windsor",
+  "town": "South Windsor",
+  "address": "401 Evergreen Way, Unit 401, South Windsor, CT"
+ },
+ {
+  "id": "happys-indoor-golf-southington-ct",
+  "facility": "Happy's Indoor Golf",
+  "town": "Southington",
+  "address": "22 Center St, Southington, CT"
+ },
+ {
+  "id": "jl-golf-academy-stamford-ct",
+  "facility": "JL Golf Academy",
+  "town": "Stamford",
+  "address": "75 High Ridge Rd, Stamford, CT"
+ },
+ {
+  "id": "zstrict-at-chelsea-piers-stamford-ct",
+  "facility": "ZSTRICT at Chelsea Piers",
+  "town": "Stamford",
+  "address": "1 Blachley Rd, Suite 102, Stamford, CT"
+ },
+ {
+  "id": "x-golf-stratford-stratford-ct",
+  "facility": "X-Golf Stratford",
+  "town": "Stratford",
+  "address": "345 Hawley Ln, Stratford, CT"
+ },
+ {
+  "id": "back-9-social-wallingford-ct",
+  "facility": "Back 9 Social",
+  "town": "Wallingford",
+  "address": "805 N Colony Rd, Wallingford, CT"
+ },
+ {
+  "id": "ct-virtual-golf-waterbury-ct",
+  "facility": "CT Virtual Golf",
+  "town": "Waterbury",
+  "address": "108 Captain Neville Dr, Waterbury, CT"
+ }
+]

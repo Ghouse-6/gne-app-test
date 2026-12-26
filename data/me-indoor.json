@@ -1,0 +1,104 @@
+[
+ {
+  "id": "the-sand-trap-auburn-me",
+  "facility": "The Sand Trap",
+  "town": "Auburn",
+  "address": "586 Lewiston Junction Road, Auburn, ME"
+ },
+ {
+  "id": "kv-indoor-golf-kennebec-valley-indoor-golf-augusta-me",
+  "facility": "KV Indoor Golf (Kennebec Valley Indoor Golf)",
+  "town": "Augusta",
+  "address": "Serving Augusta / Waterville area, ME"
+ },
+ {
+  "id": "sim-city-indoor-golf-bangor-me",
+  "facility": "Sim City Indoor Golf",
+  "town": "Bangor",
+  "address": "930 Stillwater Ave, Bangor, ME"
+ },
+ {
+  "id": "hillside-indoor-golf-bangor-me",
+  "facility": "Hillside Indoor Golf",
+  "town": "Bangor",
+  "address": "69 Hillside Ave, Bangor, ME"
+ },
+ {
+  "id": "club-72-indoor-golf-berwick-me",
+  "facility": "Club 72 Indoor Golf",
+  "town": "Berwick",
+  "address": "12 Sullivan Street, Berwick, ME"
+ },
+ {
+  "id": "virtual-golf-club-of-brunswick-brunswick-me",
+  "facility": "Virtual Golf Club of Brunswick",
+  "town": "Brunswick",
+  "address": "165 River Rd., Brunswick, ME"
+ },
+ {
+  "id": "ellsworth-indoor-golf-and-grill-ellsworth-me",
+  "facility": "Ellsworth Indoor Golf & Grill",
+  "town": "Ellsworth",
+  "address": "25 Eastward Ln Ste 8, Ellsworth, ME"
+ },
+ {
+  "id": "sim-city-indoor-golf-old-orchard-beach-me",
+  "facility": "Sim City Indoor Golf",
+  "town": "Old Orchard Beach",
+  "address": "168 Saco Ave, Old Orchard Beach, ME"
+ },
+ {
+  "id": "playin-golf-old-orchard-beach-me",
+  "facility": "PlayIN Golf",
+  "town": "Old Orchard Beach",
+  "address": "200 Wild Dunes Way, Old Orchard Beach, ME"
+ },
+ {
+  "id": "apex-racket-and-fitness-indoor-golf-range-portland-me",
+  "facility": "Apex Racket and Fitness - Indoor Golf Range",
+  "town": "Portland",
+  "address": "Portland, ME"
+ },
+ {
+  "id": "old-port-golf-portland-me",
+  "facility": "Old Port Golf",
+  "town": "Portland",
+  "address": "Portland, ME"
+ },
+ {
+  "id": "sim-city-indoor-golf-portland-me",
+  "facility": "Sim City Indoor Golf",
+  "town": "Portland",
+  "address": "Portland, ME"
+ },
+ {
+  "id": "x-golf-portland-portland-me",
+  "facility": "X-Golf Portland",
+  "town": "Portland",
+  "address": "Portland, ME"
+ },
+ {
+  "id": "champions-fitness-club-indoor-golf-simulator-waterville-me",
+  "facility": "Champions Fitness Club - Indoor Golf Simulator",
+  "town": "Waterville",
+  "address": "30 Elm Plaza, Waterville, ME"
+ },
+ {
+  "id": "swish-indoor-golf-waterville-me",
+  "facility": "Swish Indoor Golf",
+  "town": "Waterville",
+  "address": "10 Water Street, Waterville, ME"
+ },
+ {
+  "id": "on-the-green-indoor-golf-wayne-me",
+  "facility": "On the Green Indoor Golf",
+  "town": "Wayne",
+  "address": "233 Main St, Wayne, ME"
+ },
+ {
+  "id": "big-swing-golf-sim-windham-me",
+  "facility": "Big Swing Golf Sim",
+  "town": "Windham",
+  "address": "765 Roosevelt Trail Unit 100, Windham, ME"
+ }
+]

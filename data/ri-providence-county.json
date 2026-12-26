@@ -1,0 +1,101 @@
+[
+ {
+  "id": "button-hole-golf-club-providence-ri",
+  "region": "Providence County",
+  "name": "Button Hole Golf Club",
+  "town": "Providence",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.8239891,
+  "lng": -71.4128343,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "country-view-golf-club-harrisville-ri",
+  "region": "Providence County",
+  "name": "Country View Golf Club",
+  "town": "Harrisville",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.9454733,
+  "lng": -71.6055386,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "cranston-country-club-cranston-ri",
+  "region": "Providence County",
+  "name": "Cranston Country Club",
+  "town": "Cranston",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.7399737,
+  "lng": -71.5160276,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "crystal-lake-golf-club-harrisville-ri",
+  "region": "Providence County",
+  "name": "Crystal Lake Golf Club",
+  "town": "Harrisville",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.9710405,
+  "lng": -71.6694091,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "foster-country-club-foster-ri",
+  "region": "Providence County",
+  "name": "Foster Country Club",
+  "town": "Foster",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.7519356,
+  "lng": -71.749536,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "triggs-memorial-golf-course-providence-ri",
+  "region": "Providence County",
+  "name": "Triggs Memorial Golf Course",
+  "town": "Providence",
+  "holes": 18,
+  "type": "Municipal",
+  "lat": 41.8369811,
+  "lng": -71.4588217,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "kirkbrae-country-club-lincoln-ri",
+  "region": "Providence County",
+  "name": "Kirkbrae Country Club",
+  "town": "Lincoln",
+  "holes": 18,
+  "type": "Private",
+  "lat": 41.9466897,
+  "lng": -71.4575408,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "melody-hill-country-club-glocester-ri",
+  "region": "Providence County",
+  "name": "Melody Hill Country Club",
+  "town": "Glocester",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.8836057,
+  "lng": -71.6121195,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "midville-country-club-west-warwick-ri",
+  "region": "Providence County",
+  "name": "Midville Country Club",
+  "town": "West Warwick",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.7232577,
+  "lng": -71.5010659,
+  "geoSource": "course-match"
+ }
+]

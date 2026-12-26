@@ -1,0 +1,156 @@
+[
+ {
+  "id": "blue-rock-golf-course-south-yarmouth-ma",
+  "region": "Barnstable",
+  "name": "Blue Rock Golf Course",
+  "town": "South Yarmouth",
+  "holes": 18
+ },
+ {
+  "id": "cotuit-highground-golf-club-cotuit-ma",
+  "region": "Barnstable",
+  "name": "Cotuit Highground Golf Club",
+  "town": "Cotuit",
+  "holes": 9
+ },
+ {
+  "id": "holly-ridge-golf-club-sandwich-ma",
+  "region": "Barnstable",
+  "name": "Holly Ridge Golf Club",
+  "town": "Sandwich",
+  "holes": 18
+ },
+ {
+  "id": "kings-way-golf-club-yarmouth-port-ma",
+  "region": "Barnstable",
+  "name": "King's Way Golf Club",
+  "town": "Yarmouth Port",
+  "holes": 18
+ },
+ {
+  "id": "paul-harney-golf-club-east-falmouth-ma",
+  "region": "Barnstable",
+  "name": "Paul Harney Golf Club",
+  "town": "East Falmouth",
+  "holes": 18
+ },
+ {
+  "id": "twin-brooks-golf-course-hyannis-ma",
+  "region": "Barnstable",
+  "name": "Twin Brooks Golf Course",
+  "town": "Hyannis",
+  "holes": 18
+ },
+ {
+  "id": "swansea-country-club-swansea-ma",
+  "region": "Bristol",
+  "name": "Swansea Country Club",
+  "town": "Swansea",
+  "holes": 9
+ },
+ {
+  "id": "the-links-at-mass-golf-course-norton-ma",
+  "region": "Bristol",
+  "name": "The Links at Mass Golf Course",
+  "town": "Norton",
+  "holes": 18
+ },
+ {
+  "id": "kelley-greens-golf-course-nahant-ma",
+  "region": "Essex",
+  "name": "Kelley Greens Golf Course",
+  "town": "Nahant",
+  "holes": 9
+ },
+ {
+  "id": "kimball-farm-golf-club-littleton-ma",
+  "region": "Middlesex",
+  "name": "Kimball Farm Golf Club",
+  "town": "Littleton",
+  "holes": 9
+ },
+ {
+  "id": "stone-meadow-par-3-lexington-ma",
+  "region": "Middlesex",
+  "name": "Stone Meadow Par 3",
+  "town": "Lexington",
+  "holes": 9
+ },
+ {
+  "id": "stoneham-oaks-golf-course-stoneham-ma",
+  "region": "Middlesex",
+  "name": "Stoneham Oaks Golf Course",
+  "town": "Stoneham",
+  "holes": 9
+ },
+ {
+  "id": "royal-crest-country-club-walpole-ma",
+  "region": "Norfolk",
+  "name": "Royal Crest Country Club",
+  "town": "Walpole",
+  "holes": 9
+ },
+ {
+  "id": "heritage-hill-golf-course-lakeville-ma",
+  "region": "Plymouth",
+  "name": "Heritage Hill Golf Course",
+  "town": "Lakeville",
+  "holes": 18
+ },
+ {
+  "id": "little-harbor-country-club-wareham-ma",
+  "region": "Plymouth",
+  "name": "Little Harbor Country Club",
+  "town": "Wareham",
+  "holes": 18
+ },
+ {
+  "id": "rockland-golf-course-rockland-ma",
+  "region": "Plymouth",
+  "name": "Rockland Golf Course",
+  "town": "Rockland",
+  "holes": 18
+ },
+ {
+  "id": "squirrel-run-golf-plymouth-ma",
+  "region": "Plymouth",
+  "name": "Squirrel Run Golf",
+  "town": "Plymouth",
+  "holes": 18
+ },
+ {
+  "id": "white-cliffs-country-club-plymouth-ma",
+  "region": "Plymouth",
+  "name": "White Cliffs Country Club",
+  "town": "Plymouth",
+  "holes": 18
+ },
+ {
+  "id": "berlin-country-club-berlin-ma",
+  "region": "Worcester",
+  "name": "Berlin Country Club",
+  "town": "Berlin",
+  "holes": 9
+ },
+ {
+  "id": "cyprian-keyes-golf-club-par-3-course-boylston-ma",
+  "region": "Worcester",
+  "name": "Cyprian Keyes Golf Club (Par 3 Course)",
+  "town": "Boylston",
+  "holes": 9
+ },
+ {
+  "id": "milford-country-club-milford-ma",
+  "region": "Worcester",
+  "name": "Milford Country Club",
+  "town": "Milford",
+  "holes": 9
+ },
+ {
+  "id": "red-farm-golf-upton-ma",
+  "region": "Worcester",
+  "name": "Red Farm Golf",
+  "town": "Upton",
+  "holes": 9
+ }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "augusta-country-club-manchester-me",
+    "region": "Kennebec Valley",
+    "name": "Augusta Country Club",
+    "town": "Manchester",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 44.342427,
+    "lng": -69.861935,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "belgrade-lakes-golf-club-belgrade-me",
+    "region": "Kennebec Valley",
+    "name": "Belgrade Lakes Golf Club",
+    "town": "Belgrade",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.523092,
+    "lng": -69.837575,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "clinton-golf-course-clinton-me",
+    "region": "Kennebec Valley",
+    "name": "Clinton Golf Course",
+    "town": "Clinton",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 44.665474,
+    "lng": -69.540766,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "cobbossee-colony-golf-course-monmouth-me",
+    "region": "Kennebec Valley",
+    "name": "Cobbossee Colony Golf Course",
+    "town": "Monmouth",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.233505,
+    "lng": -70.014723,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "diadema-golf-course-anson-me",
+    "region": "Kennebec Valley",
+    "name": "Diadema Golf Course",
+    "town": "Anson",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.836286,
+    "lng": -69.966391,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lakewood-golf-course-madison-me",
+    "region": "Kennebec Valley",
+    "name": "Lakewood Golf Course",
+    "town": "Madison",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.826354,
+    "lng": -69.799713,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "natanis-golf-course-vassalboro-me",
+    "region": "Kennebec Valley",
+    "name": "Natanis Golf Course",
+    "town": "Vassalboro",
+    "holes": 36,
+    "type": "Public",
+    "lat": 44.429335,
+    "lng": -69.648294,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "springbrook-golf-club-leeds-me",
+    "region": "Kennebec Valley",
+    "name": "Springbrook Golf Club",
+    "town": "Leeds",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.295351,
+    "lng": -70.133074,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-meadows-golf-club-litchfield-me",
+    "region": "Kennebec Valley",
+    "name": "The Meadows Golf Club",
+    "town": "Litchfield",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.172142,
+    "lng": -69.9345,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "waterville-country-club-oakland-me",
+    "region": "Kennebec Valley",
+    "name": "Waterville Country Club",
+    "town": "Oakland",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 44.579276,
+    "lng": -69.733234,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "western-view-golf-and-pub-augusta-me",
+    "region": "Kennebec Valley",
+    "name": "Western View Golf & Pub",
+    "town": "Augusta",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.334904,
+    "lng": -69.734199,
+    "geoSource": "town-fallback"
+  }
+]

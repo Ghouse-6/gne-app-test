@@ -1,0 +1,37 @@
+[
+ {
+  "id": "blue-hill-country-club-challenger-course-blue-hill-me",
+  "region": "Hancock",
+  "name": "Blue Hill Country Club (Challenger Course)",
+  "town": "Blue Hill",
+  "holes": 9
+ },
+ {
+  "id": "pine-ridge-municipal-golf-course-waterville-me",
+  "region": "Kennebec",
+  "name": "Pine Ridge Municipal Golf Course",
+  "town": "Waterville",
+  "holes": 9
+ },
+ {
+  "id": "sonnys-par-3-and-driving-range-winterport-me",
+  "region": "Waldo",
+  "name": "Sonny's Par 3 & Driving Range",
+  "town": "Winterport",
+  "holes": 9
+ },
+ {
+  "id": "merriland-farm-par-3-wells-me",
+  "region": "York",
+  "name": "Merriland Farm Par 3",
+  "town": "Wells",
+  "holes": 9
+ },
+ {
+  "id": "pine-hollow-little-par-3-golf-course-sanford-me",
+  "region": "York",
+  "name": "Pine Hollow Little Par 3 Golf Course",
+  "town": "Sanford",
+  "holes": 18
+ }
+]

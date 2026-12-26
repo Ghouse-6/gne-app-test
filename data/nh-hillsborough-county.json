@@ -1,0 +1,200 @@
+[
+  {
+    "id": "amherst-country-club-amherst-nh",
+    "region": "Hillsborough County",
+    "name": "Amherst Country Club",
+    "town": "Amherst",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.874824,
+    "lng": -71.600533,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "angus-lea-golf-and-tennis-club-hillsboro-nh",
+    "region": "Hillsborough County",
+    "name": "Angus Lea Golf & Tennis Club",
+    "town": "Hillsboro",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.146685,
+    "lng": -71.951025,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "buckmeadow-golf-club-amherst-nh",
+    "region": "Hillsborough County",
+    "name": "Buckmeadow Golf Club",
+    "town": "Amherst",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.874824,
+    "lng": -71.600533,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "crotched-mountain-golf-resort-francestown-nh",
+    "region": "Hillsborough County",
+    "name": "Crotched Mountain Golf Resort",
+    "town": "Francestown",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.994135,
+    "lng": -71.816098,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "derryfield-country-club-manchester-nh",
+    "region": "Hillsborough County",
+    "name": "Derryfield Country Club",
+    "town": "Manchester",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 42.984941,
+    "lng": -71.444131,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "fore-u-golf-center-nashua-nh",
+    "region": "Hillsborough County",
+    "name": "Fore-U Golf Center",
+    "town": "Nashua",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.749074,
+    "lng": -71.490544,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "green-meadow-golf-club-hudson-nh",
+    "region": "Hillsborough County",
+    "name": "Green Meadow Golf Club",
+    "town": "Hudson",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.760497,
+    "lng": -71.409393,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "intervale-country-club-manchester-nh",
+    "region": "Hillsborough County",
+    "name": "Intervale Country Club",
+    "town": "Manchester",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.984941,
+    "lng": -71.444131,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "monadnock-country-club-peterborough-nh",
+    "region": "Hillsborough County",
+    "name": "Monadnock Country Club",
+    "town": "Peterborough",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 42.890077,
+    "lng": -71.941157,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "nashua-country-club-nashua-nh",
+    "region": "Hillsborough County",
+    "name": "Nashua Country Club",
+    "town": "Nashua",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 42.749074,
+    "lng": -71.490544,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "passaconaway-country-club-litchfield-nh",
+    "region": "Hillsborough County",
+    "name": "Passaconaway Country Club",
+    "town": "Litchfield",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.846081,
+    "lng": -71.468283,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pine-valley-golf-links-pelham-nh",
+    "region": "Hillsborough County",
+    "name": "Pine Valley Golf Links",
+    "town": "Pelham",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.730992,
+    "lng": -71.337075,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "ponemah-green-family-golf-center-amherst-nh",
+    "region": "Hillsborough County",
+    "name": "Ponemah Green Family Golf Center",
+    "town": "Amherst",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.874824,
+    "lng": -71.600533,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "sky-meadow-country-club-nashua-nh",
+    "region": "Hillsborough County",
+    "name": "Sky Meadow Country Club",
+    "town": "Nashua",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 42.749074,
+    "lng": -71.490544,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "souhegan-woods-golf-club-amherst-nh",
+    "region": "Hillsborough County",
+    "name": "Souhegan Woods Golf Club",
+    "town": "Amherst",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.874824,
+    "lng": -71.600533,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "stonebridge-country-club-goffstown-nh",
+    "region": "Hillsborough County",
+    "name": "Stonebridge Country Club",
+    "town": "Goffstown",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.019198,
+    "lng": -71.555445,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-golf-course-at-bolduc-park-litchfield-nh",
+    "region": "Hillsborough County",
+    "name": "The Golf Course at Bolduc Park",
+    "town": "Litchfield",
+    "holes": 9,
+    "type": "Municipal",
+    "lat": 42.846081,
+    "lng": -71.468283,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "whip-poor-will-golf-course-hudson-nh",
+    "region": "Hillsborough County",
+    "name": "Whip-Poor-Will Golf Course",
+    "town": "Hudson",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.760497,
+    "lng": -71.409393,
+    "geoSource": "town-fallback"
+  }
+]

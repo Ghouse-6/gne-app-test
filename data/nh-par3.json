@@ -1,0 +1,86 @@
+[
+ {
+  "id": "bolduc-park-par-three-golf-gilford-nh",
+  "region": "Belknap",
+  "name": "Bolduc Park Par Three Golf",
+  "town": "Gilford",
+  "holes": 9
+ },
+ {
+  "id": "jade-trace-par-3-golf-course-laconia-nh",
+  "region": "Belknap",
+  "name": "Jade Trace Par 3 Golf Course",
+  "town": "Laconia",
+  "holes": 9
+ },
+ {
+  "id": "eagle-mountain-house-and-golf-club-jackson-nh",
+  "region": "Carroll",
+  "name": "Eagle Mountain House & Golf Club",
+  "town": "Jackson",
+  "holes": 9
+ },
+ {
+  "id": "waterville-valley-golf-club-waterville-valley-nh",
+  "region": "Grafton",
+  "name": "Waterville Valley Golf Club",
+  "town": "Waterville Valley",
+  "holes": 9
+ },
+ {
+  "id": "hilltop-golf-course-peterborough-nh",
+  "region": "Hillsborough",
+  "name": "Hilltop Golf Course",
+  "town": "Peterborough",
+  "holes": 9
+ },
+ {
+  "id": "duston-country-club-hopkinton-nh",
+  "region": "Merrimack",
+  "name": "Duston Country Club",
+  "town": "Hopkinton",
+  "holes": 9
+ },
+ {
+  "id": "twin-lake-village-golf-course-new-london-nh",
+  "region": "Merrimack",
+  "name": "Twin Lake Village Golf Course",
+  "town": "New London",
+  "holes": 9
+ },
+ {
+  "id": "apple-hill-golf-club-east-kingston-nh",
+  "region": "Rockingham",
+  "name": "Applehill Golf Club",
+  "town": "East Kingston",
+  "holes": 9
+ },
+ {
+  "id": "atkinson-resort-country-club-atkinson-nh",
+  "region": "Rockingham",
+  "name": "Atkinson Resort & Country Club",
+  "town": "Atkinson",
+  "holes": 9
+ },
+ {
+  "id": "hidden-valley-rv-and-golf-park-derry-nh",
+  "region": "Rockingham",
+  "name": "Hidden Valley RV and Golf Park",
+  "town": "Derry",
+  "holes": 9
+ },
+ {
+  "id": "the-links-at-labelle-winery-derry-nh",
+  "region": "Rockingham",
+  "name": "The Links at LaBelle Winery",
+  "town": "Derry",
+  "holes": 9
+ },
+ {
+  "id": "londonderry-country-club-londonderry-nh",
+  "region": "Rockingham",
+  "name": "Londonderry Country Club",
+  "town": "Londonderry",
+  "holes": 18
+ }
+]

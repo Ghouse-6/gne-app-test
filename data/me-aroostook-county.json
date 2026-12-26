@@ -1,0 +1,101 @@
+[
+  {
+    "id": "aroostook-valley-country-club-fort-fairfield-me",
+    "region": "Aroostook County",
+    "name": "Aroostook Valley Country Club",
+    "town": "Fort Fairfield",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 46.776241,
+    "lng": -67.859197,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "caribou-country-club-caribou-me",
+    "region": "Aroostook County",
+    "name": "Caribou Country Club",
+    "town": "Caribou",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 46.836549,
+    "lng": -67.936056,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "fort-kent-golf-club-fort-kent-me",
+    "region": "Aroostook County",
+    "name": "Fort Kent Golf Club",
+    "town": "Fort Kent",
+    "holes": 9,
+    "type": "Public",
+    "lat": 47.235342,
+    "lng": -68.565743,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "houlton-community-golf-club-new-limerick-me",
+    "region": "Aroostook County",
+    "name": "Houlton Community Golf Club",
+    "town": "New Limerick",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 46.117239,
+    "lng": -67.975572,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "limestone-country-club-limestone-me",
+    "region": "Aroostook County",
+    "name": "Limestone Country Club",
+    "town": "Limestone",
+    "holes": 9,
+    "type": "Public",
+    "lat": 46.90692,
+    "lng": -67.863006,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "long-lake-country-club-madawaska-me",
+    "region": "Aroostook County",
+    "name": "Long Lake Country Club",
+    "town": "Madawaska",
+    "holes": 10,
+    "type": "Public",
+    "lat": 47.293298,
+    "lng": -68.251809,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "mars-hill-country-club-mars-hill-me",
+    "region": "Aroostook County",
+    "name": "Mars Hill Country Club",
+    "town": "Mars Hill",
+    "holes": 18,
+    "type": "Public",
+    "lat": 46.559272,
+    "lng": -67.853225,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "portage-hills-country-club-portage-lake-me",
+    "region": "Aroostook County",
+    "name": "Portage Hills Country Club",
+    "town": "Portage Lake",
+    "holes": 9,
+    "type": "Public",
+    "lat": 46.786858,
+    "lng": -68.492901,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "presque-isle-country-club-presque-isle-me",
+    "region": "Aroostook County",
+    "name": "Presque Isle Country Club",
+    "town": "Presque Isle",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 46.688952,
+    "lng": -67.991914,
+    "geoSource": "town-fallback"
+  }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "green-valley-country-club-portsmouth-ri",
+  "region": "Newport County",
+  "name": "Green Valley Country Club",
+  "town": "Portsmouth",
+  "holes": 18,
+  "type": "Public",
+  "lat": 41.5657064,
+  "lng": -71.2705057,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "jamestown-golf-club-jamestown-ri",
+  "region": "Newport County",
+  "name": "Jamestown Golf Club",
+  "town": "Jamestown",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.4970465,
+  "lng": -71.3672755,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "montaup-country-club-portsmouth-ri",
+  "region": "Newport County",
+  "name": "Montaup Country Club",
+  "town": "Portsmouth",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 41.6368355,
+  "lng": -71.2357584,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "newport-national-golf-club-middletown-ri",
+  "region": "Newport County",
+  "name": "Newport National Golf Club",
+  "town": "Middletown",
+  "holes": 36,
+  "type": "Public",
+  "lat": 41.5307116,
+  "lng": -71.253465,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "bristol-golf-park-bristol-ri",
+  "region": "Newport County",
+  "name": "Bristol Golf Park",
+  "town": "Bristol",
+  "holes": 9,
+  "type": "Municipal",
+  "lat": 41.7006566,
+  "lng": -71.2703627,
+  "geoSource": "course-match"
+ }
+]

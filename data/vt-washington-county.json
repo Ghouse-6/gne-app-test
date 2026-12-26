@@ -1,0 +1,68 @@
+[
+ {
+  "id": "blush-hill-country-club-waterbury-vt",
+  "region": "Washington County",
+  "name": "Blush Hill Country Club",
+  "town": "Waterbury",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.3379214,
+  "lng": -72.7563801,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "country-club-of-barre-barre-vt",
+  "region": "Washington County",
+  "name": "Country Club of Barre",
+  "town": "Barre",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 44.2513502,
+  "lng": -72.4638407,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "montpelier-elks-country-club-montpelier-vt",
+  "region": "Washington County",
+  "name": "Montpelier Elks Country Club",
+  "town": "Montpelier",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 44.2602244,
+  "lng": -72.5750364,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "northfield-country-club-northfield-vt",
+  "region": "Washington County",
+  "name": "Northfield Country Club",
+  "town": "Northfield",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 44.1486362,
+  "lng": -72.6569682,
+  "geoSource": "town-fallback"
+ },
+ {
+  "id": "sugarbush-golf-club-warren-vt",
+  "region": "Washington County",
+  "name": "Sugarbush Golf Club",
+  "town": "Warren",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 44.1331838,
+  "lng": -72.8773811,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "woodbury-golf-course-woodbury-vt",
+  "region": "Washington County",
+  "name": "Woodbury Golf Course",
+  "town": "Woodbury",
+  "holes": 9,
+  "type": "Public",
+  "lat": 44.4017755,
+  "lng": -72.3720393,
+  "geoSource": "course-match"
+ }
+]

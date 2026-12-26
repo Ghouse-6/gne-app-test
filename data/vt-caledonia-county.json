@@ -1,0 +1,13 @@
+[
+ {
+  "id": "st-johnsbury-country-club-st-johnsbury-vt",
+  "region": "Caledonia County",
+  "name": "St. Johnsbury Country Club",
+  "town": "St. Johnsbury",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 44.4924933,
+  "lng": -72.0101995,
+  "geoSource": "course-match"
+ }
+]

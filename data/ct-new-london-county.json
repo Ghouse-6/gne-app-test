@@ -1,0 +1,123 @@
+[
+  {
+    "id": "chanticlair-golf-club-colchester-ct",
+    "region": "New London County",
+    "name": "Chanticlair Golf Club",
+    "town": "Colchester",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.557271,
+    "lng": -72.344247,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "elmridge-golf-club-pawcatuck-ct",
+    "region": "New London County",
+    "name": "Elmridge Golf Club",
+    "town": "Pawcatuck",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.36351,
+    "lng": -71.911368,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "goose-run-golf-course-naval-submarine-base-groton-ct",
+    "region": "New London County",
+    "name": "Goose Run Golf Course (Naval Submarine Base)",
+    "town": "Groton",
+    "holes": 9,
+    "type": "Military",
+    "lat": 41.347718,
+    "lng": -72.031345,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lake-of-isles-golf-club-north-stonington-ct",
+    "region": "New London County",
+    "name": "Lake of Isles Golf Club",
+    "town": "North Stonington",
+    "holes": 36,
+    "type": "Public",
+    "lat": 41.470969,
+    "lng": -71.872525,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "new-london-country-club-new-london-ct",
+    "region": "New London County",
+    "name": "New London Country Club",
+    "town": "New London",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.332957,
+    "lng": -72.096176,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "norwich-golf-club-norwich-ct",
+    "region": "New London County",
+    "name": "Norwich Golf Club",
+    "town": "Norwich",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.548006,
+    "lng": -72.089454,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pautipaug-country-club-sprague-ct",
+    "region": "New London County",
+    "name": "Pautipaug Country Club",
+    "town": "Sprague",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.63557,
+    "lng": -72.077527,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pequot-golf-club-stonington-ct",
+    "region": "New London County",
+    "name": "Pequot Golf Club",
+    "town": "Stonington",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.36351,
+    "lng": -71.911368,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "river-ridge-golf-course-griswold-ct",
+    "region": "New London County",
+    "name": "River Ridge Golf Course",
+    "town": "Griswold",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.5865,
+    "lng": -71.9784,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "shennecossett-golf-club-groton-ct",
+    "region": "New London County",
+    "name": "Shennecossett Golf Club",
+    "town": "Groton",
+    "holes": 18,
+    "type": "Municipal",
+    "lat": 41.347718,
+    "lng": -72.031345,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "stonington-country-club-stonington-ct",
+    "region": "New London County",
+    "name": "Stonington Country Club",
+    "town": "Stonington",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 41.36351,
+    "lng": -71.911368,
+    "geoSource": "town-fallback"
+  }
+]

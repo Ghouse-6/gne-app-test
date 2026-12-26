@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cochecho-country-club-dover-nh",
+    "region": "Strafford County",
+    "name": "Cochecho Country Club",
+    "town": "Dover",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.18636,
+    "lng": -70.883623,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "farmington-country-club-farmington-nh",
+    "region": "Strafford County",
+    "name": "Farmington Country Club",
+    "town": "Farmington",
+    "holes": 9,
+    "type": "Public",
+    "lat": 43.366924,
+    "lng": -71.062503,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "nippo-lake-golf-club-barrington-nh",
+    "region": "Strafford County",
+    "name": "Nippo Lake Golf Club",
+    "town": "Barrington",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.215566,
+    "lng": -71.03898,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pheasant-ridge-golf-club-rochester-nh",
+    "region": "Strafford County",
+    "name": "Pheasant Ridge Golf Club",
+    "town": "Rochester",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.298493,
+    "lng": -70.977005,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rochester-country-club-rochester-nh",
+    "region": "Strafford County",
+    "name": "Rochester Country Club",
+    "town": "Rochester",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 43.298493,
+    "lng": -70.977005,
+    "geoSource": "town-fallback"
+  }
+]

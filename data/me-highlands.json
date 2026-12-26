@@ -1,0 +1,222 @@
+[
+  {
+    "id": "bangor-municipal-golf-course-bangor-me",
+    "region": "Highlands",
+    "name": "Bangor Municipal Golf Course",
+    "town": "Bangor",
+    "holes": 27,
+    "type": "Municipal",
+    "lat": 44.829625,
+    "lng": -68.788767,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "barnes-brook-golf-course-enfield-me",
+    "region": "Highlands",
+    "name": "Barnes Brook Golf Course",
+    "town": "Enfield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 45.28411,
+    "lng": -68.582231,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "dexter-municipal-golf-course-dexter-me",
+    "region": "Highlands",
+    "name": "Dexter Municipal Golf Course",
+    "town": "Dexter",
+    "holes": 12,
+    "type": "Municipal",
+    "lat": 45.040578,
+    "lng": -69.281519,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "fogg-brook-resort-golf-course-palmyra-me",
+    "region": "Highlands",
+    "name": "Fogg Brook Resort Golf Course",
+    "town": "Palmyra",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.843151,
+    "lng": -69.368356,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "foxcroft-golf-club-dover-foxcroft-me",
+    "region": "Highlands",
+    "name": "Foxcroft Golf Club",
+    "town": "Dover-Foxcroft",
+    "holes": 9,
+    "type": "Public",
+    "lat": 45.178025,
+    "lng": -69.192696,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hampden-country-club-hampden-me",
+    "region": "Highlands",
+    "name": "Hampden Country Club",
+    "town": "Hampden",
+    "holes": 10,
+    "type": "Public",
+    "lat": 44.732873,
+    "lng": -68.882879,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hermon-meadow-golf-course-hermon-me",
+    "region": "Highlands",
+    "name": "Hermon Meadow Golf Course",
+    "town": "Hermon",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.82011,
+    "lng": -68.917328,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hidden-meadows-golf-course-old-town-me",
+    "region": "Highlands",
+    "name": "Hidden Meadows Golf Course",
+    "town": "Old Town",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.954171,
+    "lng": -68.739689,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "hillcrest-golf-club-millinocket-me",
+    "region": "Highlands",
+    "name": "Hillcrest Golf Club",
+    "town": "Millinocket",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 45.649617,
+    "lng": -68.682783,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "j-w-parks-golf-course-pittsfield-me",
+    "region": "Highlands",
+    "name": "J.W. Parks Golf Course",
+    "town": "Pittsfield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.769837,
+    "lng": -69.433753,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "jato-highlands-golf-course-lincoln-me",
+    "region": "Highlands",
+    "name": "JaTo Highlands Golf Course",
+    "town": "Lincoln",
+    "holes": 18,
+    "type": "Public",
+    "lat": 45.354924,
+    "lng": -68.439508,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "lucerne-golf-club-dedham-me",
+    "region": "Highlands",
+    "name": "Lucerne Golf Club",
+    "town": "Dedham",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.700892,
+    "lng": -68.557958,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "mount-kineo-golf-course-rockwood-me",
+    "region": "Highlands",
+    "name": "Mount Kineo Golf Course",
+    "town": "Rockwood",
+    "holes": 11,
+    "type": "Public",
+    "lat": 45.6961,
+    "lng": -69.7548,
+    "geoSource": "manual"
+  },
+  {
+    "id": "penobscot-valley-country-club-orono-me",
+    "region": "Highlands",
+    "name": "Penobscot Valley Country Club",
+    "town": "Orono",
+    "holes": 18,
+    "type": "Public",
+    "lat": 44.88168,
+    "lng": -68.738642,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "pine-hill-golf-course-orrington-me",
+    "region": "Highlands",
+    "name": "Pine Hill Golf Course",
+    "town": "Orrington",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.688778,
+    "lng": -68.759305,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "piscataquis-country-club-guilford-me",
+    "region": "Highlands",
+    "name": "Piscataquis Country Club",
+    "town": "Guilford",
+    "holes": 9,
+    "type": "Public",
+    "lat": 45.205965,
+    "lng": -69.340132,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "rocky-knoll-country-club-orrington-me",
+    "region": "Highlands",
+    "name": "Rocky Knoll Country Club",
+    "town": "Orrington",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.688778,
+    "lng": -68.766305,
+    "geoSource": "town-fallback-jittered"
+  },
+  {
+    "id": "squaw-mountain-village-golf-course-greenville-me",
+    "region": "Highlands",
+    "name": "Squaw Mountain Village Golf Course",
+    "town": "Greenville",
+    "holes": 9,
+    "type": "Public",
+    "lat": 45.462266,
+    "lng": -69.54383,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "traditions-golf-club-holden-me",
+    "region": "Highlands",
+    "name": "Traditions Golf Club",
+    "town": "Holden",
+    "holes": 9,
+    "type": "Public",
+    "lat": 44.761837,
+    "lng": -68.675967,
+    "geoSource": "town-fallback"
+  },
+  {
+    "id": "va-jo-wa-golf-course-island-falls-me",
+    "region": "Highlands",
+    "name": "Va-Jo-Wa Golf Course",
+    "town": "Island Falls",
+    "holes": 18,
+    "type": "Public",
+    "lat": 45.985807,
+    "lng": -68.202775,
+    "geoSource": "town-fallback"
+  }
+]
