@@ -42,6 +42,7 @@ var GNEFacilities = (function(){
       holes: r.holes,
       par3: false,
       member: !!r.member,
+      rentalClubs: !!r.rentalClubs,
       address: r.address || '',
       website: r.website || '',
       bookingUrl: r.bookingUrl || '',

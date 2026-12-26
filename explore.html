@@ -6,7 +6,7 @@
 <title>Explore — Golfing New England</title>
 <meta name="description" content="Search New England golf courses, driving ranges and indoor golf facilities by name, state and type.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="css/styles.css?v=109">
+<link rel="stylesheet" href="css/styles.css?v=111">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -133,6 +133,8 @@
           </select></span>
         </label>
       </div>
+      <label class="rental-filter"><input type="checkbox" id="exploreRentals"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(24 12 13)"><rect x="8.5" y="9.5" width="7" height="12.5" rx="2"/><path d="M8 12h8"/><path d="M10 15h4v4h-4z"/><path d="M10.5 9.5V5M13.5 9.5V4"/><ellipse cx="9.4" cy="4" rx="2" ry="1.6" fill="currentColor"/><path d="M13.5 4.4V2.6l3.2-.6.3 2z" fill="currentColor"/></g></svg><span>Rental clubs only</span></label>
+      <p class="explore-note" id="exploreRentalNote" hidden>Shows the facilities confirmed so far. Others may rent clubs too.</p>
       <div class="explore-status">
         <b id="exploreCount" aria-live="polite">Loading&hellip;</b>
         <button type="button" class="btn-mini" id="exploreClear" hidden>Clear filters</button>
@@ -197,10 +199,10 @@
     </div>
   </div>
 </footer>
-<script src="js/facilities.js?v=2" defer></script>
+<script src="js/facilities.js?v=3" defer></script>
 <script src="js/favorites-store.js?v=1" defer></script>
-<script src="js/main.js?v=33" defer></script>
+<script src="js/main.js?v=34" defer></script>
 <script src="js/app.js?v=1" defer></script>
-<script src="js/explore.js?v=1" defer></script>
+<script src="js/explore.js?v=2" defer></script>
 </body>
 </html>

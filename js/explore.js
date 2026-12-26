@@ -12,7 +12,8 @@
 
   var els = {};
   ['exploreSearch', 'exploreState', 'exploreType', 'exploreAccess', 'exploreCount',
-   'exploreNote', 'exploreList', 'exploreMore', 'exploreClear'].forEach(function(id){
+   'exploreNote', 'exploreList', 'exploreMore', 'exploreClear',
+   'exploreRentals', 'exploreRentalNote'].forEach(function(id){
     els[id] = document.getElementById(id);
   });
 
@@ -35,7 +36,8 @@
       q: els.exploreSearch.value.trim(),
       state: els.exploreState.value,
       type: els.exploreType.value,
-      access: els.exploreAccess.value
+      access: els.exploreAccess.value,
+      rentals: els.exploreRentals.checked ? '1' : ''
     };
   }
 
@@ -52,6 +54,7 @@
   function restore(){
     var params = new URLSearchParams(location.search);
     els.exploreSearch.value = params.get('q') || '';
+    els.exploreRentals.checked = params.get('rentals') === '1';
     [['exploreState', 'state'], ['exploreType', 'type'], ['exploreAccess', 'access']].forEach(function(pair){
       var select = els[pair[0]], value = params.get(pair[1]);
       select.value = value || 'all';
@@ -69,6 +72,7 @@
     var badges = '';
     if(f.member) badges += '<span class="member-badge">&#9733; Member</span>';
     badges += '<span class="explore-kind">' + KIND_LABEL[f.kind] + (f.par3 ? ' · Par 3' : '') + '</span>';
+    if(f.rentalClubs) badges += rentalTagHtml();
     if(f.type){
       var style = TYPE_STYLE[f.type] || {cls: 'semi', label: f.type};
       badges += '<span class="badge ' + style.cls + '">' + escapeHtml(style.label) + '</span>';
@@ -113,12 +117,14 @@
       return (f.state === 'all' || item.state === f.state) &&
         matchesType(item, f.type) &&
         (f.access === 'all' || ACCESS[f.access].indexOf(item.type) !== -1) &&
+        (!f.rentals || item.rentalClubs) &&
         words.every(function(word){ return item.search.indexOf(word) !== -1; });
     });
 
     els.exploreCount.textContent = matches.length + (matches.length === 1 ? ' facility' : ' facilities');
     els.exploreNote.hidden = f.access === 'all';
-    els.exploreClear.hidden = !(f.q || f.state !== 'all' || f.type !== 'all' || f.access !== 'all');
+    els.exploreRentalNote.hidden = !f.rentals;
+    els.exploreClear.hidden = !(f.q || f.rentals || f.state !== 'all' || f.type !== 'all' || f.access !== 'all');
     els.exploreList.innerHTML = matches.length ? '' : '<li class="explore-empty">Nothing matches. Try fewer filters or a shorter search.</li>';
     shown = 0;
     showMore();
@@ -130,9 +136,11 @@
   ['exploreState', 'exploreType', 'exploreAccess'].forEach(function(id){
     els[id].addEventListener('change', apply);
   });
+  els.exploreRentals.addEventListener('change', apply);
   els.exploreMore.addEventListener('click', showMore);
   els.exploreClear.addEventListener('click', function(){
     els.exploreSearch.value = '';
+    els.exploreRentals.checked = false;
     els.exploreState.value = els.exploreType.value = els.exploreAccess.value = 'all';
     apply();
   });

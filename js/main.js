@@ -274,6 +274,7 @@ function loadDirectory(opts){
       var tbody = document.getElementById(opts.tbodyId);
       var countEl = document.getElementById(opts.countId);
       var currentItems = items;
+      var rentalBox = addRentalFilter(items, tbody, function(){ renderRows(); });
 
       function renderRows(){
         tbody.innerHTML = currentItems.map(function(item){
@@ -281,8 +282,10 @@ function loadDirectory(opts){
         }).join('');
         var val = select.value;
         var visible = 0;
-        tbody.querySelectorAll('tr').forEach(function(row){
-          var show = val === 'all' || row.getAttribute('data-group') === val;
+        var rentalsOnly = !!rentalBox && rentalBox.checked;
+        tbody.querySelectorAll('tr').forEach(function(row, i){
+          var show = (val === 'all' || row.getAttribute('data-group') === val) &&
+            (!rentalsOnly || !!currentItems[i].rentalClubs);
           row.style.display = show ? '' : 'none';
           if(show) visible++;
         });
@@ -316,6 +319,31 @@ var TYPE_STYLE = {
   'Military': {cls:'state', label:'Military'}
 };
 
+// "Rental Clubs" label, shown for records marked "rentalClubs": true
+var RENTAL_ICON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(24 12 13)"><rect x="8.5" y="9.5" width="7" height="12.5" rx="2"/><path d="M8 12h8"/><path d="M10 15h4v4h-4z"/><path d="M10.5 9.5V5M13.5 9.5V4"/><ellipse cx="9.4" cy="4" rx="2" ry="1.6" fill="currentColor"/><path d="M13.5 4.4V2.6l3.2-.6.3 2z" fill="currentColor"/></g></svg>';
+
+function rentalTagHtml(){
+  return '<span class="rental-tag">' + RENTAL_ICON + 'Rental Clubs</span>';
+}
+
+// Adds a "Rental clubs only" checkbox above a directory table. Pages whose
+// list has no facility marked yet don't get one.
+function addRentalFilter(items, tbody, onChange){
+  if(!items.some(function(item){ return item.rentalClubs; })) return null;
+  var table = tbody.closest('.table-scroll') || tbody.closest('table');
+  var label = document.createElement('label');
+  label.className = 'rental-filter';
+  label.innerHTML = '<input type="checkbox">' + RENTAL_ICON + '<span>Rental clubs only</span>' +
+    '<span class="rental-hint" hidden>Shows the courses confirmed so far. Others may rent clubs too.</span>';
+  table.parentNode.insertBefore(label, table);
+  var box = label.querySelector('input');
+  box.addEventListener('change', function(){
+    label.querySelector('.rental-hint').hidden = !box.checked;
+    onChange();
+  });
+  return box;
+}
+
 function renderCourseRow(c){
   var style = TYPE_STYLE[c.type] || {cls:'semi', label:c.type};
   var note = c.notes ? '<div class="course-note">' + escapeHtml(c.notes) + '</div>' : '';
@@ -327,7 +355,7 @@ function renderCourseRow(c){
     : '<div class="course-name">' + escapeHtml(c.name) + '</div>';
   var favBtn = rowFavoriteHtml(c, 'Golf Courses', c.slug ? 'courses/' + c.slug + '.html' : '');
   return (
-    '<td><div class="course-name-row">' + favBtn + nameHtml + '</div>' + note + '</td>' +
+    '<td><div class="course-name-row">' + favBtn + nameHtml + '</div>' + (c.rentalClubs ? '<div>' + rentalTagHtml() + '</div>' : '') + note + '</td>' +
     '<td class="town">' + escapeHtml(c.town) + '</td>' +
     '<td class="holes tabular">' + holes + '</td>' +
     '<td><span class="badge ' + style.cls + '">' + escapeHtml(style.label) + '</span></td>'
@@ -351,7 +379,7 @@ function renderMACourseRow(c){
     : '';
   var favBtn = rowFavoriteHtml(c, 'Golf Courses', c.slug ? 'courses/' + c.slug + '.html' : '');
   return (
-    '<td><div class="course-name-row">' + favBtn + nameHtml + '</div>' + note + '</td>' +
+    '<td><div class="course-name-row">' + favBtn + nameHtml + '</div>' + (c.rentalClubs ? '<div>' + rentalTagHtml() + '</div>' : '') + note + '</td>' +
     '<td class="action-cell">' + exploreBtn + '</td>' +
     '<td class="town">' + escapeHtml(c.town) + '</td>' +
     '<td class="holes tabular">' + holes + '</td>' +
@@ -448,12 +476,16 @@ function loadSimpleList(opts){
     .then(function(items){
       var currentItems = items;
       var countEl = document.getElementById(opts.countId);
+      var rentalBox = addRentalFilter(items, tbody, function(){ renderRows(); });
 
       function renderRows(){
-        tbody.innerHTML = currentItems.map(function(item){
+        var rows = rentalBox && rentalBox.checked
+          ? currentItems.filter(function(item){ return item.rentalClubs; })
+          : currentItems;
+        tbody.innerHTML = rows.map(function(item){
           return '<tr>' + opts.renderRow(item) + '</tr>';
         }).join('');
-        if(countEl) countEl.textContent = currentItems.length;
+        if(countEl) countEl.textContent = rows.length;
       }
 
       renderRows();

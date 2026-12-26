@@ -1046,6 +1046,7 @@
     "slug": "red-tail-golf-club",
     "member": true,
     "showActions": true,
+    "rentalClubs": true,
     "bookingUrl": "https://redtailgc.cps.golf/onlineresweb/search-teetime",
     "geoSource": "address",
     "lat": 42.529708,
