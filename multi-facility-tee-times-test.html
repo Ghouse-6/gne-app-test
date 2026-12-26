@@ -50,6 +50,17 @@
 
   /* ---------- tee time search ---------- */
   .tt-search [hidden], #ttResults [hidden]{display:none !important;}
+  /* Phones: days and courses come first; the search form opens from a button. */
+  .tt-search-toggle{display:none;}
+  @media (max-width: 920px){
+    .tt-page-callout, .tt-long{display:none;}
+    .tab-page section.block{padding-top:1rem;}
+    .tt-top .section-head{margin-top:0 !important; margin-bottom:.5rem;}
+    .tt-top .teetimes-meta-row{margin-bottom:.75rem;}
+    .tt-search-toggle{display:block; width:100%; min-height:46px; margin-bottom:1rem; font-size:.95rem;}
+    .tt-search-toggle[hidden]{display:none;}
+    .tt-search:not(.open){display:none;}
+  }
   .tt-search{background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow); padding:1.1rem 1.25rem 1.25rem; margin-bottom:1.75rem;}
   .tt-search-head{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:0.9rem; min-height:2rem;}
   .tt-search-head h2{font-size:1.2rem; margin:0;}
@@ -195,7 +206,7 @@
     </nav>
     <div class="tt-top">
     <div class="section-head" style="margin-top:1.5rem;">
-      <h1>Tee Times — Multiple Facilities <span data-demo-badge hidden></span></h1>
+      <h1>Tee Times<span class="tt-long"> — Multiple Facilities</span> <span data-demo-badge hidden></span></h1>
     </div>
 
     <div class="teetimes-callout tt-page-callout">
@@ -214,6 +225,8 @@
       <span class="tag" id="teetimesUpdated">&hellip;</span>
     </div>
     </div>
+
+    <button type="button" class="btn-mini tt-search-toggle" id="ttToggle" aria-expanded="false" aria-controls="ttSearch">Search tee times</button>
 
     <form class="tt-search" id="ttSearch" aria-label="Find a tee time" onsubmit="return false;">
       <div class="tt-search-head">
@@ -756,6 +769,7 @@
 
       if (!data.days.length){
         document.getElementById('ttSearch').hidden = true;
+        document.getElementById('ttToggle').hidden = true;
         document.getElementById('browseArea').innerHTML = GNETeeTimes.emptyHtml;
         updateCallout();
         return;
@@ -768,6 +782,25 @@
     .catch(function(){
       facilitiesEl.innerHTML = '<p class="teetimes-empty">Could not load tee time data.</p>';
     });
+})();
+
+// phones: the search button under the date line
+(function(){
+  var button = document.getElementById('ttToggle');
+  var form = document.getElementById('ttSearch');
+  function setOpen(open){
+    form.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    button.textContent = open ? 'Close search' : 'Search tee times';
+  }
+  button.addEventListener('click', function(){
+    var open = !form.classList.contains('open');
+    setOpen(open);
+    var reset = document.getElementById('ttReset');
+    // closing also clears the filters, so the course list comes back
+    if(!open && !reset.hidden) reset.click();
+  });
+  if(location.hash === '#ttSearch') setOpen(true);
 })();
 </script>
 </body>
