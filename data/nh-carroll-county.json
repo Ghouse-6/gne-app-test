@@ -1,5 +1,16 @@
 [
   {
+    "id": "birch-hill-country-club-moultonborough-nh",
+    "region": "Carroll County",
+    "name": "Birch Hill Country Club",
+    "town": "Moultonborough",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.744733,
+    "lng": -71.370741,
+    "geoSource": "course-match"
+  },
+  {
     "id": "eagle-mountain-golf-course-jackson-nh",
     "region": "Carroll County",
     "name": "Eagle Mountain Golf Course",

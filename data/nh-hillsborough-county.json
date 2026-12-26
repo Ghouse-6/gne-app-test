@@ -110,6 +110,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "overlook-golf-club-hollis-nh",
+    "region": "Hillsborough County",
+    "name": "Overlook Golf Club",
+    "town": "Hollis",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.717877,
+    "lng": -71.542643,
+    "geoSource": "course-match"
+  },
+  {
     "id": "passaconaway-country-club-litchfield-nh",
     "region": "Hillsborough County",
     "name": "Passaconaway Country Club",

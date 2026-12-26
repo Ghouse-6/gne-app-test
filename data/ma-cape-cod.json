@@ -310,5 +310,44 @@
     "lat": 41.674949,
     "lng": -70.226014,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "quashnet-valley-country-club-mashpee-ma",
+    "region": "Cape Cod & Islands",
+    "name": "Quashnet Valley Country Club",
+    "town": "Mashpee",
+    "type": "Semi-Private",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.626829,
+    "lng": -70.497516,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "the-brookside-club-bourne-ma",
+    "region": "Cape Cod & Islands",
+    "name": "The Brookside Club",
+    "town": "Bourne",
+    "type": "Public",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.727416,
+    "lng": -70.593431,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "the-royal-and-ancient-chappaquiddick-links-edgartown-ma",
+    "region": "Cape Cod & Islands",
+    "name": "The Royal and Ancient Chappaquiddick Links",
+    "town": "Edgartown",
+    "type": "Semi-Private",
+    "notes": "",
+    "holes": 9,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.392024,
+    "lng": -70.476105,
+    "geoSource": "address"
   }
 ]

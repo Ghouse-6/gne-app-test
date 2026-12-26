@@ -66,6 +66,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "birch-hill-country-club-moultonborough-nh",
+    "region": "Carroll County",
+    "name": "Birch Hill Country Club",
+    "town": "Moultonborough",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.744733,
+    "lng": -71.370741,
+    "geoSource": "course-match"
+  },
+  {
     "id": "eagle-mountain-golf-course-jackson-nh",
     "region": "Carroll County",
     "name": "Eagle Mountain Golf Course",
@@ -286,6 +297,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "blackmount-country-club-north-haverhill-nh",
+    "region": "Grafton County",
+    "name": "Blackmount Country Club",
+    "town": "North Haverhill",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 44.090476,
+    "lng": -71.999185,
+    "geoSource": "address"
+  },
+  {
     "id": "carter-country-club-lebanon-nh",
     "region": "Grafton County",
     "name": "Carter Country Club",
@@ -484,6 +506,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "overlook-golf-club-hollis-nh",
+    "region": "Hillsborough County",
+    "name": "Overlook Golf Club",
+    "town": "Hollis",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.717877,
+    "lng": -71.542643,
+    "geoSource": "course-match"
+  },
+  {
     "id": "passaconaway-country-club-litchfield-nh",
     "region": "Hillsborough County",
     "name": "Passaconaway Country Club",
@@ -581,6 +614,17 @@
     "lat": 43.232493,
     "lng": -71.561252,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "canterbury-woods-country-club-canterbury-nh",
+    "region": "Merrimack County",
+    "name": "Canterbury Woods Country Club",
+    "town": "Canterbury",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.345025,
+    "lng": -71.606447,
+    "geoSource": "course-match"
   },
   {
     "id": "concord-country-club-concord-nh",
@@ -748,6 +792,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "campbells-scottish-highlands-golf-course-salem-nh",
+    "region": "Rockingham County",
+    "name": "Campbell's Scottish Highlands Golf Course",
+    "town": "Salem",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.754584,
+    "lng": -71.244527,
+    "geoSource": "course-match"
+  },
+  {
     "id": "candia-woods-golf-links-candia-nh",
     "region": "Rockingham County",
     "name": "Candia Woods Golf Links",
@@ -770,6 +825,28 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "granite-fields-golf-club-kingston-nh",
+    "region": "Rockingham County",
+    "name": "Granite Fields Golf Club",
+    "town": "Kingston",
+    "holes": 18,
+    "type": "Public",
+    "lat": 42.862372,
+    "lng": -71.080148,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "hoodkroft-country-club-derry-nh",
+    "region": "Rockingham County",
+    "name": "Hoodkroft Country Club",
+    "town": "Derry",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.886646,
+    "lng": -71.314649,
+    "geoSource": "course-match"
+  },
+  {
     "id": "kingston-fairways-golf-club-kingston-nh",
     "region": "Rockingham County",
     "name": "Kingston Fairways Golf Club",
@@ -790,6 +867,17 @@
     "lat": 43.060594,
     "lng": -70.780349,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "portsmouth-country-club-greenland-nh",
+    "region": "Rockingham County",
+    "name": "Portsmouth Country Club",
+    "town": "Greenland",
+    "holes": 18,
+    "type": "Semi-Private",
+    "lat": 43.04826,
+    "lng": -70.833237,
+    "geoSource": "course-match"
   },
   {
     "id": "rockingham-country-club-newmarket-nh",
@@ -878,6 +966,17 @@
     "lat": 43.298493,
     "lng": -70.977005,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-oaks-golf-links-somersworth-nh",
+    "region": "Strafford County",
+    "name": "The Oaks Golf Links",
+    "town": "Somersworth",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.272662,
+    "lng": -70.904107,
+    "geoSource": "course-match"
   },
   {
     "id": "claremont-country-club-claremont-nh",

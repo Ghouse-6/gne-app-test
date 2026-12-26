@@ -66,6 +66,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "twin-hills-country-club-coventry-ct",
+    "region": "Tolland County",
+    "name": "Twin Hills Country Club",
+    "town": "Coventry",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.801092,
+    "lng": -72.399551,
+    "geoSource": "course-match"
+  },
+  {
     "id": "vineyard-valley-golf-course-somers-ct",
     "region": "Tolland County",
     "name": "Vineyard Valley Golf Course",

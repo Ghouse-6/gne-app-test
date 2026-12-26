@@ -176,6 +176,28 @@
   "geoSource": "course-match"
  },
  {
+  "id": "louisquisset-golf-club-north-providence-ri",
+  "region": "Providence County",
+  "name": "Louisquisset Golf Club",
+  "town": "North Providence",
+  "holes": 9,
+  "type": "Semi-Private",
+  "lat": 41.873281,
+  "lng": -71.442652,
+  "geoSource": "course-match"
+ },
+ {
+  "id": "met-links-east-providence-ri",
+  "region": "Providence County",
+  "name": "Met Links",
+  "town": "East Providence",
+  "holes": 9,
+  "type": "Public",
+  "lat": 41.807008,
+  "lng": -71.37878,
+  "geoSource": "course-match"
+ },
+ {
   "id": "triggs-memorial-golf-course-providence-ri",
   "region": "Providence County",
   "name": "Triggs Memorial Golf Course",

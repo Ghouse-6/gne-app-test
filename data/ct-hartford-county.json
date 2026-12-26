@@ -1,5 +1,16 @@
 [
   {
+    "id": "airways-golf-west-suffield-ct",
+    "region": "Hartford County",
+    "name": "Airways Golf",
+    "town": "West Suffield",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.95904,
+    "lng": -72.704008,
+    "geoSource": "course-match"
+  },
+  {
     "id": "blue-fox-run-golf-club-avon-ct",
     "region": "Hartford County",
     "name": "Blue Fox Run Golf Club",
@@ -42,6 +53,18 @@
     "lat": 41.843772,
     "lng": -72.741002,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "hawks-landing-country-club-southington-ct",
+    "region": "Hartford County",
+    "name": "Hawk's Landing Country Club",
+    "town": "Southington",
+    "holes": 18,
+    "type": "Public",
+    "notes": "Course closed since July 2026 storm damage. Call before visiting.",
+    "lat": 41.640949,
+    "lng": -72.860116,
+    "geoSource": "course-match"
   },
   {
     "id": "keney-park-golf-course-hartford-ct",
@@ -174,6 +197,17 @@
     "lat": 41.605451,
     "lng": -72.778497,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "topstone-golf-course-south-windsor-ct",
+    "region": "Hartford County",
+    "name": "Topstone Golf Course",
+    "town": "South Windsor",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.8678,
+    "lng": -72.552864,
+    "geoSource": "course-match"
   },
   {
     "id": "tunxis-plantation-country-club-farmington-ct",

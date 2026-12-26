@@ -11,6 +11,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "canterbury-woods-country-club-canterbury-nh",
+    "region": "Merrimack County",
+    "name": "Canterbury Woods Country Club",
+    "town": "Canterbury",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.345025,
+    "lng": -71.606447,
+    "geoSource": "course-match"
+  },
+  {
     "id": "concord-country-club-concord-nh",
     "region": "Merrimack County",
     "name": "Concord Country Club",

@@ -11,6 +11,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "canaan-country-club-canaan-ct",
+    "region": "Litchfield County",
+    "name": "Canaan Country Club",
+    "town": "Canaan",
+    "holes": 9,
+    "type": "Public",
+    "lat": 42.020448,
+    "lng": -73.336502,
+    "geoSource": "course-match"
+  },
+  {
     "id": "crestbrook-park-golf-course-watertown-ct",
     "region": "Litchfield County",
     "name": "Crestbrook Park Golf Course",
@@ -20,6 +31,17 @@
     "lat": 41.617245,
     "lng": -73.114362,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "eastwood-country-club-torrington-ct",
+    "region": "Litchfield County",
+    "name": "Eastwood Country Club",
+    "town": "Torrington",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.835052,
+    "lng": -73.091743,
+    "geoSource": "course-match"
   },
   {
     "id": "fairview-farm-golf-course-harwinton-ct",
@@ -44,6 +66,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "hotchkiss-school-golf-course-lakeville-ct",
+    "region": "Litchfield County",
+    "name": "Hotchkiss School Golf Course",
+    "town": "Lakeville",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 41.944236,
+    "lng": -73.439775,
+    "geoSource": "course-match"
+  },
+  {
     "id": "lake-waramaug-country-club-new-preston-ct",
     "region": "Litchfield County",
     "name": "Lake Waramaug Country Club",
@@ -64,6 +97,17 @@
     "lat": 41.860763,
     "lng": -73.449215,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "stonybrook-golf-course-litchfield-ct",
+    "region": "Litchfield County",
+    "name": "Stonybrook Golf Course",
+    "town": "Litchfield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.756997,
+    "lng": -73.234797,
+    "geoSource": "course-match"
   },
   {
     "id": "torrington-country-club-torrington-ct",

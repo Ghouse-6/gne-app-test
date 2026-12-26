@@ -55,6 +55,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "guilford-lakes-golf-course-guilford-ct",
+    "region": "New Haven County",
+    "name": "Guilford Lakes Golf Course",
+    "town": "Guilford",
+    "holes": 9,
+    "type": "Municipal",
+    "lat": 41.331196,
+    "lng": -72.688456,
+    "geoSource": "course-match"
+  },
+  {
     "id": "hop-brook-golf-course-naugatuck-ct",
     "region": "New Haven County",
     "name": "Hop Brook Golf Course",
@@ -64,6 +75,17 @@
     "lat": 41.487785,
     "lng": -73.051551,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "hunter-golf-club-meriden-ct",
+    "region": "New Haven County",
+    "name": "Hunter Golf Club",
+    "town": "Meriden",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.550662,
+    "lng": -72.765951,
+    "geoSource": "address"
   },
   {
     "id": "laurel-view-country-club-hamden-ct",
@@ -97,6 +119,17 @@
     "lat": 41.458657,
     "lng": -72.804516,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "pomperaug-golf-club-southbury-ct",
+    "region": "New Haven County",
+    "name": "Pomperaug Golf Club",
+    "town": "Southbury",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.494407,
+    "lng": -73.223932,
+    "geoSource": "course-match"
   },
   {
     "id": "race-brook-country-club-orange-ct",

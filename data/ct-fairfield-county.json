@@ -165,6 +165,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "sunset-hill-golf-club-brookfield-ct",
+    "region": "Fairfield County",
+    "name": "Sunset Hill Golf Club",
+    "town": "Brookfield",
+    "holes": 9,
+    "type": "Public",
+    "lat": 41.453666,
+    "lng": -73.384982,
+    "geoSource": "course-match"
+  },
+  {
     "id": "tashua-knolls-golf-club-trumbull-ct",
     "region": "Fairfield County",
     "name": "Tashua Knolls Golf Club",

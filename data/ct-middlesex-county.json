@@ -11,6 +11,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "fenwick-golf-course-old-saybrook-ct",
+    "region": "Middlesex County",
+    "name": "Fenwick Golf Course",
+    "town": "Old Saybrook",
+    "holes": 9,
+    "type": "Municipal",
+    "lat": 41.270823,
+    "lng": -72.358318,
+    "geoSource": "course-match"
+  },
+  {
     "id": "fox-hopyard-golf-club-east-haddam-ct",
     "region": "Middlesex County",
     "name": "Fox Hopyard Golf Club",
@@ -53,5 +64,16 @@
     "lat": 41.598834,
     "lng": -72.589071,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "quarry-ridge-golf-course-portland-ct",
+    "region": "Middlesex County",
+    "name": "Quarry Ridge Golf Course",
+    "town": "Portland",
+    "holes": 18,
+    "type": "Public",
+    "lat": 41.592125,
+    "lng": -72.589829,
+    "geoSource": "course-match"
   }
 ]

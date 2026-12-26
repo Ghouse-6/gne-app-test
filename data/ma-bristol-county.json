@@ -180,5 +180,70 @@
     "lat": 41.846878,
     "lng": -71.24487,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "acushnet-river-valley-golf-course-acushnet-ma",
+    "region": "Bristol County / South Coast",
+    "name": "Acushnet River Valley Golf Course",
+    "town": "Acushnet",
+    "type": "Municipal",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.717266,
+    "lng": -70.893837,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "allendale-country-club-north-dartmouth-ma",
+    "region": "Bristol County / South Coast",
+    "name": "Allendale Country Club",
+    "town": "North Dartmouth",
+    "type": "Semi-Private",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.62558,
+    "lng": -70.973548,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "hazelton-golf-club-rehoboth-ma",
+    "region": "Bristol County / South Coast",
+    "name": "Hazelton Golf Club",
+    "town": "Rehoboth",
+    "type": "Public",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.821709,
+    "lng": -71.29261,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "hillside-country-club-rehoboth-ma",
+    "region": "Bristol County / South Coast",
+    "name": "Hillside Country Club",
+    "town": "Rehoboth",
+    "type": "Public",
+    "notes": "Recent reports of a change in ownership. Call before visiting.",
+    "holes": 9,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.853872,
+    "lng": -71.275566,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "wampanoag-golf-course-swansea-ma",
+    "region": "Bristol County / South Coast",
+    "name": "Wampanoag Golf Course",
+    "town": "Swansea",
+    "type": "Public",
+    "notes": "",
+    "holes": 9,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 41.76936,
+    "lng": -71.278479,
+    "geoSource": "course-match"
   }
 ]

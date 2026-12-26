@@ -310,5 +310,31 @@
     "lat": 42.187364,
     "lng": -71.195971,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "wayland-country-club-wayland-ma",
+    "region": "Greater Boston",
+    "name": "Wayland Country Club",
+    "town": "Wayland",
+    "type": "Public",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 42.379387,
+    "lng": -71.378139,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "winthrop-golf-club-winthrop-ma",
+    "region": "Greater Boston",
+    "name": "Winthrop Golf Club",
+    "town": "Winthrop",
+    "type": "Semi-Private",
+    "notes": "Public play may be limited to certain days. Call before visiting.",
+    "holes": 9,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 42.377053,
+    "lng": -70.976598,
+    "geoSource": "course-match"
   }
 ]

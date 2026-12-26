@@ -22,6 +22,17 @@
   "geoSource": "course-match"
  },
  {
+  "id": "killington-golf-course-killington-vt",
+  "region": "Rutland County",
+  "name": "Killington Golf Course",
+  "town": "Killington",
+  "holes": 18,
+  "type": "Resort/Public",
+  "lat": 43.633263,
+  "lng": -72.790236,
+  "geoSource": "course-match"
+ },
+ {
   "id": "lake-st-catherine-country-club-poultney-vt",
   "region": "Rutland County",
   "name": "Lake St. Catherine Country Club",

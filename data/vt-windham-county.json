@@ -42,5 +42,16 @@
   "lat": 42.9329336,
   "lng": -72.8722141,
   "geoSource": "course-match"
+ },
+ {
+  "id": "tater-hill-golf-club-chester-vt",
+  "region": "Windham County",
+  "name": "Tater Hill Golf Club",
+  "town": "Chester",
+  "holes": 18,
+  "type": "Semi-Private",
+  "lat": 43.222269,
+  "lng": -72.713088,
+  "geoSource": "address"
  }
 ]

@@ -11,6 +11,17 @@
     "geoSource": "town-fallback"
   },
   {
+    "id": "blackmount-country-club-north-haverhill-nh",
+    "region": "Grafton County",
+    "name": "Blackmount Country Club",
+    "town": "North Haverhill",
+    "holes": 9,
+    "type": "Semi-Private",
+    "lat": 44.090476,
+    "lng": -71.999185,
+    "geoSource": "address"
+  },
+  {
     "id": "carter-country-club-lebanon-nh",
     "region": "Grafton County",
     "name": "Carter Country Club",

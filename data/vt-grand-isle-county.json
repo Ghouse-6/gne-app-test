@@ -11,6 +11,17 @@
   "geoSource": "town-fallback"
  },
  {
+  "id": "apple-island-resort-golf-course-south-hero-vt",
+  "region": "Grand Isle County",
+  "name": "Apple Island Resort Golf Course",
+  "town": "South Hero",
+  "holes": 9,
+  "type": "Resort/Public",
+  "lat": 44.636283,
+  "lng": -73.272041,
+  "geoSource": "course-match"
+ },
+ {
   "id": "wilcox-cove-golf-course-south-alburg-vt",
   "region": "Grand Isle County",
   "name": "Wilcox Cove Golf Course",

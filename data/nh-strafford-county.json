@@ -53,5 +53,16 @@
     "lat": 43.298493,
     "lng": -70.977005,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "the-oaks-golf-links-somersworth-nh",
+    "region": "Strafford County",
+    "name": "The Oaks Golf Links",
+    "town": "Somersworth",
+    "holes": 18,
+    "type": "Public",
+    "lat": 43.272662,
+    "lng": -70.904107,
+    "geoSource": "course-match"
   }
 ]

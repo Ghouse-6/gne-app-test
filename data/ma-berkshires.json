@@ -115,5 +115,31 @@
     "lat": 42.675565,
     "lng": -73.118114,
     "geoSource": "town-fallback"
+  },
+  {
+    "id": "greenock-country-club-lee-ma",
+    "region": "Berkshires",
+    "name": "Greenock Country Club",
+    "town": "Lee",
+    "type": "Semi-Private",
+    "notes": "",
+    "holes": 9,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 42.304406,
+    "lng": -73.259134,
+    "geoSource": "course-match"
+  },
+  {
+    "id": "taconic-golf-club-williamstown-ma",
+    "region": "Berkshires",
+    "name": "Taconic Golf Club",
+    "town": "Williamstown",
+    "type": "Semi-Private",
+    "notes": "",
+    "holes": 18,
+    "holes_source": "user-provided (Missing_Massachusetts_Golf_Courses.xlsx)",
+    "lat": 42.70559,
+    "lng": -73.201643,
+    "geoSource": "address"
   }
 ]
