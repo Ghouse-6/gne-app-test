@@ -394,7 +394,16 @@
   .rental-tag{display:inline-flex; align-items:center; gap:0.3rem; margin-top:0.25rem; padding:0.18rem 0.5rem; border:1px solid var(--brand); border-radius:4px; background:var(--surface); color:var(--brand); font-family:var(--font-condensed); font-size:0.7rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; white-space:nowrap;}
   .rental-tag svg{width:17px; height:17px; flex:none;}
   .badge-row .rental-tag, .explore-badges .rental-tag{margin-top:0;}
-  .map-popup .rental-tag{display:flex; width:max-content; margin:0 0 0.5rem;}
+  .feature-tags{display:flex; flex-wrap:wrap; gap:0.3rem 0.5rem; margin-top:0.25rem;}
+  .feature-tags .rental-tag{margin-top:0;}
+  table.ma-table td.has-features{position:relative; padding-bottom:2.9rem;}
+  td.has-features .feature-tags{position:absolute; left:1rem; bottom:0.75rem; z-index:1; width:max-content; margin:0;}
+  @media (max-width:560px){
+    table.ma-table td.has-many-features{padding-bottom:4.6rem;}
+    td.has-many-features .feature-tags{max-width:min(18.5rem, calc(100vw - 3.5rem));}
+  }
+  .map-popup .feature-tags{width:max-content; max-width:min(17.5rem, calc(100vw - 6rem)); margin:0 0 0.5rem;}
+  @media (max-width:560px){ .map-popup .feature-tags{max-width:9.5rem;} }
   .rental-filter{display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem; min-height:44px; margin:0.25rem 0 0.5rem; font-weight:600; cursor:pointer;}
   .rental-filter input{width:18px; height:18px; margin:0; accent-color:var(--brand);}
   .rental-filter svg{width:20px; height:20px; flex:none; color:var(--brand);}

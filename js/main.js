@@ -326,6 +326,34 @@ function rentalTagHtml(){
   return '<span class="rental-tag">' + RENTAL_ICON + 'Rental Clubs</span>';
 }
 
+// The other facility labels. Each shows for records with that field set to true.
+var FEATURES = [
+  {key: 'carts', label: 'Carts', icon: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h12M6 5l-1 9M14 5l3 7"/><path d="M2.5 17v-3h9l2 2 3-4c3 0 4.5 2 4.5 5h-2"/><path d="M10 17h5"/><circle cx="7" cy="17.5" r="2.3"/><circle cx="17" cy="17.5" r="2.3"/></svg>'},
+  {key: 'drivingRange', label: 'Driving Range', icon: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14l-1.5 10h-11z"/><circle cx="8.5" cy="8.5" r="2.3"/><circle cx="15.5" cy="8.5" r="2.3"/><circle cx="12" cy="5.5" r="2.3"/><path d="M6 15h12"/></svg>'},
+  {key: 'practiceGreen', label: 'Practice Green', icon: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V3l7 3-7 3"/><ellipse cx="12" cy="18" rx="9" ry="3.5"/></svg>'}
+];
+
+// every label a record has, as a list of <span>s
+function featureSpans(c){
+  var spans = c.rentalClubs ? [rentalTagHtml()] : [];
+  FEATURES.forEach(function(f){
+    if(c[f.key]) spans.push('<span class="rental-tag">' + f.icon + f.label + '</span>');
+  });
+  return spans;
+}
+
+function featureTagsHtml(c){
+  var spans = featureSpans(c);
+  return spans.length ? '<div class="feature-tags">' + spans.join('') + '</div>' : '';
+}
+
+// in the directory tables the labels run on one line under the course name
+function nameCellHtml(c, content){
+  var count = featureSpans(c).length;
+  var cls = count ? ' class="has-features' + (count > 2 ? ' has-many-features' : '') + '"' : '';
+  return '<td' + cls + '>' + content + '</td>';
+}
+
 // Adds a "Rental clubs only" checkbox above a directory table. Pages whose
 // list has no facility marked yet don't get one.
 function addRentalFilter(items, tbody, onChange){
@@ -355,7 +383,7 @@ function renderCourseRow(c){
     : '<div class="course-name">' + escapeHtml(c.name) + '</div>';
   var favBtn = rowFavoriteHtml(c, 'Golf Courses', c.slug ? 'courses/' + c.slug + '.html' : '');
   return (
-    '<td><div class="course-name-row">' + favBtn + nameHtml + '</div>' + (c.rentalClubs ? '<div>' + rentalTagHtml() + '</div>' : '') + note + '</td>' +
+    nameCellHtml(c, '<div class="course-name-row">' + favBtn + nameHtml + '</div>' + featureTagsHtml(c) + note) +
     '<td class="town">' + escapeHtml(c.town) + '</td>' +
     '<td class="holes tabular">' + holes + '</td>' +
     '<td><span class="badge ' + style.cls + '">' + escapeHtml(style.label) + '</span></td>'
@@ -379,7 +407,7 @@ function renderMACourseRow(c){
     : '';
   var favBtn = rowFavoriteHtml(c, 'Golf Courses', c.slug ? 'courses/' + c.slug + '.html' : '');
   return (
-    '<td><div class="course-name-row">' + favBtn + nameHtml + '</div>' + (c.rentalClubs ? '<div>' + rentalTagHtml() + '</div>' : '') + note + '</td>' +
+    nameCellHtml(c, '<div class="course-name-row">' + favBtn + nameHtml + '</div>' + featureTagsHtml(c) + note) +
     '<td class="action-cell">' + exploreBtn + '</td>' +
     '<td class="town">' + escapeHtml(c.town) + '</td>' +
     '<td class="holes tabular">' + holes + '</td>' +

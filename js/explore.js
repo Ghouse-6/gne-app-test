@@ -72,7 +72,7 @@
     var badges = '';
     if(f.member) badges += '<span class="member-badge">&#9733; Member</span>';
     badges += '<span class="explore-kind">' + KIND_LABEL[f.kind] + (f.par3 ? ' · Par 3' : '') + '</span>';
-    if(f.rentalClubs) badges += rentalTagHtml();
+    badges += featureSpans(f).join('');
     if(f.type){
       var style = TYPE_STYLE[f.type] || {cls: 'semi', label: f.type};
       badges += '<span class="badge ' + style.cls + '">' + escapeHtml(style.label) + '</span>';

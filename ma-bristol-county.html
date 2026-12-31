@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Bristol County / South Coast Golf Courses — Golfing New England">
 <meta name="twitter:description" content="19 golf courses in Bristol County / South Coast, Massachusetts, listed with town, holes, and course type, plus a course map.">
 <meta name="twitter:image" content="https://golfingnewengland.com/images/golfheader.jpg">
-<link rel="stylesheet" href="css/styles.css?v=112">
+<link rel="stylesheet" href="css/styles.css?v=113">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
@@ -293,7 +293,7 @@
   </div>
 </footer>
 <script src="js/favorites-store.js?v=1" defer></script>
-<script src="js/main.js?v=34" defer></script>
+<script src="js/main.js?v=35" defer></script>
 <script src="js/app.js?v=1" defer></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
 <script>
@@ -385,7 +385,7 @@
               '<h3>' + escapeHtml(c.name) + '</h3>' +
               '<div class="map-popup-meta">' + escapeHtml(c.town) + ' &middot; ' + holes + ' holes</div>' +
               '<span class="badge ' + style.cls + '">' + escapeHtml(style.label) + '</span>' +
-              (c.rentalClubs ? rentalTagHtml() : '') +
+              featureTagsHtml(c) +
               (exploreLink ? '<div>' + exploreLink + '</div>' : '') +
             '</div>';
           var marker = L.marker([c.lat, c.lng]).addTo(courseMap).bindPopup(popupHtml);
