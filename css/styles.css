@@ -393,8 +393,6 @@
   td.holes{font-weight:700; text-align:center; white-space:nowrap;}
   .rental-tag{display:inline-flex; align-items:center; gap:0.3rem; margin-top:0.25rem; padding:0.18rem 0.5rem; border:1px solid var(--brand); border-radius:4px; background:var(--surface); color:var(--brand); font-family:var(--font-condensed); font-size:0.7rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; white-space:nowrap;}
   .rental-tag svg{width:17px; height:17px; flex:none;}
-  .rental-tag-art{gap:0.45rem; padding:0.1rem 0.6rem 0.1rem 0.3rem;}
-  .rental-tag-art img{width:44px; height:44px; flex:none; box-sizing:border-box; padding:2px; border-radius:6px; background:rgba(250,247,238,0.95);}
   .badge-row .rental-tag, .explore-badges .rental-tag{margin-top:0;}
   .map-popup .rental-tag{display:flex; width:max-content; margin:0 0 0.5rem;}
   .rental-filter{display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem; min-height:44px; margin:0.25rem 0 0.5rem; font-weight:600; cursor:pointer;}
@@ -1177,6 +1175,11 @@
   }
   .course-contact-row svg{color:var(--brand); flex:none; width:19px; height:19px;}
   .course-contact-row a:hover{color:var(--brand);}
+
+  .icon-row{display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:1.25rem;}
+  .icon-tag{display:inline-flex; align-items:center; gap:0.5rem; padding:0.2rem 0.75rem 0.2rem 0.3rem; border:1px solid var(--brand); border-radius:6px; background:var(--surface); color:var(--brand); font-family:var(--font-condensed); font-size:0.75rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase;}
+  .icon-tag img{width:44px; height:44px; flex:none; box-sizing:border-box; padding:2px; border-radius:6px; background:rgba(250,247,238,0.95);}
+  @media (max-width:560px){ .icon-row{display:grid; grid-template-columns:repeat(2,minmax(0,1fr));} }
 
   .course-banner{
     position:relative; border-radius:14px; overflow:hidden; margin-top:1.5rem; box-shadow:var(--shadow);
