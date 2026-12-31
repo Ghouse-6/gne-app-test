@@ -1271,6 +1271,9 @@
   .course-about p:last-child{margin-bottom:0;}
   .course-about .fact-note{color:var(--ink-muted); font-size:0.85rem; margin-top:1.75rem;}
   .amenity-list{display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:1rem;}
+  .amenity-icons{display:grid; grid-template-columns:repeat(auto-fill,minmax(105px,1fr)); gap:1rem 0.5rem; margin:1rem 0 0; padding:0; list-style:none; text-align:center;}
+  .amenity-icons li{font-size:0.86rem; color:var(--ink); line-height:1.35;}
+  .amenity-icons span{display:flex; align-items:center; justify-content:center; width:52px; height:52px; margin:0 auto 0.45rem; border-radius:50%; background:var(--surface-2); color:var(--brand);}
   .course-detail-extra{padding-bottom:3rem;}
   .course-detail-extra section{margin-top:2.25rem;}
   .course-detail-extra h2{
