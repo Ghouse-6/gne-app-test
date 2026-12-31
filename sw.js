@@ -25,7 +25,7 @@ var SHELL = [
   'css/styles.css',
   'js/config.js', 'js/teetimes.js', 'js/favorites-store.js', 'js/facilities.js',
   'js/main.js', 'js/app.js', 'js/explore.js',
-  'manifest.webmanifest', 'icons/icon-192.png',
+  'manifest.webmanifest', 'icons/icon-192.png', 'images/logo.png', 'images/wordmark.png',
   'data/driving-ranges.json', 'data/teetimes.json'
 ];
 STATES.forEach(function(s){

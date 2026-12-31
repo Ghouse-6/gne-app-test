@@ -214,21 +214,12 @@
   .hero-eyebrow{color:#b8cbd6;}
   .hero-brand{display:flex; align-items:center; gap:0.9rem; margin-bottom:1.2rem;}
   .hero-logo{
-    width:clamp(72px,11vw,120px); height:clamp(72px,11vw,120px); flex:none;
-    object-fit:contain;
+    width:auto; height:clamp(115px,17.7vw,190px); flex:none;
     filter:drop-shadow(0 4px 14px rgba(0,0,0,0.45));
   }
   .hero-wordmark{
-    font-family:var(--font-condensed); font-weight:800; letter-spacing:0.04em;
-    font-size:clamp(1.5rem,4.6vw,3.1rem); line-height:1.1; margin-bottom:0;
-    color:var(--accent); text-shadow:0 2px 20px rgba(0,0,0,0.4);
-  }
-  .hero-wordmark .we-new{color:#f4f8f9; font-weight:400; opacity:0.92;}
-  .hero-wordmark .dot-com{
-    display:inline-block; vertical-align:middle; margin-left:0.5rem;
-    font-size:0.42em; font-weight:700; letter-spacing:0.05em;
-    background:var(--accent); color:var(--on-brand); padding:0.3em 0.65em; border-radius:99px;
-    text-shadow:none;
+    width:620px; max-width:100%; min-width:0; height:auto;
+    filter:drop-shadow(0 4px 14px rgba(0,0,0,0.45));
   }
   .hero-cta-row{display:flex; gap:0.75rem; margin-top:1.75rem; flex-wrap:wrap;}
 
