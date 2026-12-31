@@ -16,7 +16,7 @@ var CODES = ['ma', 'ct', 'nh', 'me', 'ri', 'vt'];
 // Saved on first visit, so it works offline before it has been opened.
 var SHELL = [
   'index.html', 'explore.html', 'favorites.html', 'more.html', 'install.html', 'offline.html',
-  'multi-facility-tee-times-test.html', 'indoor-tee-times-test.html', 'redtail-tee-times.html',
+  'multi-facility-tee-times-test.html', 'indoor-tee-times-test.html', 'indoor-golf.html', 'redtail-tee-times.html',
   'featured-courses.html', 'featured-ranges.html',
   'courses/red-tail-golf-club.html', 'courses/shaker-hills-golf-club.html',
   'courses/wachusett-country-club.html', 'courses/windham-golf-course.html',
